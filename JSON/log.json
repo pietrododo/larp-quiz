@@ -1,0 +1,607 @@
+{
+  "tema": "Logística",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Logística",
+      "pergunta": "Qual é o principal objetivo da logística em uma organização?",
+      "opcoes": [
+        "Entregar o produto ou serviço adequado, no local e momento necessários, com eficiência",
+        "Aumentar o número de documentos impressos",
+        "Eliminar todas as atividades de armazenamento",
+        "Produzir sempre a maior quantidade possível"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 2,
+      "tema": "Logística",
+      "pergunta": "O que significa cadeia de suprimentos (supply chain)?",
+      "opcoes": [
+        "Apenas o setor responsável pelas vendas",
+        "A rede de organizações e atividades envolvidas no fluxo de produtos, serviços e informações",
+        "Somente o transporte entre fábrica e loja",
+        "O conjunto de máquinas usadas na produção"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 3,
+      "tema": "Logística",
+      "pergunta": "Qual atividade faz parte da logística de entrada (inbound)?",
+      "opcoes": [
+        "Entrega do produto ao consumidor final",
+        "Publicidade nas redes sociais",
+        "Recebimento de matérias-primas e suprimentos",
+        "Atendimento pós-venda"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 4,
+      "tema": "Logística",
+      "pergunta": "O que é logística de distribuição?",
+      "opcoes": [
+        "Movimentação dos produtos do ponto de origem até os clientes ou pontos de venda",
+        "Controle exclusivo da folha de pagamento",
+        "Criação de campanhas publicitárias",
+        "Seleção de funcionários"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 5,
+      "tema": "Logística",
+      "pergunta": "Qual é a função principal de um estoque?",
+      "opcoes": [
+        "Impedir que a empresa faça previsões de demanda",
+        "Guardar produtos sem qualquer controle",
+        "Substituir todas as etapas de transporte",
+        "Disponibilizar materiais e produtos para atender às necessidades da operação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 6,
+      "tema": "Logística",
+      "pergunta": "O que representa o estoque de segurança?",
+      "opcoes": [
+        "A quantidade de produtos separados para propaganda",
+        "Uma reserva para lidar com variações de demanda ou atrasos no abastecimento",
+        "O total de produtos danificados",
+        "A quantidade máxima permitida por lei em qualquer empresa"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 7,
+      "tema": "Logística",
+      "pergunta": "O que é inventário de estoque?",
+      "opcoes": [
+        "Uma lista de fornecedores que ainda não foram contratados",
+        "Um planejamento anual de marketing",
+        "A contagem e verificação dos itens armazenados, comparando-os com os registros",
+        "Um documento usado somente para contratar transportadoras"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 8,
+      "tema": "Logística",
+      "pergunta": "No método PEPS (FIFO), qual item deve sair primeiro?",
+      "opcoes": [
+        "O item que entrou primeiro no estoque",
+        "O item que chegou por último",
+        "O item de maior preço, obrigatoriamente",
+        "O item com a embalagem maior"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 9,
+      "tema": "Logística",
+      "pergunta": "O método UEPS (LIFO) considera primeiro a saída de qual item?",
+      "opcoes": [
+        "O item com menor peso",
+        "O item que entrou primeiro",
+        "O item com menor custo de transporte",
+        "O item que entrou por último"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 10,
+      "tema": "Logística",
+      "pergunta": "O que é o ponto de pedido de um estoque?",
+      "opcoes": [
+        "O momento em que todos os produtos devem ser descartados",
+        "O nível de estoque que indica quando uma reposição deve ser solicitada",
+        "A quantidade de produtos vendidos durante um ano",
+        "O local físico onde as compras são aprovadas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 11,
+      "tema": "Logística",
+      "pergunta": "O que significa armazenagem?",
+      "opcoes": [
+        "Apenas o transporte de mercadorias entre cidades",
+        "A divulgação dos produtos ao consumidor",
+        "A guarda organizada e controlada de materiais e produtos",
+        "A fabricação de embalagens"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 12,
+      "tema": "Logística",
+      "pergunta": "Qual é uma finalidade do endereçamento de estoque?",
+      "opcoes": [
+        "Identificar a localização de cada item para facilitar sua armazenagem e retirada",
+        "Definir o preço de venda dos produtos",
+        "Escolher o fornecedor mais barato",
+        "Controlar a jornada dos motoristas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 13,
+      "tema": "Logística",
+      "pergunta": "O que é picking em operações de armazenagem?",
+      "opcoes": [
+        "O processo de emitir uma nota fiscal",
+        "A limpeza periódica do armazém",
+        "A negociação de preços com fornecedores",
+        "A separação dos itens solicitados em um pedido"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 14,
+      "tema": "Logística",
+      "pergunta": "Qual é a função do inventário cíclico?",
+      "opcoes": [
+        "Contar todos os produtos apenas uma vez, na abertura da empresa",
+        "Realizar contagens periódicas de partes do estoque ao longo do tempo",
+        "Eliminar a necessidade de registrar entradas e saídas",
+        "Contar somente os produtos que estão em trânsito"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 15,
+      "tema": "Logística",
+      "pergunta": "O que é ruptura de estoque?",
+      "opcoes": [
+        "Quando o armazém atinge sua capacidade máxima",
+        "Quando um produto é transferido de endereço",
+        "Quando não há quantidade disponível para atender à demanda",
+        "Quando o fornecedor oferece desconto"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 16,
+      "tema": "Logística",
+      "pergunta": "Qual é a principal característica do modal rodoviário?",
+      "opcoes": [
+        "Utiliza caminhões e oferece flexibilidade para entregas porta a porta",
+        "Transporta exclusivamente cargas por rios",
+        "É realizado somente por aeronaves",
+        "Depende de trilhos para circular"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 17,
+      "tema": "Logística",
+      "pergunta": "Qual modal costuma ser indicado para grandes volumes em longas distâncias marítimas?",
+      "opcoes": [
+        "Aéreo",
+        "Rodoviário",
+        "Dutoviário",
+        "Aquaviário"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 18,
+      "tema": "Logística",
+      "pergunta": "Qual é uma vantagem comum do transporte ferroviário?",
+      "opcoes": [
+        "Entrega direta em qualquer endereço sem transbordo",
+        "Capacidade de transportar grandes volumes com boa eficiência energética",
+        "Velocidade sempre superior à do transporte aéreo",
+        "Não precisar de infraestrutura específica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 19,
+      "tema": "Logística",
+      "pergunta": "Em qual situação o modal aéreo costuma ser mais adequado?",
+      "opcoes": [
+        "Transporte de cargas muito volumosas e de baixo valor, sem urgência",
+        "Movimentação de petróleo por tubulações",
+        "Entrega rápida de cargas leves, urgentes ou de alto valor agregado",
+        "Transporte de minério em grandes quantidades por longas distâncias terrestres"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 20,
+      "tema": "Logística",
+      "pergunta": "O que é transporte multimodal?",
+      "opcoes": [
+        "Uso de dois ou mais modais de transporte em uma mesma operação logística",
+        "Uso obrigatório de apenas um caminhão",
+        "Transporte feito sem documentação",
+        "Entrega de mercadorias somente dentro de uma cidade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 21,
+      "tema": "Logística",
+      "pergunta": "O que é roteirização de entregas?",
+      "opcoes": [
+        "A escolha do modelo de embalagem de cada produto",
+        "A contagem dos itens armazenados",
+        "A definição do preço de compra de matérias-primas",
+        "O planejamento das rotas para atender entregas de forma eficiente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 22,
+      "tema": "Logística",
+      "pergunta": "O que significa lead time na logística?",
+      "opcoes": [
+        "O peso total de uma carga",
+        "O tempo decorrido entre o início de um processo e sua conclusão",
+        "A quantidade de veículos de uma frota",
+        "O valor pago em impostos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 23,
+      "tema": "Logística",
+      "pergunta": "O que é nível de serviço logístico?",
+      "opcoes": [
+        "A quantidade de funcionários do setor administrativo",
+        "O tamanho físico do centro de distribuição",
+        "O grau de atendimento das necessidades e expectativas do cliente",
+        "O número de fornecedores cadastrados"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 24,
+      "tema": "Logística",
+      "pergunta": "Qual indicador mede a proporção de pedidos entregues no prazo?",
+      "opcoes": [
+        "OTD (On-Time Delivery)",
+        "ROI (Retorno sobre Investimento)",
+        "PEPS (Primeiro que Entra, Primeiro que Sai)",
+        "PPCP (Planejamento, Programação e Controle da Produção)"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 25,
+      "tema": "Logística",
+      "pergunta": "O que é um centro de distribuição (CD)?",
+      "opcoes": [
+        "Um local destinado apenas à fabricação de produtos",
+        "Um escritório usado exclusivamente pelo setor financeiro",
+        "Um espaço para exposição publicitária",
+        "Uma instalação que recebe, armazena e distribui mercadorias"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 26,
+      "tema": "Logística",
+      "pergunta": "Qual é o objetivo da conferência no recebimento de mercadorias?",
+      "opcoes": [
+        "Aumentar o tempo de descarga sem necessidade",
+        "Verificar quantidades, identificação e condições dos produtos recebidos",
+        "Definir a comissão da equipe de vendas",
+        "Substituir o controle de estoque"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 27,
+      "tema": "Logística",
+      "pergunta": "Por que a embalagem é importante para a logística?",
+      "opcoes": [
+        "Serve somente para deixar o produto mais bonito",
+        "Elimina a necessidade de transporte adequado",
+        "Protege, identifica e facilita o manuseio e a movimentação dos produtos",
+        "Impede qualquer tipo de avaria em todas as situações"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 28,
+      "tema": "Logística",
+      "pergunta": "O que é unitização de cargas?",
+      "opcoes": [
+        "Agrupar volumes em uma unidade maior para facilitar movimentação e transporte",
+        "Separar cada produto em um veículo diferente",
+        "Transformar produtos acabados em matéria-prima",
+        "Registrar as vendas no caixa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 29,
+      "tema": "Logística",
+      "pergunta": "Para que serve um código de barras na logística?",
+      "opcoes": [
+        "Substituir a embalagem do produto",
+        "Definir automaticamente o preço de todos os produtos",
+        "Indicar o destino final de um caminhão",
+        "Identificar itens e agilizar registros e movimentações"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 30,
+      "tema": "Logística",
+      "pergunta": "Qual é a função de um sistema WMS?",
+      "opcoes": [
+        "Controlar exclusivamente as contas a pagar",
+        "Apoiar o gerenciamento das operações de armazenagem",
+        "Criar campanhas de comunicação",
+        "Substituir todos os equipamentos de movimentação"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 31,
+      "tema": "Logística",
+      "pergunta": "Para que serve um sistema TMS?",
+      "opcoes": [
+        "Gerenciar somente a folha de pagamento",
+        "Controlar a temperatura de todos os produtos",
+        "Apoiar o planejamento, a execução e o controle do transporte",
+        "Realizar o projeto arquitetônico do armazém"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 32,
+      "tema": "Logística",
+      "pergunta": "O que é ERP?",
+      "opcoes": [
+        "Um sistema que integra informações e processos de diferentes áreas da empresa",
+        "Um tipo de veículo para carga pesada",
+        "Uma técnica de empilhamento de caixas",
+        "Um documento de transporte internacional"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 33,
+      "tema": "Logística",
+      "pergunta": "Qual é o papel do setor de compras na logística?",
+      "opcoes": [
+        "Armazenar produtos sem conferir sua origem",
+        "Realizar somente a divulgação dos produtos",
+        "Controlar o trânsito nas rodovias",
+        "Adquirir materiais e serviços necessários, considerando qualidade, prazo e custo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 34,
+      "tema": "Logística",
+      "pergunta": "O que deve ser considerado na escolha de um fornecedor?",
+      "opcoes": [
+        "Apenas a distância entre a empresa e o fornecedor",
+        "Qualidade, preço, prazo, confiabilidade e condições de fornecimento",
+        "Somente a aparência do site do fornecedor",
+        "A quantidade de anúncios que o fornecedor publica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 35,
+      "tema": "Logística",
+      "pergunta": "O que é uma ordem de compra?",
+      "opcoes": [
+        "Um relatório de produtos vencidos",
+        "Um comprovante de entrega ao consumidor final",
+        "Um documento que formaliza a solicitação de compra de produtos ou serviços",
+        "Uma tabela de horários dos funcionários"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 36,
+      "tema": "Logística",
+      "pergunta": "O que significa logística reversa?",
+      "opcoes": [
+        "O fluxo de retorno de produtos, embalagens ou materiais após a venda ou o uso",
+        "O transporte de mercadorias apenas da fábrica para a loja",
+        "A troca de turno dos operadores de armazém",
+        "A devolução de documentos ao setor de compras"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 37,
+      "tema": "Logística",
+      "pergunta": "Qual é um exemplo de prática de logística reversa?",
+      "opcoes": [
+        "Enviar produtos novos do fabricante ao distribuidor",
+        "Organizar caixas nas prateleiras",
+        "Planejar a rota de um caminhão",
+        "Recolher embalagens usadas para reaproveitamento ou reciclagem"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 38,
+      "tema": "Logística",
+      "pergunta": "O que significa sustentabilidade na logística?",
+      "opcoes": [
+        "Priorizar sempre a entrega mais rápida, independentemente dos impactos",
+        "Buscar eficiência econômica considerando também impactos ambientais e sociais",
+        "Eliminar todos os estoques, mesmo quando necessários",
+        "Utilizar embalagens maiores em todos os produtos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 39,
+      "tema": "Logística",
+      "pergunta": "Como a consolidação de cargas pode contribuir para a logística?",
+      "opcoes": [
+        "Aumentando o número de viagens com veículos vazios",
+        "Impedindo o planejamento das entregas",
+        "Agrupando cargas compatíveis para aproveitar melhor a capacidade dos veículos",
+        "Eliminando a necessidade de conferir as mercadorias"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 40,
+      "tema": "Logística",
+      "pergunta": "O que é cross-docking?",
+      "opcoes": [
+        "Uma operação em que produtos recebidos são rapidamente separados e encaminhados, com pouca ou nenhuma armazenagem",
+        "Um método de contagem anual de estoque",
+        "Uma técnica de manutenção de empilhadeiras",
+        "Um processo de fabricação de embalagens"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 41,
+      "tema": "Logística",
+      "pergunta": "Qual é a finalidade da previsão de demanda?",
+      "opcoes": [
+        "Determinar o salário dos funcionários da produção",
+        "Escolher o layout do escritório administrativo",
+        "Substituir todos os registros de vendas",
+        "Estimar necessidades futuras para apoiar compras, produção e estoque"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 42,
+      "tema": "Logística",
+      "pergunta": "O que é curva ABC na gestão de estoques?",
+      "opcoes": [
+        "Uma classificação de produtos exclusivamente por ordem alfabética",
+        "Uma técnica que classifica itens conforme sua importância, frequentemente pelo valor de consumo",
+        "Uma regra que determina que todos os itens tenham o mesmo estoque",
+        "Um método de escolha do modal aéreo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 43,
+      "tema": "Logística",
+      "pergunta": "Na classificação ABC tradicional, os itens da classe A geralmente representam:",
+      "opcoes": [
+        "A maior quantidade de itens e a menor parcela do valor",
+        "Produtos sem movimentação no estoque",
+        "Uma parcela menor dos itens, mas uma parcela elevada do valor de consumo",
+        "Somente materiais considerados defeituosos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 44,
+      "tema": "Logística",
+      "pergunta": "O que é custo de armazenagem?",
+      "opcoes": [
+        "O conjunto de gastos associados à manutenção dos produtos em estoque e à operação do armazém",
+        "Somente o valor pago ao fornecedor pelo produto",
+        "Apenas o custo de combustível dos veículos de entrega",
+        "O valor recebido pela venda de mercadorias"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 45,
+      "tema": "Logística",
+      "pergunta": "O que é avaria de uma mercadoria?",
+      "opcoes": [
+        "Uma alteração no preço de venda",
+        "Uma mudança no endereço do estoque",
+        "Uma previsão de aumento da demanda",
+        "Um dano ou prejuízo nas condições físicas do produto"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 46,
+      "tema": "Logística",
+      "pergunta": "Por que a segurança do trabalho é importante em armazéns?",
+      "opcoes": [
+        "Para aumentar a velocidade mesmo que os procedimentos sejam ignorados",
+        "Para prevenir acidentes e proteger trabalhadores e operações",
+        "Para eliminar a necessidade de treinamento",
+        "Para permitir o armazenamento em qualquer condição"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 47,
+      "tema": "Logística",
+      "pergunta": "Qual é uma prática adequada para movimentação manual de cargas?",
+      "opcoes": [
+        "Girar o tronco bruscamente enquanto se levanta peso",
+        "Carregar volumes que bloqueiem a visão do caminho",
+        "Avaliar o peso, manter postura adequada e utilizar recursos auxiliares quando necessário",
+        "Ignorar os limites e orientações de segurança"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 48,
+      "tema": "Logística",
+      "pergunta": "O que é rastreabilidade logística?",
+      "opcoes": [
+        "A capacidade de acompanhar a localização e o histórico de um produto ou carga ao longo da cadeia",
+        "A definição do preço final de venda",
+        "A organização de escalas de trabalho",
+        "A escolha da identidade visual da empresa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 49,
+      "tema": "Logística",
+      "pergunta": "Qual informação costuma constar em um documento de transporte de carga?",
+      "opcoes": [
+        "A senha pessoal do motorista",
+        "O histórico escolar do responsável pelo estoque",
+        "A lista de campanhas publicitárias da empresa",
+        "Dados do remetente, destinatário, mercadoria e transporte"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 50,
+      "tema": "Logística",
+      "pergunta": "O que é avaria no transporte e como pode ser reduzida?",
+      "opcoes": [
+        "É o atraso na emissão de uma propaganda; reduz-se aumentando os anúncios",
+        "É o dano à carga durante o transporte; pode ser reduzido com acondicionamento e manuseio adequados",
+        "É a falta de funcionários no escritório; reduz-se alterando o uniforme",
+        "É a divergência no preço de venda; reduz-se trocando o fornecedor"
+      ],
+      "resposta_correta": 1
+    }
+  ]
+}

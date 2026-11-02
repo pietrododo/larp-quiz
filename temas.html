@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090b">
+    <meta name="description" content="Escolha um tema para jogar no LARP QUIZ.">
+    <title>LARP QUIZ — Escolha seu tema</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="JS/temas.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="LARP QUIZ, início"><img src="assets/logo-larp-quiz.png" alt="LARP QUIZ"></a>
+        <nav class="topo-nav" aria-label="Principal">
+            <a href="index.html">Início</a>
+            <a href="ranking.html">Ranking</a>
+        </nav>
+    </header>
+
+    <main class="pagina pagina-temas">
+        <section class="temas-cabecalho">
+            <p class="intro-selo">ESCOLHA SEU PRÓXIMO DESAFIO</p>
+            <h1>Qual tema você quer jogar?</h1>
+            <p class="temas-intro">Cada categoria possui um banco de perguntas separado. Selecione um tema para começar sua rodada.</p>
+            <p class="jogador-atual" id="jogadorAtual">Preparando sua seleção...</p>
+        </section>
+
+        <section class="catalogo-temas" aria-labelledby="titulo-catalogo">
+            <div class="catalogo-topo">
+                <div>
+                    <h2 id="titulo-catalogo">Temas do LARP QUIZ</h2>
+                    <p><span id="temasDisponiveis">0</span> disponíveis · <span id="totalCatalogo">14</span> no catálogo</p>
+                </div>
+                <a class="link-voltar" href="index.html">← Trocar nome</a>
+            </div>
+            <div class="grade-temas" id="gradeTemas" aria-live="polite">
+                <p class="estado-carregamento">Carregando os temas...</p>
+            </div>
+            <p class="aviso-catalogo">Cada tema está preparado para receber até 50 perguntas. Os assuntos marcados como “Em breve” ainda não possuem questões cadastradas.</p>
+        </section>
+    </main>
+
+    <footer class="rodape"><p>LARP QUIZ <span>·</span> Conhecimento em jogo.</p></footer>
+</body>
+</html>

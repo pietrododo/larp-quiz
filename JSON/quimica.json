@@ -1,0 +1,607 @@
+{
+  "tema": "Curso Técnico em Química",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a menor unidade de um elemento químico que mantém suas propriedades químicas?",
+      "opcoes": [
+        "Molécula",
+        "Átomo",
+        "Célula",
+        "Mistura"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Quais são as partículas que formam o núcleo de um átomo?",
+      "opcoes": [
+        "Elétrons e prótons",
+        "Elétrons e nêutrons",
+        "Prótons e nêutrons",
+        "Somente elétrons"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a carga elétrica de um elétron?",
+      "opcoes": [
+        "Negativa",
+        "Positiva",
+        "Neutra",
+        "Variável conforme o elemento"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O número atômico de um elemento corresponde à quantidade de:",
+      "opcoes": [
+        "Nêutrons no núcleo",
+        "Prótons e nêutrons juntos",
+        "Elétrons na última camada, sempre",
+        "Prótons no núcleo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que representa o número de massa de um átomo?",
+      "opcoes": [
+        "A quantidade de elétrons da camada de valência",
+        "A soma do número de prótons e nêutrons",
+        "A quantidade de níveis eletrônicos",
+        "A massa apenas dos elétrons"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Na tabela periódica, os elementos de uma mesma família (grupo) geralmente apresentam:",
+      "opcoes": [
+        "O mesmo número de nêutrons",
+        "A mesma massa atômica",
+        "Propriedades químicas semelhantes",
+        "O mesmo número atômico"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é o símbolo químico do sódio?",
+      "opcoes": [
+        "Na",
+        "So",
+        "S",
+        "Sd"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 8,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual elemento químico tem o símbolo Fe?",
+      "opcoes": [
+        "Flúor",
+        "Fósforo",
+        "Frâncio",
+        "Ferro"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual família da tabela periódica reúne os gases nobres?",
+      "opcoes": [
+        "Grupo 1",
+        "Grupo 18",
+        "Grupo 2",
+        "Grupo 17"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é uma característica comum dos metais?",
+      "opcoes": [
+        "São sempre gases à temperatura ambiente",
+        "Não conduzem eletricidade",
+        "Geralmente conduzem bem calor e eletricidade",
+        "São todos quebradiços e sem brilho"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é uma ligação iônica?",
+      "opcoes": [
+        "A atração eletrostática entre íons de cargas opostas",
+        "O compartilhamento igual de elétrons entre átomos",
+        "A união de moléculas por forças magnéticas",
+        "A quebra do núcleo de um átomo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 12,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Em uma ligação covalente, os átomos geralmente:",
+      "opcoes": [
+        "Transferem todos os seus prótons",
+        "Formam sempre íons positivos",
+        "Perdem seus núcleos",
+        "Compartilham pares de elétrons"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 13,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a fórmula química da água?",
+      "opcoes": [
+        "CO₂",
+        "H₂O",
+        "NaCl",
+        "O₂"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 14,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a fórmula do gás carbônico?",
+      "opcoes": [
+        "CO",
+        "CaO",
+        "CO₂",
+        "C₂O"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual substância é conhecida popularmente como sal de cozinha?",
+      "opcoes": [
+        "Cloreto de sódio (NaCl)",
+        "Ácido clorídrico (HCl)",
+        "Carbonato de cálcio (CaCO₃)",
+        "Hidróxido de sódio (NaOH)"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 16,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é uma substância pura?",
+      "opcoes": [
+        "Um material que sempre é líquido",
+        "Uma mistura com várias fases",
+        "Um material formado apenas por elementos metálicos",
+        "Um material com composição química definida"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 17,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual alternativa apresenta uma mistura homogênea?",
+      "opcoes": [
+        "Água e óleo",
+        "Água com sal totalmente dissolvido",
+        "Areia e água",
+        "Granito"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual método pode ser usado para separar areia da água?",
+      "opcoes": [
+        "Destilação fracionada",
+        "Cromatografia gasosa",
+        "Filtração",
+        "Fusão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual método é adequado para separar líquidos miscíveis com diferentes temperaturas de ebulição?",
+      "opcoes": [
+        "Destilação fracionada",
+        "Filtração simples",
+        "Decantação de sólidos",
+        "Imantação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é uma solução química?",
+      "opcoes": [
+        "Uma substância sempre formada por dois gases",
+        "Uma mistura necessariamente heterogênea",
+        "Um composto que não pode ser separado",
+        "Uma mistura homogênea de soluto e solvente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 21,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Em uma solução de água com açúcar, qual componente atua como solvente?",
+      "opcoes": [
+        "Açúcar",
+        "Água",
+        "Ambos são necessariamente solutos",
+        "Nenhum deles"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que indica a concentração comum de uma solução, expressa em g/L?",
+      "opcoes": [
+        "A temperatura de congelamento",
+        "A quantidade de solvente em mol",
+        "A massa de soluto por volume de solução",
+        "A pressão exercida pelo recipiente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que significa dizer que uma solução está saturada, em determinada temperatura?",
+      "opcoes": [
+        "Ela contém a quantidade máxima de soluto que consegue dissolver nessas condições",
+        "Ela não contém soluto",
+        "Ela apresenta necessariamente duas fases gasosas",
+        "Ela possui sempre a mesma concentração de qualquer solução"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é pH?",
+      "opcoes": [
+        "Uma medida direta da massa de uma solução",
+        "Uma unidade de volume",
+        "A temperatura em que um líquido ferve",
+        "Uma medida relacionada à acidez ou basicidade de uma solução"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Em uma escala de pH usual a 25 °C, uma solução com pH 3 é considerada:",
+      "opcoes": [
+        "Neutra",
+        "Ácida",
+        "Básica",
+        "Metálica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual substância é classificada como uma base de Arrhenius?",
+      "opcoes": [
+        "HCl",
+        "CO₂",
+        "NaOH",
+        "CH₄"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Em uma reação de neutralização entre um ácido e uma base, os produtos geralmente incluem:",
+      "opcoes": [
+        "Sal e água",
+        "Somente oxigênio",
+        "Metal e hidrogênio",
+        "Duas bases"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 28,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é uma reação química?",
+      "opcoes": [
+        "Uma mudança que altera apenas o formato de um material",
+        "Uma mudança obrigatoriamente reversível",
+        "Apenas a dissolução de uma substância",
+        "Um processo em que substâncias são transformadas em outras"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Na equação química, o que os coeficientes estequiométricos indicam?",
+      "opcoes": [
+        "A cor dos produtos",
+        "As proporções em quantidade de matéria entre reagentes e produtos",
+        "A velocidade exata da reação",
+        "A temperatura ambiente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Por que uma equação química deve ser balanceada?",
+      "opcoes": [
+        "Para que todos os coeficientes sejam iguais a um",
+        "Para que os produtos tenham maior massa",
+        "Para respeitar a conservação dos átomos em uma reação",
+        "Para eliminar os reagentes da equação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a unidade do Sistema Internacional para quantidade de matéria?",
+      "opcoes": [
+        "Mol",
+        "Grama",
+        "Litro",
+        "Kelvin"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é aproximadamente a quantidade de partículas correspondente a 1 mol?",
+      "opcoes": [
+        "3,00 × 10⁸",
+        "1,00 × 10³",
+        "6,02 × 10²³ gramas",
+        "6,02 × 10²³ entidades"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é massa molar?",
+      "opcoes": [
+        "O volume ocupado por um gás",
+        "A massa de um mol de uma substância",
+        "A quantidade de prótons de um átomo",
+        "A densidade de um líquido"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual grandeza é calculada pela relação massa dividida pelo volume?",
+      "opcoes": [
+        "Pressão",
+        "Temperatura",
+        "Densidade",
+        "Concentração em mol/L"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a unidade de temperatura do Sistema Internacional?",
+      "opcoes": [
+        "Kelvin",
+        "Celsius",
+        "Fahrenheit",
+        "Caloria"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que acontece com a maioria dos materiais quando é aquecida, mantendo-se as demais condições?",
+      "opcoes": [
+        "Sua massa sempre dobra",
+        "Sua composição química sempre muda",
+        "Seu volume sempre diminui",
+        "Pode ocorrer dilatação térmica"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 37,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual equipamento é usado para medir a massa de uma amostra em laboratório?",
+      "opcoes": [
+        "Proveta",
+        "Balança",
+        "Bureta",
+        "Termômetro"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual vidraria é especialmente indicada para medir um volume fixo com alta precisão na preparação de soluções?",
+      "opcoes": [
+        "Béquer",
+        "Erlenmeyer",
+        "Balão volumétrico",
+        "Tubo de ensaio"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual equipamento permite adicionar um volume controlado de solução durante uma titulação?",
+      "opcoes": [
+        "Bureta",
+        "Funil comum",
+        "Almofariz",
+        "Vidro de relógio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a finalidade de uma capela de exaustão em um laboratório químico?",
+      "opcoes": [
+        "Aquecer todas as amostras uniformemente",
+        "Medir o pH de soluções",
+        "Armazenar vidrarias limpas",
+        "Reduzir a exposição a vapores e gases potencialmente perigosos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual atitude é adequada ao trabalhar em um laboratório de química?",
+      "opcoes": [
+        "Provar pequenas quantidades para identificar substâncias",
+        "Usar os equipamentos de proteção indicados e seguir os procedimentos",
+        "Pipetar líquidos com a boca",
+        "Misturar reagentes sem consultar orientações"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 42,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que deve ser feito ao ocorrer um derramamento de produto químico no laboratório?",
+      "opcoes": [
+        "Limpar imediatamente com as mãos desprotegidas",
+        "Ignorar se a quantidade parecer pequena",
+        "Seguir o procedimento de emergência, avisar o responsável e utilizar os recursos adequados",
+        "Misturar outro produto para neutralizar sem identificar a substância"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Por que os reagentes químicos devem estar identificados?",
+      "opcoes": [
+        "Para reconhecer seu conteúdo, perigos e cuidados de manuseio",
+        "Para alterar sua composição",
+        "Para dispensar o uso de fichas de segurança",
+        "Para permitir o armazenamento em qualquer local"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual grupo funcional caracteriza os álcoois na química orgânica?",
+      "opcoes": [
+        "Carbonila",
+        "Carboxila",
+        "Amina",
+        "Hidroxila ligada a carbono saturado"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é a fórmula geral dos alcanos de cadeia aberta e não cíclica?",
+      "opcoes": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual elemento está presente em todas as moléculas orgânicas?",
+      "opcoes": [
+        "Sódio",
+        "Ferro",
+        "Carbono",
+        "Hélio"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é um polímero?",
+      "opcoes": [
+        "Uma molécula ou material formado pela repetição de unidades menores chamadas monômeros",
+        "Um elemento químico da família dos halogênios",
+        "Uma mistura de gases nobres",
+        "Um tipo de ligação exclusivamente iônica"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 48,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual é um exemplo de aplicação industrial da química?",
+      "opcoes": [
+        "Apenas a fabricação de objetos de madeira",
+        "Somente a produção de energia solar",
+        "Exclusivamente o cultivo de plantas",
+        "A produção e o controle de qualidade de medicamentos, alimentos e materiais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "O que é tratamento de efluentes?",
+      "opcoes": [
+        "A mistura de resíduos industriais com água potável",
+        "O conjunto de processos para reduzir contaminantes antes do descarte ou reúso",
+        "A evaporação de toda a água sem controle",
+        "O armazenamento permanente de qualquer líquido em recipientes abertos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 50,
+      "tema": "Curso Técnico em Química",
+      "pergunta": "Qual prática contribui para a gestão responsável de resíduos químicos?",
+      "opcoes": [
+        "Descartar todos os resíduos na pia",
+        "Misturar resíduos incompatíveis para economizar recipientes",
+        "Segregar, identificar e destinar os resíduos conforme suas características e normas aplicáveis",
+        "Deixar recipientes sem rótulo para facilitar o acesso"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

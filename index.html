@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LARP QUIZ — Início</title>
+    <meta name="theme-color" content="#09090b">
+    <meta name="description" content="LARP QUIZ — escolha um tema e teste seus conhecimentos.">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="LARP QUIZ, início"><img src="assets/logo-larp-quiz.png" alt="LARP QUIZ"></a>
+        <nav class="topo-nav" aria-label="Principal">
+            <a href="index.html" aria-current="page">Início</a>
+            <a href="ranking.html">Ranking</a>
+        </nav>
+    </header>
+
+    <main class="pagina pagina-inicio">
+        <section class="intro">
+            <p class="intro-selo">O SEU PRÓXIMO DESAFIO COMEÇA AQUI</p>
+            <h1>Conhecimento em jogo. <span>Qual é o seu tema?</span></h1>
+            <p class="intro-texto">
+                Escolha seu nome, selecione um assunto e enfrente uma rodada de perguntas.
+                Cada tema terá seu próprio banco com até 50 questões.
+            </p>
+
+            <ul class="numeros" aria-label="O quiz em números">
+                <li><strong>10</strong>máximo de perguntas por rodada</li>
+                <li><strong id="totalBanco">50</strong>perguntas cadastradas</li>
+                <li><strong id="totalTemas">14</strong>temas no catálogo</li>
+            </ul>
+
+            <ul class="temas" id="listaTemas" aria-label="Temas disponíveis">
+                <li>Carregando temas...</li>
+            </ul>
+        </section>
+
+        <section class="ficha" aria-labelledby="ficha-titulo">
+            <h2 id="ficha-titulo">Identifique-se para jogar</h2>
+            <form action="temas.html" method="GET" class="formulario">
+                <div class="campo">
+                    <label for="username">Seu nome ou apelido</label>
+                    <input type="text" id="username" name="nome" placeholder="Como quer aparecer no ranking?" maxlength="30" required autocomplete="nickname">
+                    <p class="campo-ajuda">Depois de informar seu nome, você poderá escolher o tema do desafio.</p>
+                </div>
+                <button type="submit" class="btn btn-primario">Escolher tema <span aria-hidden="true">→</span></button>
+            </form>
+
+            <ol class="passos" aria-label="Como funciona">
+                <li><span><strong>Informe seu nome</strong> ou apelido para registrar sua pontuação.</span></li>
+                <li><span><strong>Escolha um tema</strong> entre as categorias disponíveis.</span></li>
+                <li><span><strong>Responda ao quiz</strong> e acompanhe seu resultado no ranking.</span></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="rodape"><p>LARP QUIZ <span>·</span> Conhecimento em jogo.</p></footer>
+    <script src="JS/home.js" defer></script>
+</body>
+</html>

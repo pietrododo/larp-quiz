@@ -1,0 +1,607 @@
+{
+  "tema": "Conhecimentos Gerais",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a capital do Brasil?",
+      "opcoes": [
+        "Rio de Janeiro",
+        "Brasília",
+        "São Paulo",
+        "Salvador"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o maior oceano do planeta?",
+      "opcoes": [
+        "Oceano Atlântico",
+        "Oceano Índico",
+        "Oceano Pacífico",
+        "Oceano Ártico"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em qual continente está localizado o Egito?",
+      "opcoes": [
+        "África",
+        "Europa",
+        "Ásia",
+        "Oceania"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o maior país do mundo em extensão territorial?",
+      "opcoes": [
+        "Canadá",
+        "China",
+        "Estados Unidos",
+        "Rússia"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual linha imaginária divide a Terra em hemisférios Norte e Sul?",
+      "opcoes": [
+        "Trópico de Capricórnio",
+        "Linha do Equador",
+        "Meridiano de Greenwich",
+        "Círculo Polar Ártico"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o idioma oficial predominante no Brasil?",
+      "opcoes": [
+        "Espanhol",
+        "Inglês",
+        "Português",
+        "Francês"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o planeta conhecido como Planeta Vermelho?",
+      "opcoes": [
+        "Marte",
+        "Vênus",
+        "Júpiter",
+        "Saturno"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 8,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o satélite natural da Terra?",
+      "opcoes": [
+        "Sol",
+        "Europa",
+        "Fobos",
+        "Lua"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual gás as plantas absorvem principalmente durante a fotossíntese?",
+      "opcoes": [
+        "Oxigênio",
+        "Gás carbônico",
+        "Nitrogênio",
+        "Hidrogênio"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual órgão do corpo humano é responsável por bombear o sangue?",
+      "opcoes": [
+        "Pulmão",
+        "Fígado",
+        "Coração",
+        "Estômago"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quantos ossos aproximadamente tem o corpo de um adulto?",
+      "opcoes": [
+        "206",
+        "150",
+        "300",
+        "98"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 12,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a unidade básica da vida?",
+      "opcoes": [
+        "Átomo",
+        "Tecido",
+        "Órgão",
+        "Célula"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 13,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A água pura, ao nível do mar, entra em ebulição aproximadamente a qual temperatura?",
+      "opcoes": [
+        "50 °C",
+        "100 °C",
+        "150 °C",
+        "200 °C"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 14,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a fórmula química da água?",
+      "opcoes": [
+        "CO₂",
+        "O₂",
+        "H₂O",
+        "NaCl"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual destes animais é um mamífero?",
+      "opcoes": [
+        "Golfinho",
+        "Tubarão",
+        "Polvo",
+        "Pinguim"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 16,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a principal estrela do nosso Sistema Solar?",
+      "opcoes": [
+        "Sirius",
+        "Alpha Centauri",
+        "Betelgeuse",
+        "Sol"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 17,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual movimento da Terra está relacionado à alternância entre dia e noite?",
+      "opcoes": [
+        "Translação",
+        "Rotação",
+        "Precessão",
+        "Nutação"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o maior órgão do corpo humano?",
+      "opcoes": [
+        "Coração",
+        "Fígado",
+        "Pele",
+        "Pulmão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quem proclamou a Independência do Brasil em 1822?",
+      "opcoes": [
+        "Dom Pedro I",
+        "Dom Pedro II",
+        "Tiradentes",
+        "Marechal Deodoro da Fonseca"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em que ano ocorreu a Proclamação da República no Brasil?",
+      "opcoes": [
+        "1822",
+        "1888",
+        "1930",
+        "1889"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 21,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual civilização antiga construiu as pirâmides de Gizé?",
+      "opcoes": [
+        "Romanos",
+        "Egípcios",
+        "Fenícios",
+        "Persas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A Revolução Industrial começou em qual país?",
+      "opcoes": [
+        "França",
+        "Alemanha",
+        "Inglaterra",
+        "Itália"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual documento de 1988 é conhecido como Constituição Cidadã no Brasil?",
+      "opcoes": [
+        "Constituição Federal de 1988",
+        "Código Civil de 1916",
+        "Tratado de Tordesilhas",
+        "Lei Áurea"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quem foi o primeiro presidente do Brasil?",
+      "opcoes": [
+        "Getúlio Vargas",
+        "Juscelino Kubitschek",
+        "Floriano Peixoto",
+        "Deodoro da Fonseca"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual acontecimento marcou o início da Segunda Guerra Mundial, em 1939?",
+      "opcoes": [
+        "A queda do Muro de Berlim",
+        "A invasão da Polônia pela Alemanha",
+        "A Revolução Russa",
+        "O ataque a Pearl Harbor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o resultado de 9 × 8?",
+      "opcoes": [
+        "64",
+        "70",
+        "72",
+        "81"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quanto é 25% de 200?",
+      "opcoes": [
+        "50",
+        "25",
+        "75",
+        "100"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 28,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quantos lados tem um hexágono?",
+      "opcoes": [
+        "Cinco",
+        "Sete",
+        "Oito",
+        "Seis"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o valor de π (pi) aproximado com duas casas decimais?",
+      "opcoes": [
+        "2,14",
+        "3,14",
+        "4,13",
+        "3,41"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o nome do resultado de uma adição?",
+      "opcoes": [
+        "Produto",
+        "Quociente",
+        "Soma",
+        "Diferença"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual instrumento é usado para medir a temperatura?",
+      "opcoes": [
+        "Termômetro",
+        "Barômetro",
+        "Anemômetro",
+        "Higrômetro"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual instrumento registra a pressão atmosférica?",
+      "opcoes": [
+        "Bússola",
+        "Termômetro",
+        "Pluviômetro",
+        "Barômetro"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual destes materiais é um bom condutor de eletricidade?",
+      "opcoes": [
+        "Borracha",
+        "Cobre",
+        "Madeira seca",
+        "Plástico"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Como é chamada a mudança do estado líquido para o gasoso?",
+      "opcoes": [
+        "Solidificação",
+        "Condensação",
+        "Vaporização",
+        "Fusão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a principal função das raízes de uma planta?",
+      "opcoes": [
+        "Fixar a planta e absorver água e sais minerais",
+        "Produzir sementes em todas as espécies",
+        "Realizar a polinização",
+        "Atrair insetos com cores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual bioma brasileiro é conhecido por sua grande biodiversidade e floresta tropical úmida?",
+      "opcoes": [
+        "Caatinga",
+        "Pampa",
+        "Pantanal",
+        "Amazônia"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 37,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual atitude contribui para economizar água?",
+      "opcoes": [
+        "Lavar calçadas diariamente com mangueira",
+        "Fechar a torneira enquanto escova os dentes",
+        "Deixar vazamentos sem conserto",
+        "Tomar banhos cada vez mais longos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O que significa reciclagem?",
+      "opcoes": [
+        "Queimar todo o lixo produzido",
+        "Misturar resíduos sem separação",
+        "Transformar resíduos em materiais ou produtos que possam ser utilizados novamente",
+        "Enterrar qualquer tipo de resíduo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a finalidade principal de uma vacina?",
+      "opcoes": [
+        "Estimular o sistema imunológico a desenvolver proteção contra uma doença",
+        "Substituir todos os medicamentos",
+        "Eliminar a necessidade de saneamento",
+        "Tratar fraturas ósseas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual destes hábitos ajuda a prevenir a transmissão de muitas doenças infecciosas?",
+      "opcoes": [
+        "Compartilhar objetos de higiene pessoal",
+        "Evitar a limpeza de ambientes",
+        "Consumir água sem procedência conhecida",
+        "Higienizar as mãos regularmente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O que representa a sigla ONU?",
+      "opcoes": [
+        "Organização Nacional Unificada",
+        "Organização das Nações Unidas",
+        "Ordem de Navegação Universal",
+        "Organização de Negócios Unidos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 42,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é uma função importante dos poderes Legislativo, Executivo e Judiciário?",
+      "opcoes": [
+        "Concentrar todas as decisões em uma única instituição",
+        "Substituir os governos municipais",
+        "Organizar e equilibrar as funções do Estado",
+        "Administrar somente empresas privadas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual atitude representa o exercício da cidadania?",
+      "opcoes": [
+        "Respeitar direitos, cumprir deveres e participar da vida em sociedade",
+        "Ignorar as leis e regras coletivas",
+        "Impedir a participação de outras pessoas",
+        "Danificar espaços públicos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O que é diversidade cultural?",
+      "opcoes": [
+        "A existência de uma única forma correta de manifestação cultural",
+        "A substituição de todas as tradições por uma só",
+        "A ausência de costumes e valores",
+        "A convivência de diferentes costumes, tradições, crenças e expressões culturais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual manifestação cultural brasileira é reconhecida como uma luta que combina elementos de dança, música e jogo?",
+      "opcoes": [
+        "Samba-enredo",
+        "Capoeira",
+        "Frevo",
+        "Bossa nova"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quem escreveu o livro 'Dom Casmurro'?",
+      "opcoes": [
+        "José de Alencar",
+        "Carlos Drummond de Andrade",
+        "Machado de Assis",
+        "Monteiro Lobato"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a língua mais falada no mundo em número de falantes nativos?",
+      "opcoes": [
+        "Chinês mandarim",
+        "Inglês",
+        "Espanhol",
+        "Hindi"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 48,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual esporte é disputado em uma quadra e utiliza uma rede no meio, com jogadores tentando fazer a bola tocar o chão do lado adversário?",
+      "opcoes": [
+        "Basquete",
+        "Handebol",
+        "Futsal",
+        "Voleibol"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quantos jogadores de cada equipe ficam em campo no início de uma partida oficial de futebol?",
+      "opcoes": [
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 50,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é o nome do processo de planejar, organizar, dirigir e controlar recursos para alcançar objetivos?",
+      "opcoes": [
+        "Fotossíntese",
+        "Sedimentação",
+        "Administração",
+        "Evaporação"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

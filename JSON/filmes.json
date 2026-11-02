@@ -1,0 +1,607 @@
+{
+  "tema": "Filmes",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Filmes",
+      "pergunta": "Quem dirigiu o filme Titanic, lançado em 1997?",
+      "opcoes": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Christopher Nolan",
+        "Martin Scorsese"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do brinquedo cowboy de Toy Story?",
+      "opcoes": [
+        "Buzz Lightyear",
+        "Sr. Cabeça de Batata",
+        "Woody",
+        "Rex"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Filmes",
+      "pergunta": "Em qual país fictício se passa grande parte de Pantera Negra?",
+      "opcoes": [
+        "Genóvia",
+        "Wakanda",
+        "Asgard",
+        "Gotham"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 4,
+      "tema": "Filmes",
+      "pergunta": "Quem é o protagonista principal da saga Harry Potter?",
+      "opcoes": [
+        "Ron Weasley",
+        "Neville Longbottom",
+        "Draco Malfoy",
+        "Harry Potter"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Filmes",
+      "pergunta": "Qual animal é o personagem principal de O Rei Leão chamado Simba?",
+      "opcoes": [
+        "Tigre",
+        "Leão",
+        "Lobo",
+        "Leopardo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do peixe-palhaço que procura seu filho no filme Procurando Nemo?",
+      "opcoes": [
+        "Dory",
+        "Gill",
+        "Marlin",
+        "Bruce"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Filmes",
+      "pergunta": "Quem dirigiu Jurassic Park: Parque dos Dinossauros, de 1993?",
+      "opcoes": [
+        "George Lucas",
+        "Tim Burton",
+        "Steven Spielberg",
+        "Ridley Scott"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 8,
+      "tema": "Filmes",
+      "pergunta": "Qual personagem da Disney tem poderes de gelo em Frozen?",
+      "opcoes": [
+        "Anna",
+        "Elsa",
+        "Rapunzel",
+        "Moana"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 9,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do arqueólogo interpretado por Harrison Ford na famosa franquia de aventura?",
+      "opcoes": [
+        "Jack Ryan",
+        "Indiana Jones",
+        "Han Solo",
+        "Rick Deckard"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Filmes",
+      "pergunta": "Em qual filme aparece a frase famosa 'Que a Força esteja com você'?",
+      "opcoes": [
+        "Star Wars",
+        "Star Trek",
+        "Duna",
+        "Blade Runner"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 11,
+      "tema": "Filmes",
+      "pergunta": "Quem interpreta o personagem Homem de Ferro no Universo Cinematográfico Marvel?",
+      "opcoes": [
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 12,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do reino fictício governado por Aragorn no final de O Senhor dos Anéis?",
+      "opcoes": [
+        "Rohan",
+        "Gondor",
+        "Mordor",
+        "Valfenda"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 13,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do ogro protagonista da franquia Shrek?",
+      "opcoes": [
+        "Fiona",
+        "Burro",
+        "Shrek",
+        "Lord Farquaad"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 14,
+      "tema": "Filmes",
+      "pergunta": "Em Ratatouille, qual é o talento especial do rato Remy?",
+      "opcoes": [
+        "Pintar quadros",
+        "Cozinhar",
+        "Tocar piano",
+        "Pilotar aviões"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 15,
+      "tema": "Filmes",
+      "pergunta": "Qual filme de animação apresenta a personagem Alegria e outras emoções que vivem na mente de uma menina?",
+      "opcoes": [
+        "Soul",
+        "Divertida Mente",
+        "Viva: A Vida é uma Festa",
+        "Elementos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 16,
+      "tema": "Filmes",
+      "pergunta": "Quem dirigiu o filme A Viagem de Chihiro?",
+      "opcoes": [
+        "Makoto Shinkai",
+        "Mamoru Hosoda",
+        "Hayao Miyazaki",
+        "Satoshi Kon"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 17,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do vilão principal do primeiro filme dos Vingadores, de 2012?",
+      "opcoes": [
+        "Ultron",
+        "Thanos",
+        "Loki",
+        "Ronan"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 18,
+      "tema": "Filmes",
+      "pergunta": "Em De Volta para o Futuro, qual é o sobrenome do cientista conhecido como Doc?",
+      "opcoes": [
+        "Brown",
+        "Parker",
+        "Bennett",
+        "Wilson"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 19,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do filme de 1975 dirigido por Steven Spielberg sobre um tubarão que aterroriza uma cidade litorânea?",
+      "opcoes": [
+        "Tubarão (Jaws)",
+        "Moby Dick",
+        "Mar Aberto",
+        "Pânico no Lago"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Filmes",
+      "pergunta": "Qual atriz interpreta Katniss Everdeen nos filmes Jogos Vorazes?",
+      "opcoes": [
+        "Emma Watson",
+        "Jennifer Lawrence",
+        "Shailene Woodley",
+        "Kristen Stewart"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 21,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome da escola de magia frequentada por Harry Potter?",
+      "opcoes": [
+        "Beauxbatons",
+        "Durmstrang",
+        "Hogwarts",
+        "Ilvermorny"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 22,
+      "tema": "Filmes",
+      "pergunta": "Em qual cidade fictícia vive o Batman?",
+      "opcoes": [
+        "Metrópolis",
+        "Central City",
+        "Gotham City",
+        "Star City"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do robô protagonista do filme da Pixar lançado em 2008?",
+      "opcoes": [
+        "EVE",
+        "R2-D2",
+        "WALL·E",
+        "Baymax"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 24,
+      "tema": "Filmes",
+      "pergunta": "Qual filme acompanha um jovem que aprende a controlar os dinossauros em uma ilha?",
+      "opcoes": [
+        "King Kong",
+        "Jurassic World",
+        "Godzilla",
+        "A Era do Gelo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 25,
+      "tema": "Filmes",
+      "pergunta": "Quem interpreta Jack Sparrow na franquia Piratas do Caribe?",
+      "opcoes": [
+        "Orlando Bloom",
+        "Geoffrey Rush",
+        "Johnny Depp",
+        "Javier Bardem"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 26,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome da irmã de Thor no filme Thor: Ragnarok?",
+      "opcoes": [
+        "Frigga",
+        "Sif",
+        "Hela",
+        "Jane Foster"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Filmes",
+      "pergunta": "Em Coco, qual é o sonho do menino Miguel?",
+      "opcoes": [
+        "Ser jogador de futebol",
+        "Ser músico",
+        "Ser astronauta",
+        "Ser chef"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 28,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do planeta desértico central na história de Duna?",
+      "opcoes": [
+        "Krypton",
+        "Arrakis",
+        "Tatooine",
+        "Pandora"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 29,
+      "tema": "Filmes",
+      "pergunta": "Qual filme de Christopher Nolan apresenta um grupo que entra nos sonhos das pessoas?",
+      "opcoes": [
+        "Interestelar",
+        "O Grande Truque",
+        "A Origem",
+        "Tenet"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 30,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do protagonista do filme Forrest Gump?",
+      "opcoes": [
+        "Forrest Gump",
+        "Benjamin Button",
+        "Andy Dufresne",
+        "Edward Bloom"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 31,
+      "tema": "Filmes",
+      "pergunta": "Em Monstros S.A., qual é o nome do monstro azul e grande?",
+      "opcoes": [
+        "Mike Wazowski",
+        "Sullivan",
+        "Randall",
+        "Roz"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 32,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome da princesa protagonista do filme Valente, da Pixar?",
+      "opcoes": [
+        "Elsa",
+        "Merida",
+        "Mulan",
+        "Aurora"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 33,
+      "tema": "Filmes",
+      "pergunta": "Qual ator interpretou o Coringa no filme Batman: O Cavaleiro das Trevas, de 2008?",
+      "opcoes": [
+        "Joaquin Phoenix",
+        "Jack Nicholson",
+        "Heath Ledger",
+        "Jared Leto"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 34,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do hotel em que se passa grande parte de O Iluminado?",
+      "opcoes": [
+        "Bates",
+        "Overlook",
+        "Continental",
+        "Transilvânia"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 35,
+      "tema": "Filmes",
+      "pergunta": "Qual filme de animação acompanha uma família de super-heróis chamada Os Incríveis?",
+      "opcoes": [
+        "Megamente",
+        "Os Incríveis",
+        "Operação Big Hero",
+        "Detona Ralph"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 36,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do boneco de neve de Frozen?",
+      "opcoes": [
+        "Sven",
+        "Kristoff",
+        "Olaf",
+        "Marshmallow"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 37,
+      "tema": "Filmes",
+      "pergunta": "Em qual filme um jovem chamado Miles Morales se torna o Homem-Aranha?",
+      "opcoes": [
+        "Homem-Aranha: Sem Volta para Casa",
+        "Homem-Aranha no Aranhaverso",
+        "O Espetacular Homem-Aranha",
+        "Homem-Aranha 2"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do navio no filme Titanic?",
+      "opcoes": [
+        "Britannic",
+        "Queen Mary",
+        "RMS Titanic",
+        "Olympic"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Filmes",
+      "pergunta": "Quem dirigiu O Poderoso Chefão, lançado em 1972?",
+      "opcoes": [
+        "Francis Ford Coppola",
+        "Stanley Kubrick",
+        "Alfred Hitchcock",
+        "Brian De Palma"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do protagonista de Matrix, interpretado por Keanu Reeves?",
+      "opcoes": [
+        "Morpheus",
+        "Neo",
+        "Agent Smith",
+        "Cypher"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 41,
+      "tema": "Filmes",
+      "pergunta": "Em Kung Fu Panda, qual animal é Po?",
+      "opcoes": [
+        "Tigre",
+        "Macaco",
+        "Panda",
+        "Urso-pardo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 42,
+      "tema": "Filmes",
+      "pergunta": "Qual filme musical acompanha a história de uma família colombiana com dons especiais?",
+      "opcoes": [
+        "Encanto",
+        "Viva: A Vida é uma Festa",
+        "Moana",
+        "A Princesa e o Sapo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 43,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do garoto que encontra o gênio no filme Aladdin?",
+      "opcoes": [
+        "Aladdin",
+        "Abu",
+        "Jafar",
+        "Sultão"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Filmes",
+      "pergunta": "Qual é a profissão de Anton Ego no filme Ratatouille?",
+      "opcoes": [
+        "Chef de cozinha",
+        "Crítico gastronômico",
+        "Garçom",
+        "Dono do restaurante"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 45,
+      "tema": "Filmes",
+      "pergunta": "Em Interestelar, qual é o nome da filha de Cooper?",
+      "opcoes": [
+        "Amelia",
+        "Murph",
+        "Brand",
+        "TARS"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Filmes",
+      "pergunta": "Qual filme tem como personagem principal um robô inflável cuidador chamado Baymax?",
+      "opcoes": [
+        "Operação Big Hero",
+        "Robôs",
+        "WALL·E",
+        "Gigantes de Aço"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 47,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome do leão vilão de O Rei Leão?",
+      "opcoes": [
+        "Mufasa",
+        "Scar",
+        "Zazu",
+        "Rafiki"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 48,
+      "tema": "Filmes",
+      "pergunta": "Em A Fantástica Fábrica de Chocolate, quem é o excêntrico dono da fábrica?",
+      "opcoes": [
+        "Willy Wonka",
+        "Hagrid",
+        "Geppetto",
+        "Carl Fredricksen"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 49,
+      "tema": "Filmes",
+      "pergunta": "Qual filme de animação tem uma casa que voa com balões e um senhor chamado Carl?",
+      "opcoes": [
+        "Up: Altas Aventuras",
+        "O Bom Dinossauro",
+        "Viva",
+        "Procurando Dory"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 50,
+      "tema": "Filmes",
+      "pergunta": "Qual é o nome da princesa guerreira interpretada por Gal Gadot no universo DC?",
+      "opcoes": [
+        "Supergirl",
+        "Mulher-Maravilha",
+        "Batgirl",
+        "Mera"
+      ],
+      "resposta_correta": 1
+    }
+  ]
+}

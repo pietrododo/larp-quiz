@@ -1,0 +1,607 @@
+{
+  "tema": "Meio Ambiente",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é uma das principais funções do técnico em Meio Ambiente?",
+      "opcoes": [
+        "Definir o clima de uma região",
+        "Substituir todos os órgãos de fiscalização",
+        "Acompanhar e avaliar aspectos ambientais, contribuindo para a prevenção e redução de impactos",
+        "Autorizar sozinho qualquer obra pública"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 2,
+      "tema": "Meio Ambiente",
+      "pergunta": "Quais são os dois grandes grupos de componentes de um ecossistema?",
+      "opcoes": [
+        "Fatores sólidos e líquidos",
+        "Fatores bióticos e abióticos",
+        "Fatores renováveis e não renováveis",
+        "Fatores urbanos e industriais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 3,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é biodiversidade?",
+      "opcoes": [
+        "Apenas o número de árvores de uma floresta",
+        "A variedade de formas de vida, genes e ecossistemas",
+        "A variedade de tipos de solo de uma propriedade",
+        "A quantidade de prédios em uma cidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 4,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que significa habitat de uma espécie?",
+      "opcoes": [
+        "O local ou ambiente onde ela vive",
+        "O papel que ela exerce na cadeia alimentar",
+        "O conjunto de seus genes",
+        "O período do ano em que se reproduz"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 5,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em uma cadeia alimentar, qual é o papel dos organismos produtores?",
+      "opcoes": [
+        "Decompor exclusivamente materiais artificiais",
+        "Transformar animais em minerais",
+        "Produzir matéria orgânica, geralmente por fotossíntese",
+        "Alimentar-se apenas de consumidores secundários"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 6,
+      "tema": "Meio Ambiente",
+      "pergunta": "Quais organismos atuam como decompositores em muitos ecossistemas?",
+      "opcoes": [
+        "Somente plantas com flores",
+        "Rochas e minerais",
+        "Fungos e bactérias",
+        "Apenas aves e mamíferos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que caracteriza a eutrofização de um corpo d'água?",
+      "opcoes": [
+        "Enriquecimento excessivo por nutrientes, podendo provocar proliferação de algas e queda do oxigênio",
+        "Aumento da quantidade de areia no fundo sem alteração química",
+        "Redução natural da temperatura da água",
+        "Evaporação completa da água em poucos minutos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 8,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é bioacumulação?",
+      "opcoes": [
+        "Decomposição rápida de folhas no solo",
+        "Aumento da biodiversidade em uma área",
+        "Transformação de água salgada em água doce",
+        "Acúmulo de uma substância em um organismo ao longo do tempo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é uma bacia hidrográfica?",
+      "opcoes": [
+        "Um reservatório artificial utilizado apenas para irrigação",
+        "Um sistema de tubulações dentro de uma residência",
+        "Área do território drenada por um rio principal e seus afluentes",
+        "Uma área cercada exclusivamente por água salgada"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 10,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é uma função importante da mata ciliar?",
+      "opcoes": [
+        "Impedir toda infiltração de água no solo",
+        "Proteger as margens dos rios, reduzir a erosão e ajudar a manter a qualidade da água",
+        "Aumentar o assoreamento dos rios",
+        "Substituir o tratamento de esgoto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 11,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é erosão do solo?",
+      "opcoes": [
+        "Desgaste e transporte de partículas do solo pela água, pelo vento ou por outros agentes",
+        "Formação de nuvens sobre áreas agrícolas",
+        "Aumento da fertilidade causado exclusivamente por adubação",
+        "Processo de transformação de água em vapor"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 12,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que pode contribuir diretamente para o assoreamento de um rio?",
+      "opcoes": [
+        "A coleta adequada de resíduos sólidos",
+        "O transporte e o depósito de sedimentos no leito",
+        "A preservação da vegetação nas margens",
+        "A redução do escoamento superficial"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 13,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a finalidade da etapa de desinfecção no tratamento de água?",
+      "opcoes": [
+        "Reduzir ou inativar microrganismos que podem causar doenças",
+        "Retirar exclusivamente partículas grandes por peneiramento",
+        "Aumentar a salinidade da água",
+        "Adicionar nutrientes para estimular algas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 14,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que a turbidez elevada pode indicar em uma amostra de água?",
+      "opcoes": [
+        "Presença garantida de oxigênio em excesso",
+        "Ausência total de sais minerais",
+        "Temperatura necessariamente abaixo de zero",
+        "Presença de partículas em suspensão que reduzem a transparência"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 15,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em uma escala de pH convencional, uma solução com pH 5 é considerada",
+      "opcoes": [
+        "Ácida",
+        "Sempre tóxica, independentemente da substância",
+        "Básica",
+        "Neutra"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 16,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que o oxigênio dissolvido é um parâmetro importante na avaliação da água?",
+      "opcoes": [
+        "Porque determina sozinho a cor da água",
+        "Porque mede diretamente a quantidade de plástico na água",
+        "Porque muitos organismos aquáticos dependem dele para a respiração",
+        "Porque impede qualquer tipo de evaporação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 17,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que a Demanda Bioquímica de Oxigênio (DBO) indica em uma amostra de água?",
+      "opcoes": [
+        "A quantidade de oxigênio presente no ar acima do rio",
+        "A concentração de areia no fundo do recipiente",
+        "A quantidade de oxigênio consumida por microrganismos na decomposição da matéria orgânica biodegradável",
+        "A velocidade de evaporação da água"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 18,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é o objetivo principal do tratamento de esgoto?",
+      "opcoes": [
+        "Eliminar a necessidade de redes de coleta",
+        "Remover ou reduzir poluentes antes do lançamento ou reúso adequado",
+        "Transformar todo esgoto em água potável sem etapas adicionais",
+        "Aumentar a quantidade de resíduos no corpo receptor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 19,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em geral, o tratamento biológico secundário de esgoto utiliza",
+      "opcoes": [
+        "Imãs para retirar sais dissolvidos",
+        "Somente peneiras para reter objetos grandes",
+        "Apenas aquecimento até a água evaporar",
+        "Microrganismos para degradar matéria orgânica"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 20,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é saneamento básico?",
+      "opcoes": [
+        "Somente a construção de hospitais",
+        "Conjunto de serviços que inclui abastecimento de água, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos e drenagem de águas pluviais",
+        "Exclusivamente o fornecimento de energia elétrica",
+        "Apenas a limpeza de ruas e praças"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 21,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual gás é liberado em grande quantidade pela queima de combustíveis fósseis e contribui para o efeito estufa?",
+      "opcoes": [
+        "Oxigênio (O₂)",
+        "Dióxido de carbono (CO₂)",
+        "Neônio (Ne)",
+        "Hélio (He)"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a principal função da camada de ozônio na estratosfera?",
+      "opcoes": [
+        "Produzir todo o oxigênio utilizado pelos seres vivos",
+        "Aquecer diretamente os oceanos durante a noite",
+        "Absorver grande parte da radiação ultravioleta nociva do Sol",
+        "Impedir a ocorrência de chuvas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Meio Ambiente",
+      "pergunta": "Quais poluentes estão associados à formação da chuva ácida?",
+      "opcoes": [
+        "Óxidos de enxofre e de nitrogênio",
+        "Gás hidrogênio e argônio",
+        "Oxigênio e vapor de água",
+        "Hélio e neônio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Meio Ambiente",
+      "pergunta": "O material particulado presente no ar pode ser prejudicial principalmente porque",
+      "opcoes": [
+        "Transforma automaticamente o ar em oxigênio puro",
+        "Pode penetrar no sistema respiratório e agravar problemas de saúde",
+        "É sempre composto apenas por vapor de água",
+        "Impede a formação de qualquer nuvem"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 25,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a finalidade da coleta seletiva?",
+      "opcoes": [
+        "Misturar todos os resíduos em um único recipiente",
+        "Aumentar o volume enviado aos rios",
+        "Eliminar a necessidade de reduzir o consumo",
+        "Separar resíduos conforme suas características para facilitar reaproveitamento, reciclagem e destinação adequada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 26,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual dos materiais abaixo é geralmente reciclável quando está limpo e corretamente separado?",
+      "opcoes": [
+        "Guardanapo engordurado",
+        "Lata de alumínio",
+        "Papel higiênico usado",
+        "Papel carbono usado"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 27,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é compostagem?",
+      "opcoes": [
+        "Queima de resíduos plásticos a céu aberto",
+        "Armazenamento de esgoto sem tratamento",
+        "Processo biológico de transformação de resíduos orgânicos em composto que pode ser usado como condicionador do solo",
+        "Mistura de pilhas com restos de alimentos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 28,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é um exemplo de resíduo que exige cuidado especial por poder conter substâncias perigosas?",
+      "opcoes": [
+        "Solvente químico usado",
+        "Folhas secas limpas",
+        "Casca de banana",
+        "Papelão limpo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 29,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é logística reversa?",
+      "opcoes": [
+        "Transporte de mercadorias apenas do fabricante para a loja",
+        "Sistema que viabiliza o retorno de produtos e embalagens após o uso para reaproveitamento ou destinação adequada",
+        "Descarte de produtos em terrenos baldios",
+        "Separação de pessoas em filas de atendimento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é uma diferença importante entre aterro sanitário e lixão?",
+      "opcoes": [
+        "O aterro sanitário é sempre um depósito a céu aberto sem controle",
+        "Não existe diferença entre os dois",
+        "O lixão trata todos os resíduos antes de recebê-los",
+        "O aterro sanitário possui estruturas e controles ambientais; o lixão não tem controle adequado da disposição"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 31,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é chorume em um aterro de resíduos?",
+      "opcoes": [
+        "Gás usado para iluminar ruas",
+        "Água potável armazenada em caixas",
+        "Material usado exclusivamente para pavimentar estradas",
+        "Líquido gerado pela decomposição dos resíduos e pela passagem de água através deles"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 32,
+      "tema": "Meio Ambiente",
+      "pergunta": "O princípio dos 3 Rs da sustentabilidade corresponde a",
+      "opcoes": [
+        "Recolher, remover e rejeitar",
+        "Reduzir, reutilizar e reciclar",
+        "Reagir, resfriar e remover",
+        "Replantar, recuperar e retalhar"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 33,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual lei instituiu a Política Nacional de Resíduos Sólidos no Brasil?",
+      "opcoes": [
+        "Lei nº 6.938/1981",
+        "Lei nº 9.605/1998",
+        "Lei nº 12.305/2010",
+        "Lei nº 9.433/1997"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 34,
+      "tema": "Meio Ambiente",
+      "pergunta": "A Política Nacional do Meio Ambiente foi instituída pela",
+      "opcoes": [
+        "Lei nº 8.069/1990",
+        "Lei nº 10.257/2001",
+        "Lei nº 6.938/1981",
+        "Lei nº 12.305/2010"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Meio Ambiente",
+      "pergunta": "O artigo 225 da Constituição Federal brasileira estabelece que",
+      "opcoes": [
+        "Os recursos naturais não precisam de proteção legal",
+        "A proteção ambiental é responsabilidade exclusiva das empresas",
+        "A preservação ambiental é dever apenas de visitantes de parques",
+        "Todos têm direito ao meio ambiente ecologicamente equilibrado e o dever de defendê-lo e preservá-lo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 36,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é o objetivo principal do Sistema Nacional de Unidades de Conservação (SNUC), instituído pela Lei nº 9.985/2000?",
+      "opcoes": [
+        "Organizar e estabelecer critérios para a criação, implantação e gestão de unidades de conservação",
+        "Definir o currículo de cursos técnicos",
+        "Controlar apenas o transporte coletivo urbano",
+        "Regular exclusivamente o comércio exterior"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 37,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que são Áreas de Preservação Permanente (APPs)?",
+      "opcoes": [
+        "Áreas protegidas que desempenham funções ambientais como proteger água, solo e biodiversidade",
+        "Áreas destinadas obrigatoriamente à mineração",
+        "Terrenos sem qualquer função ecológica",
+        "Áreas onde toda vegetação deve ser removida"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 38,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é uma finalidade da Reserva Legal em uma propriedade rural?",
+      "opcoes": [
+        "Substituir todas as áreas de produção agrícola",
+        "Permitir a retirada de toda a vegetação nativa",
+        "Servir exclusivamente como estacionamento de máquinas",
+        "Conservar vegetação nativa e contribuir para a conservação da biodiversidade e dos processos ecológicos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 39,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é um Estudo de Impacto Ambiental (EIA)?",
+      "opcoes": [
+        "Estudo técnico que identifica, prevê e avalia impactos ambientais de atividades ou empreendimentos potencialmente causadores de significativa degradação",
+        "Relatório contábil sobre os lucros de uma empresa",
+        "Pesquisa feita apenas para medir a opinião de consumidores",
+        "Documento que calcula somente o preço de terrenos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a finalidade do Relatório de Impacto Ambiental (RIMA)?",
+      "opcoes": [
+        "Definir o salário dos trabalhadores do empreendimento",
+        "Substituir todos os estudos técnicos por uma lista de compras",
+        "Registrar exclusivamente as despesas de uma obra",
+        "Apresentar as conclusões do EIA em linguagem acessível ao público"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é uma medida mitigadora em um projeto ambiental?",
+      "opcoes": [
+        "Ação destinada a evitar, reduzir ou controlar impactos ambientais negativos",
+        "Atividade sem relação com os impactos identificados",
+        "Documento utilizado somente para divulgar propaganda",
+        "Ação que aumenta intencionalmente a poluição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 42,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que realizar o monitoramento ambiental?",
+      "opcoes": [
+        "Impedir a coleta de dados",
+        "Substituir a necessidade de planejamento",
+        "Garantir que um ambiente nunca sofrerá mudanças naturais",
+        "Acompanhar condições ambientais ao longo do tempo e verificar tendências ou alterações"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 43,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é um dos objetivos da educação ambiental?",
+      "opcoes": [
+        "Estimular o desperdício de recursos naturais",
+        "Substituir todas as disciplinas escolares por atividades industriais",
+        "Impedir a participação da comunidade",
+        "Promover conhecimentos, valores e atitudes que incentivem a conservação do meio ambiente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 44,
+      "tema": "Meio Ambiente",
+      "pergunta": "O conceito de desenvolvimento sustentável busca",
+      "opcoes": [
+        "Impedir toda atividade econômica",
+        "Priorizar o consumo ilimitado de recursos",
+        "Utilizar recursos naturais sem considerar sua reposição",
+        "Atender às necessidades atuais sem comprometer a capacidade das futuras gerações de atenderem às próprias necessidades"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual prática contribui para economizar água em uma instalação?",
+      "opcoes": [
+        "Consertar vazamentos e instalar dispositivos economizadores",
+        "Descartar óleo na pia",
+        "Manter torneiras abertas sem necessidade",
+        "Lavar calçadas diariamente com mangueira"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 46,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual das fontes abaixo é considerada renovável quando manejada adequadamente?",
+      "opcoes": [
+        "Gás natural fóssil",
+        "Energia solar",
+        "Petróleo",
+        "Carvão mineral"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 47,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é um indicador ambiental?",
+      "opcoes": [
+        "Um tipo de resíduo orgânico",
+        "Uma informação ou medida usada para acompanhar condições e desempenho ambiental",
+        "Uma autorização automática para desmatar",
+        "Um equipamento destinado somente ao transporte de pessoas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 48,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em uma avaliação de risco ambiental, o que deve ser considerado?",
+      "opcoes": [
+        "A possibilidade de ocorrência de um evento e a gravidade de suas consequências",
+        "Somente o número de visitantes",
+        "Exclusivamente o valor de mercado do terreno",
+        "Apenas a aparência visual do local"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 49,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual atitude é adequada diante de um vazamento de produto químico em uma empresa?",
+      "opcoes": [
+        "Ignorar o vazamento se ele parecer pequeno",
+        "Tocar no material para identificar pelo cheiro",
+        "Seguir o plano de emergência, isolar a área e acionar a equipe responsável, utilizando procedimentos e proteção apropriados",
+        "Lavar o produto diretamente para o bueiro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 50,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que o inventário de resíduos é importante para uma organização?",
+      "opcoes": [
+        "Serve para misturar resíduos perigosos e comuns",
+        "Elimina a necessidade de registrar a destinação",
+        "Permite conhecer os tipos e as quantidades geradas e planejar redução e destinação adequada",
+        "É usado apenas para calcular o consumo de energia dos funcionários"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

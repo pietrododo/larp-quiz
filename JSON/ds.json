@@ -1,0 +1,607 @@
+{
+  "tema": "Desenvolvimento de Sistemas",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é o principal objetivo de um algoritmo?",
+      "opcoes": [
+        "Descrever uma sequência finita de passos para resolver um problema",
+        "Armazenar todos os arquivos de um computador",
+        "Substituir o sistema operacional",
+        "Desenhar apenas a aparência de um programa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 2,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em lógica de programação, uma variável é usada para:",
+      "opcoes": [
+        "Apagar instruções antigas",
+        "Guardar um valor que pode ser utilizado pelo programa",
+        "Conectar o computador à internet",
+        "Converter automaticamente qualquer código em imagem"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 3,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual estrutura de controle permite executar um bloco de código somente quando uma condição é verdadeira?",
+      "opcoes": [
+        "Sequência",
+        "Comentário",
+        "Decisão (if/else)",
+        "Declaração de função"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 4,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é um laço de repetição (loop)?",
+      "opcoes": [
+        "Um comando que encerra o programa sempre",
+        "Uma estrutura que repete instruções enquanto uma condição ou quantidade permitir",
+        "Um tipo de arquivo de imagem",
+        "Uma ferramenta exclusiva de banco de dados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 5,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual operador lógico representa a operação E (AND) em muitas linguagens, como JavaScript e C?",
+      "opcoes": [
+        "||",
+        "!",
+        "==",
+        "&&"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 6,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a finalidade de uma função em um programa?",
+      "opcoes": [
+        "Agrupar instruções para realizar uma tarefa e permitir seu reaproveitamento",
+        "Aumentar obrigatoriamente o tamanho do arquivo",
+        "Impedir o uso de variáveis",
+        "Substituir o hardware do computador"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 7,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é um parâmetro de uma função?",
+      "opcoes": [
+        "O resultado exibido pelo monitor",
+        "Um valor recebido pela função para ser utilizado durante sua execução",
+        "O nome do sistema operacional",
+        "Uma falha que interrompe o código"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 8,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em programação, qual é a função de um comentário?",
+      "opcoes": [
+        "Executar uma instrução mais rapidamente",
+        "Criar automaticamente uma variável",
+        "Registrar explicações no código, sem fazer parte da execução normal",
+        "Criptografar o programa"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 9,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual alternativa descreve corretamente um tipo de dado booleano?",
+      "opcoes": [
+        "Armazena somente textos longos",
+        "Armazena valores de verdadeiro ou falso",
+        "Armazena obrigatoriamente imagens",
+        "Armazena apenas números decimais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa depurar (debugar) um programa?",
+      "opcoes": [
+        "Procurar, identificar e corrigir erros no código",
+        "Publicar o programa em uma loja",
+        "Desligar o computador",
+        "Apagar todos os testes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 11,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a principal função do HTML em uma página web?",
+      "opcoes": [
+        "Controlar o banco de dados do servidor",
+        "Definir a estrutura e o conteúdo da página",
+        "Criar animações 3D obrigatoriamente",
+        "Gerenciar a conexão Wi-Fi"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 12,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual tecnologia é usada principalmente para definir cores, fontes, espaçamentos e layouts de páginas web?",
+      "opcoes": [
+        "SQL",
+        "HTML",
+        "CSS",
+        "DNS"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 13,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual linguagem é comumente utilizada no navegador para adicionar interatividade às páginas web?",
+      "opcoes": [
+        "JavaScript",
+        "Assembly",
+        "SQL",
+        "XML Schema"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 14,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "No HTML, qual elemento é utilizado para criar um link para outra página ou endereço?",
+      "opcoes": [
+        "<img>",
+        "<a>",
+        "<table>",
+        "<input>"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 15,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "No CSS, qual propriedade altera a cor do texto de um elemento?",
+      "opcoes": [
+        "font-style",
+        "background-image",
+        "text-align",
+        "color"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 16,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em JavaScript, qual palavra-chave declara uma variável cujo valor não pode ser reatribuído?",
+      "opcoes": [
+        "let",
+        "var",
+        "const",
+        "change"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 17,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual método JavaScript seleciona um elemento HTML pelo valor de seu atributo id?",
+      "opcoes": [
+        "document.getElementById()",
+        "window.getClass()",
+        "console.get()",
+        "html.findId()"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 18,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual evento JavaScript costuma ser utilizado para detectar um clique do usuário em um botão?",
+      "opcoes": [
+        "loadfile",
+        "click",
+        "hovered",
+        "print"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 19,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é responsividade no desenvolvimento web?",
+      "opcoes": [
+        "A capacidade de uma página se adaptar a diferentes tamanhos de tela",
+        "A obrigação de usar somente imagens",
+        "A execução do site sem HTML",
+        "A exclusão de estilos CSS em celulares"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa a sigla UX no desenvolvimento de sistemas?",
+      "opcoes": [
+        "User Extension",
+        "Unified XML",
+        "User Experience (experiência do usuário)",
+        "Universal Execution"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 21,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a finalidade principal de um banco de dados?",
+      "opcoes": [
+        "Armazenar e organizar dados para que possam ser consultados e atualizados",
+        "Aumentar a resolução da tela",
+        "Substituir todos os programas do computador",
+        "Impedir o compartilhamento de informações"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 22,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em um banco de dados relacional, uma tabela é organizada principalmente em:",
+      "opcoes": [
+        "Slides e páginas",
+        "Linhas e colunas",
+        "Pastas e atalhos",
+        "Imagens e vídeos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 23,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Para que serve uma chave primária (PRIMARY KEY) em uma tabela?",
+      "opcoes": [
+        "Identificar unicamente cada registro",
+        "Armazenar cópias de segurança",
+        "Ordenar textos automaticamente",
+        "Permitir valores repetidos em todos os registros"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual comando SQL é utilizado para consultar dados de uma tabela?",
+      "opcoes": [
+        "UPDATE",
+        "INSERT",
+        "SELECT",
+        "DELETE"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 25,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual cláusula SQL permite filtrar registros de acordo com uma condição?",
+      "opcoes": [
+        "ORDER BY",
+        "WHERE",
+        "VALUES",
+        "CREATE"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual comando SQL é utilizado para inserir novos registros em uma tabela?",
+      "opcoes": [
+        "INSERT INTO",
+        "SELECT",
+        "DROP TABLE",
+        "ORDER BY"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 27,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é uma chave estrangeira (FOREIGN KEY)?",
+      "opcoes": [
+        "Uma senha para acessar o computador",
+        "Uma coluna que estabelece uma relação com uma chave de outra tabela",
+        "Um arquivo exportado do banco de dados",
+        "Um comando para apagar o banco inteiro"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 28,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa a sigla SGBD?",
+      "opcoes": [
+        "Sistema Geral de Backup Digital",
+        "Servidor Gráfico de Busca",
+        "Sistema de Gerenciamento de Banco de Dados",
+        "Software de Geração de Boletos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 29,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é uma vantagem da normalização de bancos de dados relacionais?",
+      "opcoes": [
+        "Aumentar a repetição desnecessária de dados",
+        "Reduzir redundâncias e evitar problemas de atualização",
+        "Eliminar a necessidade de chaves",
+        "Transformar todas as colunas em imagens"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é um requisito funcional de um sistema?",
+      "opcoes": [
+        "Uma característica física do computador",
+        "Uma regra sobre a cor do teclado",
+        "Uma função ou serviço que o sistema deve oferecer",
+        "A marca do servidor utilizado"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é o objetivo de testar um software?",
+      "opcoes": [
+        "Verificar se ele funciona conforme o esperado e identificar problemas",
+        "Garantir que nunca precisará de manutenção",
+        "Substituir a documentação",
+        "Aumentar o número de erros"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é um protótipo no desenvolvimento de sistemas?",
+      "opcoes": [
+        "A versão final obrigatória do banco de dados",
+        "Uma representação inicial de uma solução para avaliar ideias e funcionalidades",
+        "Um tipo de vírus",
+        "Um cabo usado para conectar servidores"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 33,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Na metodologia ágil Scrum, como é chamado um período curto e definido de trabalho?",
+      "opcoes": [
+        "Sprint",
+        "Backup",
+        "Query",
+        "Deploy"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 34,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a função de um diagrama de caso de uso da UML?",
+      "opcoes": [
+        "Mostrar a interação entre usuários (atores) e funcionalidades do sistema",
+        "Exibir somente o código-fonte",
+        "Medir a velocidade da internet",
+        "Armazenar registros de clientes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 35,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é controle de versão, como o realizado pelo Git?",
+      "opcoes": [
+        "Um recurso para acompanhar alterações nos arquivos ao longo do tempo",
+        "Uma técnica para aumentar a memória RAM",
+        "Um formato de imagem",
+        "Um sistema que impede qualquer edição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "No Git, qual comando normalmente registra alterações preparadas no histórico do repositório?",
+      "opcoes": [
+        "git open",
+        "git commit",
+        "git print",
+        "git browse"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 37,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é um repositório em um sistema de controle de versão?",
+      "opcoes": [
+        "Um local que guarda os arquivos do projeto e seu histórico de alterações",
+        "Um componente físico do monitor",
+        "Uma linguagem de marcação",
+        "Uma tabela exclusiva para senhas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 38,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em redes de computadores, o que é um endereço IP?",
+      "opcoes": [
+        "Um identificador lógico utilizado para localizar um dispositivo em uma rede",
+        "A senha do roteador",
+        "O nome de um arquivo HTML",
+        "Um tipo de memória do processador"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 39,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a função do DNS na internet?",
+      "opcoes": [
+        "Traduzir nomes de domínio em endereços IP",
+        "Criar páginas com CSS",
+        "Armazenar senhas em texto aberto",
+        "Aumentar fisicamente a velocidade do processador"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa HTTPS em um endereço de site?",
+      "opcoes": [
+        "Uma versão de HTML para celulares",
+        "Uma conexão HTTP protegida por criptografia TLS",
+        "Um tipo de banco de dados",
+        "Um protocolo exclusivo para envio de imagens"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 41,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual prática ajuda a proteger contas de sistemas contra acessos não autorizados?",
+      "opcoes": [
+        "Utilizar a mesma senha simples em todos os serviços",
+        "Compartilhar a senha com colegas",
+        "Utilizar senhas fortes e autenticação em dois fatores",
+        "Desativar todas as atualizações"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 42,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é phishing?",
+      "opcoes": [
+        "Uma técnica de fraude que tenta enganar pessoas para obter dados ou credenciais",
+        "Um método de compactação de imagens",
+        "Uma linguagem de programação",
+        "Um tipo de cabo de rede"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 43,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que é importante validar dados recebidos de formulários?",
+      "opcoes": [
+        "Para aceitar qualquer conteúdo sem análise",
+        "Para reduzir erros e evitar entradas inválidas ou potencialmente perigosas",
+        "Para impedir o envio de informações corretas",
+        "Para substituir o banco de dados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 44,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é uma API?",
+      "opcoes": [
+        "Um conjunto de regras e interfaces que permite a comunicação entre aplicações",
+        "Um componente usado somente para resfriar computadores",
+        "Um tipo de monitor",
+        "Um arquivo que contém apenas imagens"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 45,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em uma aplicação web, o que geralmente representa o front-end?",
+      "opcoes": [
+        "A parte com a qual o usuário interage diretamente",
+        "A estrutura física do servidor",
+        "Somente o sistema de backup",
+        "A rede elétrica do prédio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 46,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em uma aplicação, qual é a responsabilidade mais comum do back-end?",
+      "opcoes": [
+        "Cuidar apenas da aparência dos botões",
+        "Processar regras, acessar dados e atender requisições do sistema",
+        "Definir o brilho do monitor",
+        "Substituir o navegador do usuário"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 47,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa fazer deploy de uma aplicação?",
+      "opcoes": [
+        "Apagar o código-fonte",
+        "Colocar uma versão do sistema em um ambiente onde poderá ser utilizada",
+        "Desenhar o logotipo do projeto",
+        "Converter todas as tabelas em planilhas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 48,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é manutenção de software?",
+      "opcoes": [
+        "O trabalho de corrigir, adaptar ou melhorar um sistema após sua criação",
+        "A troca obrigatória do computador a cada mês",
+        "A exclusão definitiva de toda documentação",
+        "A atividade de instalar somente jogos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 49,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual alternativa apresenta uma boa prática de documentação de código?",
+      "opcoes": [
+        "Usar nomes pouco claros em todas as variáveis",
+        "Evitar explicar decisões importantes",
+        "Registrar como o sistema funciona e manter as informações atualizadas",
+        "Guardar instruções apenas na memória da equipe"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 50,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que é importante realizar cópias de segurança (backups) dos dados de um sistema?",
+      "opcoes": [
+        "Para permitir a recuperação de informações em caso de perda ou falha",
+        "Para tornar as senhas públicas",
+        "Para impedir atualizações do sistema",
+        "Para substituir todos os testes"
+      ],
+      "resposta_correta": 0
+    }
+  ]
+}

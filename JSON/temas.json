@@ -1,0 +1,117 @@
+{
+  "perguntas_por_rodada": 10,
+  "meta_questoes_por_tema": 50,
+  "total_temas": 14,
+  "temas": [
+    {
+      "id": "geral",
+      "nome": "Conhecimentos Gerais",
+      "descricao": "História, geografia, ciências, cultura e atualidades..",
+      "simbolo": "🌍",
+      "arquivo": "geral.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "futebol",
+      "nome": "Futebol",
+      "descricao": "Conhecimentos Gerais sobre Futebol",
+      "simbolo": "⚽",
+      "arquivo": "fut.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "filmes",
+      "nome": "Filmes",
+      "descricao": "Conhecimentos Gerais sobre Filmes",
+      "simbolo": "📹",
+      "arquivo": "filmes.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "jogos",
+      "nome": "Jogos",
+      "descricao": "Videogames, consoles, personagens e jogos clássicos",
+      "simbolo": "🎮",
+      "arquivo": "jogos.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "redessociais",
+      "nome": "Redes Sociais",
+      "descricao": "Plataformas digitais, comunicação, privacidade e segurança.",
+      "simbolo": "📱",
+      "arquivo": "rs.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "adm",
+      "nome": "Administração",
+      "descricao": "Administração, gestão, finanças e negócios.",
+      "simbolo": "📊",
+      "arquivo": "adm.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "agro",
+      "nome": "Agropecuária",
+      "descricao": "Agricultura, pecuária, manejo e produção rural.",
+      "simbolo": "🌱",
+      "arquivo": "agro.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "meioambiente",
+      "nome": "Meio Ambiente",
+      "descricao": "Ecologia, sustentabilidade, gestão ambiental e conservação.",
+      "simbolo": "🌳",
+      "arquivo": "ma.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "quimica",
+      "nome": "Química",
+      "descricao": "Química geral, laboratório, cálculos e processos químicos.",
+      "simbolo": "🧪",
+      "arquivo": "quimica.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "devsistemas",
+      "nome": "Desenvolvimento de Sistemas",
+      "descricao": "Programação, lógica, banco de dados e desenvolvimento web.",
+      "simbolo": "🖥️",
+      "arquivo": "ds.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    },
+    {
+      "id": "logistica",
+      "nome": "Logística",
+      "descricao": "Transportes, estoques, armazenagem e cadeia de suprimentos.",
+      "simbolo": "🚚",
+      "arquivo": "log.json",
+      "questoes": 50,
+      "meta_questoes": 50,
+      "disponivel": true
+    }
+  ]
+}

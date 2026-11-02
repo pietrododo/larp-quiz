@@ -1,0 +1,607 @@
+{
+  "tema": "Agropecuária",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é o principal objetivo da análise do solo antes do plantio?",
+      "opcoes": [
+        "Identificar a cor mais bonita do terreno",
+        "Avaliar características e nutrientes para orientar o manejo e a adubação",
+        "Descobrir a idade exata de todas as plantas da área",
+        "Determinar quantos animais podem viver na propriedade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Agropecuária",
+      "pergunta": "Qual nutriente é especialmente importante para o crescimento das folhas e dos caules das plantas?",
+      "opcoes": [
+        "Nitrogênio",
+        "Sódio",
+        "Cloro",
+        "Alumínio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 3,
+      "tema": "Agropecuária",
+      "pergunta": "O que significa o valor de pH de um solo?",
+      "opcoes": [
+        "A quantidade de sementes existentes no solo",
+        "A velocidade de crescimento das raízes",
+        "O grau de acidez ou alcalinidade do solo",
+        "A profundidade do lençol freático"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 4,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a função principal da matéria orgânica no solo?",
+      "opcoes": [
+        "Eliminar a necessidade de água",
+        "Impedir o desenvolvimento de microrganismos",
+        "Transformar todo o solo em areia",
+        "Melhorar a estrutura do solo e contribuir para a disponibilidade de nutrientes"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Agropecuária",
+      "pergunta": "O que é erosão do solo?",
+      "opcoes": [
+        "A perda e o transporte de partículas do solo pela água ou pelo vento",
+        "A absorção de nutrientes pelas folhas",
+        "A formação natural de sementes",
+        "O aumento da matéria orgânica por compostagem"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 6,
+      "tema": "Agropecuária",
+      "pergunta": "Qual prática ajuda a reduzir a erosão em terrenos inclinados?",
+      "opcoes": [
+        "Retirar toda a vegetação do terreno",
+        "Preparar o solo sempre no sentido da descida",
+        "Construir curvas de nível e manter cobertura vegetal",
+        "Deixar o solo exposto durante o período chuvoso"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Agropecuária",
+      "pergunta": "O que é rotação de culturas?",
+      "opcoes": [
+        "Plantar a mesma espécie continuamente na mesma área",
+        "Alternar diferentes culturas em uma área ao longo das safras",
+        "Colher todas as plantas antes de produzirem frutos",
+        "Mudar as máquinas agrícolas de lugar diariamente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 8,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é uma vantagem comum do sistema de plantio direto?",
+      "opcoes": [
+        "Exigir a retirada de toda a palhada",
+        "Aumentar obrigatoriamente a erosão",
+        "Dispensar qualquer planejamento agrícola",
+        "Manter resíduos vegetais na superfície e reduzir o revolvimento do solo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a função das raízes na maioria das plantas?",
+      "opcoes": [
+        "Absorver água e nutrientes e ajudar na fixação da planta",
+        "Realizar a polinização das flores",
+        "Produzir luz para o crescimento",
+        "Transformar oxigênio em sementes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 10,
+      "tema": "Agropecuária",
+      "pergunta": "Em qual estrutura das plantas ocorre principalmente a fotossíntese?",
+      "opcoes": [
+        "Nas raízes, exclusivamente",
+        "Nas flores, exclusivamente",
+        "Nas folhas, em estruturas que contêm clorofila",
+        "Nas sementes secas, exclusivamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a principal função da clorofila?",
+      "opcoes": [
+        "Absorver água do solo",
+        "Captar energia luminosa para a fotossíntese",
+        "Transportar sementes pelo vento",
+        "Proteger as raízes contra impactos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 12,
+      "tema": "Agropecuária",
+      "pergunta": "O que é germinação?",
+      "opcoes": [
+        "A retirada de frutos da planta",
+        "A perda de água de uma folha adulta",
+        "A aplicação de fertilizante no solo",
+        "O início do desenvolvimento de uma planta a partir da semente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 13,
+      "tema": "Agropecuária",
+      "pergunta": "O que é irrigação na produção agrícola?",
+      "opcoes": [
+        "O fornecimento artificial de água às culturas",
+        "A retirada de nutrientes das plantas",
+        "A limpeza de máquinas após a colheita",
+        "A substituição do solo por fertilizante"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 14,
+      "tema": "Agropecuária",
+      "pergunta": "Qual sistema de irrigação aplica água em gotas diretamente ou próximo à região das raízes?",
+      "opcoes": [
+        "Inundação permanente",
+        "Aspersão convencional",
+        "Gotejamento",
+        "Enxurrada controlada"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Agropecuária",
+      "pergunta": "Por que o excesso de irrigação pode prejudicar as plantas?",
+      "opcoes": [
+        "Porque sempre aumenta a quantidade de oxigênio no solo",
+        "Porque pode reduzir a aeração das raízes e favorecer doenças",
+        "Porque transforma nutrientes em luz",
+        "Porque impede a absorção de energia solar pelas folhas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 16,
+      "tema": "Agropecuária",
+      "pergunta": "O que é adubação?",
+      "opcoes": [
+        "A retirada de plantas daninhas",
+        "O corte de galhos improdutivos",
+        "A separação de animais por idade",
+        "A aplicação de materiais para fornecer nutrientes às plantas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 17,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a finalidade da calagem em solos agrícolas?",
+      "opcoes": [
+        "Corrigir a acidez e fornecer cálcio e magnésio, conforme a necessidade",
+        "Aumentar a salinidade de qualquer solo",
+        "Eliminar a necessidade de análise do solo",
+        "Substituir todas as formas de adubação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 18,
+      "tema": "Agropecuária",
+      "pergunta": "O que são plantas daninhas?",
+      "opcoes": [
+        "Plantas que sempre causam doenças em pessoas",
+        "Espécies cultivadas exclusivamente para alimentação animal",
+        "Plantas que crescem onde não são desejadas e podem competir com as culturas",
+        "Árvores utilizadas obrigatoriamente para produzir madeira"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Agropecuária",
+      "pergunta": "O que é manejo integrado de pragas?",
+      "opcoes": [
+        "Usar somente produtos químicos em qualquer situação",
+        "Combinar métodos de controle e monitoramento para manter as pragas em níveis aceitáveis",
+        "Eliminar todos os insetos de uma propriedade",
+        "Aplicar defensivos em datas fixas sem observar a lavoura"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 20,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é uma medida importante antes de aplicar um defensivo agrícola?",
+      "opcoes": [
+        "Misturar produtos sem verificar compatibilidade",
+        "Aplicar o produto contra o vento",
+        "Ignorar as orientações do fabricante",
+        "Ler o rótulo e a bula e seguir as orientações de segurança e uso"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 21,
+      "tema": "Agropecuária",
+      "pergunta": "Na pecuária, o que é manejo sanitário?",
+      "opcoes": [
+        "O conjunto de medidas para prevenir, identificar e controlar doenças nos animais",
+        "A escolha da cor dos abrigos dos animais",
+        "A organização dos produtos no depósito",
+        "O cálculo do preço de venda da propriedade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 22,
+      "tema": "Agropecuária",
+      "pergunta": "Por que a vacinação é importante na criação de animais?",
+      "opcoes": [
+        "Porque substitui a alimentação balanceada",
+        "Porque impede qualquer doença sem exceção",
+        "Porque ajuda a prevenir doenças específicas e reduzir prejuízos sanitários",
+        "Porque dispensa acompanhamento veterinário"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Agropecuária",
+      "pergunta": "O que significa bem-estar animal?",
+      "opcoes": [
+        "Manter os animais sempre sem contato com o ambiente",
+        "Garantir condições adequadas de saúde, conforto, alimentação e comportamento",
+        "Aumentar a produção independentemente das condições de criação",
+        "Oferecer água somente em horários determinados, sem considerar a necessidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 24,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é um cuidado essencial na criação de bovinos?",
+      "opcoes": [
+        "Manter os animais sem sombra em regiões muito quentes",
+        "Evitar o fornecimento de água limpa",
+        "Misturar animais doentes ao rebanho sem observação",
+        "Fornecer água limpa, alimentação adequada e instalações seguras"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a principal finalidade da identificação individual dos animais?",
+      "opcoes": [
+        "Permitir o acompanhamento de origem, saúde, reprodução e desempenho",
+        "Substituir o controle de alimentação",
+        "Impedir que os animais recebam vacinas",
+        "Determinar automaticamente o preço da carne"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 26,
+      "tema": "Agropecuária",
+      "pergunta": "O que é pastagem?",
+      "opcoes": [
+        "Uma instalação usada exclusivamente para armazenar grãos",
+        "Um equipamento para ordenha de vacas",
+        "Uma área com vegetação utilizada para alimentar animais em pastejo",
+        "Um tipo de fertilizante mineral"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é uma vantagem do pastejo rotacionado?",
+      "opcoes": [
+        "Manter os animais continuamente na mesma parcela",
+        "Permitir períodos de descanso para a recuperação das áreas de pastagem",
+        "Eliminar a necessidade de manejo da lotação",
+        "Impedir o crescimento das plantas forrageiras"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 28,
+      "tema": "Agropecuária",
+      "pergunta": "O que é silagem?",
+      "opcoes": [
+        "Uma mistura de solo e calcário",
+        "Um tipo de vacina para bovinos",
+        "Uma técnica de irrigação por gotejamento",
+        "Uma forragem conservada por fermentação em ambiente sem ar"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a função dos carboidratos na alimentação dos animais?",
+      "opcoes": [
+        "Fornecer energia ao organismo",
+        "Substituir todas as vitaminas e minerais",
+        "Impedir a digestão das proteínas",
+        "Atuar exclusivamente na formação dos ossos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 30,
+      "tema": "Agropecuária",
+      "pergunta": "Qual nutriente é importante para a formação e manutenção de ossos e dentes dos animais?",
+      "opcoes": [
+        "Amido",
+        "Gordura vegetal",
+        "Cálcio",
+        "Açúcar"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Agropecuária",
+      "pergunta": "O que caracteriza os animais ruminantes, como bovinos e ovinos?",
+      "opcoes": [
+        "A ausência completa de microrganismos no sistema digestório",
+        "A presença de um estômago dividido em compartimentos, incluindo o rúmen",
+        "A capacidade de produzir alimento por fotossíntese",
+        "A digestão realizada apenas no intestino grosso"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 32,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a principal finalidade da ordenha higiênica?",
+      "opcoes": [
+        "Aumentar a temperatura do leite",
+        "Reduzir a quantidade de água disponível às vacas",
+        "Dispensar a limpeza dos equipamentos",
+        "Obter leite com menor risco de contaminação e boa qualidade"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Agropecuária",
+      "pergunta": "O que é inseminação artificial na reprodução animal?",
+      "opcoes": [
+        "A introdução controlada de sêmen no trato reprodutivo da fêmea, sem cobertura natural",
+        "A aplicação de fertilizante na alimentação",
+        "A transferência de animais entre propriedades",
+        "A seleção de animais somente pela cor da pelagem"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 34,
+      "tema": "Agropecuária",
+      "pergunta": "O que é melhoramento genético animal?",
+      "opcoes": [
+        "Aumentar o peso dos animais somente com restrição de água",
+        "Escolher reprodutores sem avaliar características",
+        "Selecionar e combinar animais para favorecer características desejáveis nas gerações seguintes",
+        "Impedir a reprodução de todos os animais jovens"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a finalidade da quarentena de animais recém-chegados à propriedade?",
+      "opcoes": [
+        "Aumentar imediatamente o contato com todo o rebanho",
+        "Observar os animais e reduzir o risco de introdução de doenças",
+        "Evitar qualquer avaliação sanitária",
+        "Substituir o registro de entrada dos animais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 36,
+      "tema": "Agropecuária",
+      "pergunta": "Qual equipamento é utilizado para distribuir sementes no solo durante a semeadura?",
+      "opcoes": [
+        "Ordenhadeira",
+        "Pulverizador costal, exclusivamente",
+        "Resfriador de leite",
+        "Semeadora ou plantadeira"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 37,
+      "tema": "Agropecuária",
+      "pergunta": "Para que serve um pulverizador agrícola?",
+      "opcoes": [
+        "Aplicar líquidos, como produtos fitossanitários, de maneira controlada",
+        "Colher grãos maduros",
+        "Compactar o solo antes do plantio",
+        "Transportar animais entre pastagens"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 38,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a função de uma colheitadeira?",
+      "opcoes": [
+        "Preparar a ração dos animais",
+        "Realizar a irrigação da lavoura",
+        "Colher culturas e, conforme o equipamento, realizar operações como trilha e limpeza dos grãos",
+        "Medir o pH do solo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Agropecuária",
+      "pergunta": "Por que é importante realizar a manutenção preventiva das máquinas agrícolas?",
+      "opcoes": [
+        "Para aumentar o consumo de combustível",
+        "Para reduzir falhas, melhorar a segurança e prolongar a vida útil dos equipamentos",
+        "Para dispensar a leitura dos manuais",
+        "Para permitir a operação sem treinamento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 40,
+      "tema": "Agropecuária",
+      "pergunta": "O que significa EPI no trabalho rural?",
+      "opcoes": [
+        "Estoque de Produtos Industriais",
+        "Equipamento de Produção Irrigada",
+        "Estudo de Plantio Integrado",
+        "Equipamento de Proteção Individual"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Agropecuária",
+      "pergunta": "Qual prática contribui para o uso sustentável da água na propriedade rural?",
+      "opcoes": [
+        "Monitorar a necessidade hídrica e corrigir vazamentos nos sistemas de irrigação",
+        "Irrigar nos horários mais quentes sem avaliar as condições",
+        "Manter torneiras e tubulações vazando",
+        "Usar água potável sem controle em todas as atividades"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 42,
+      "tema": "Agropecuária",
+      "pergunta": "O que é compostagem?",
+      "opcoes": [
+        "A queima de resíduos agrícolas a céu aberto",
+        "A aplicação de agrotóxicos sobre restos de cultura",
+        "A decomposição controlada de resíduos orgânicos para produzir composto",
+        "O armazenamento de sementes em água"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é um benefício do sistema agroflorestal?",
+      "opcoes": [
+        "Eliminar toda a diversidade de espécies",
+        "Integrar árvores com culturas agrícolas e/ou criação de animais, podendo diversificar a produção e proteger recursos naturais",
+        "Exigir solo permanentemente descoberto",
+        "Impedir qualquer atividade agrícola na propriedade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 44,
+      "tema": "Agropecuária",
+      "pergunta": "O que é produção orgânica?",
+      "opcoes": [
+        "Uma produção que dispensa qualquer controle de pragas",
+        "Uma produção que utiliza somente fertilizantes sintéticos",
+        "Uma produção sem necessidade de planejamento ou manejo",
+        "Um sistema que segue normas específicas e prioriza práticas ecológicas, com restrições ao uso de insumos sintéticos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Agropecuária",
+      "pergunta": "O que significa rastreabilidade na cadeia agropecuária?",
+      "opcoes": [
+        "A possibilidade de acompanhar a origem e o histórico de um produto ou lote ao longo da cadeia",
+        "A previsão exata do clima para os próximos dez anos",
+        "A medição da altura de todas as plantas",
+        "A substituição dos registros por etiquetas decorativas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 46,
+      "tema": "Agropecuária",
+      "pergunta": "Qual é a importância do armazenamento correto de grãos?",
+      "opcoes": [
+        "Aumentar a umidade para acelerar a deterioração",
+        "Manter os grãos expostos a pragas e chuva",
+        "Reduzir perdas e preservar a qualidade durante o período de armazenagem",
+        "Dispensar a limpeza dos silos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Agropecuária",
+      "pergunta": "O que é agricultura de precisão?",
+      "opcoes": [
+        "O cultivo sem coleta de informações",
+        "O uso de dados e tecnologias para manejar áreas agrícolas de forma mais localizada e eficiente",
+        "A aplicação da mesma quantidade de insumos em qualquer situação",
+        "A substituição de todas as máquinas por trabalho manual"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 48,
+      "tema": "Agropecuária",
+      "pergunta": "Para que serve o calendário agrícola?",
+      "opcoes": [
+        "Registrar apenas o preço de máquinas",
+        "Definir a quantidade de animais de estimação",
+        "Substituir a observação das condições climáticas",
+        "Organizar épocas de preparo, plantio, manejo e colheita conforme a região e a cultura"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Agropecuária",
+      "pergunta": "Por que é importante registrar custos e receitas da propriedade rural?",
+      "opcoes": [
+        "Para avaliar resultados econômicos e apoiar decisões de gestão",
+        "Para impedir o planejamento das próximas safras",
+        "Para substituir o controle de estoque",
+        "Para eliminar a necessidade de acompanhar a produção"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 50,
+      "tema": "Agropecuária",
+      "pergunta": "Qual alternativa representa uma prática adequada de biosseguridade em uma propriedade rural?",
+      "opcoes": [
+        "Permitir a circulação livre de visitantes em todas as instalações",
+        "Compartilhar equipamentos entre propriedades sem higienização",
+        "Controlar o acesso, higienizar equipamentos e adotar medidas para prevenir a entrada e a disseminação de agentes causadores de doenças",
+        "Deixar resíduos e materiais contaminados próximos aos animais"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "tema": "Futebol",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Futebol",
+      "pergunta": "Quantos jogadores de cada equipe começam uma partida oficial de futebol em campo?",
+      "opcoes": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 2,
+      "tema": "Futebol",
+      "pergunta": "Quanto tempo dura o tempo normal de uma partida profissional, sem contar acréscimos?",
+      "opcoes": [
+        "Dois tempos de 30 minutos",
+        "Dois tempos de 40 minutos",
+        "Dois tempos de 45 minutos",
+        "Quatro tempos de 20 minutos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Futebol",
+      "pergunta": "Qual é a duração máxima normal do intervalo entre os dois tempos?",
+      "opcoes": [
+        "10 minutos",
+        "15 minutos",
+        "20 minutos",
+        "25 minutos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 4,
+      "tema": "Futebol",
+      "pergunta": "Qual jogador pode usar as mãos na própria área penal, respeitando as regras?",
+      "opcoes": [
+        "Qualquer defensor",
+        "O capitão",
+        "O goleiro",
+        "O zagueiro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 5,
+      "tema": "Futebol",
+      "pergunta": "A que distância da linha do gol fica a marca do pênalti?",
+      "opcoes": [
+        "9 metros",
+        "10 metros",
+        "11 metros",
+        "12 metros"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 6,
+      "tema": "Futebol",
+      "pergunta": "O que significa receber um cartão amarelo?",
+      "opcoes": [
+        "Ser expulso imediatamente",
+        "Receber uma advertência",
+        "Marcar um gol",
+        "Ser substituído obrigatoriamente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 7,
+      "tema": "Futebol",
+      "pergunta": "Qual é a consequência normal de receber um cartão vermelho?",
+      "opcoes": [
+        "O jogador é advertido",
+        "O jogador deve deixar o campo",
+        "A equipe ganha um pênalti",
+        "A partida termina automaticamente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 8,
+      "tema": "Futebol",
+      "pergunta": "Qual cobrança inicia cada tempo de jogo e reinicia a partida depois de um gol?",
+      "opcoes": [
+        "Tiro de meta",
+        "Escanteio",
+        "Tiro de saída",
+        "Arremesso lateral"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 9,
+      "tema": "Futebol",
+      "pergunta": "Quando a bola sai pela linha de fundo depois de tocar por último em um defensor, sem entrar no gol, o que é marcado?",
+      "opcoes": [
+        "Tiro de meta",
+        "Escanteio",
+        "Pênalti",
+        "Arremesso lateral"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Futebol",
+      "pergunta": "Quando a bola sai pela linha de fundo depois de tocar por último em um atacante, sem entrar no gol, o que é marcado?",
+      "opcoes": [
+        "Escanteio",
+        "Tiro de saída",
+        "Tiro de meta",
+        "Bola ao chão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Futebol",
+      "pergunta": "Por qual linha a bola precisa sair para que seja cobrado um arremesso lateral?",
+      "opcoes": [
+        "Linha de fundo",
+        "Linha do meio-campo",
+        "Linha lateral",
+        "Linha da área penal"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 12,
+      "tema": "Futebol",
+      "pergunta": "Estar em posição de impedimento é, por si só, uma infração?",
+      "opcoes": [
+        "Sim, sempre",
+        "Não; o jogador também precisa participar ativamente da jogada",
+        "Sim, mas apenas no campo de defesa",
+        "Não, porque o impedimento não existe mais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 13,
+      "tema": "Futebol",
+      "pergunta": "O que significa a sigla VAR no futebol?",
+      "opcoes": [
+        "Video Assistant Referee",
+        "Virtual Attack Replay",
+        "Verified Action Review",
+        "Video Automatic Result"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 14,
+      "tema": "Futebol",
+      "pergunta": "Qual é a principal função do árbitro durante a partida?",
+      "opcoes": [
+        "Treinar as equipes",
+        "Aplicar as regras do jogo",
+        "Escolher os capitães",
+        "Definir a escalação dos times"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 15,
+      "tema": "Futebol",
+      "pergunta": "Quando um gol é válido, segundo a regra básica?",
+      "opcoes": [
+        "Quando qualquer parte da bola cruza a linha",
+        "Quando a bola toca a rede",
+        "Quando toda a bola ultrapassa a linha de gol, entre as traves e sob o travessão, sem infração",
+        "Quando o árbitro considera o chute bonito"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 16,
+      "tema": "Futebol",
+      "pergunta": "Qual é o formato básico do campo de futebol?",
+      "opcoes": [
+        "Circular",
+        "Retangular",
+        "Triangular",
+        "Quadrado"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 17,
+      "tema": "Futebol",
+      "pergunta": "Qual é a distância entre as duas traves de uma baliza oficial?",
+      "opcoes": [
+        "6,32 metros",
+        "7,32 metros",
+        "8,32 metros",
+        "9,32 metros"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Futebol",
+      "pergunta": "Qual é a altura do travessão em relação ao gramado?",
+      "opcoes": [
+        "2,00 metros",
+        "2,24 metros",
+        "2,44 metros",
+        "2,64 metros"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Futebol",
+      "pergunta": "Qual é a circunferência regulamentar de uma bola tamanho 5?",
+      "opcoes": [
+        "58 a 60 cm",
+        "63 a 65 cm",
+        "68 a 70 cm",
+        "73 a 75 cm"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 20,
+      "tema": "Futebol",
+      "pergunta": "Qual é o raio do círculo central do campo?",
+      "opcoes": [
+        "5,15 metros",
+        "7,15 metros",
+        "9,15 metros",
+        "11,15 metros"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 21,
+      "tema": "Futebol",
+      "pergunta": "No sistema de pontuação mais comum dos campeonatos, quantos pontos uma equipe recebe por vitória?",
+      "opcoes": [
+        "1 ponto",
+        "2 pontos",
+        "3 pontos",
+        "4 pontos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 22,
+      "tema": "Futebol",
+      "pergunta": "O que acontece quando as duas equipes terminam a partida com o mesmo número de gols?",
+      "opcoes": [
+        "A equipe da casa vence",
+        "O resultado é empate",
+        "As equipes perdem pontos",
+        "O jogo é anulado"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 23,
+      "tema": "Futebol",
+      "pergunta": "Como é calculado o saldo de gols de uma equipe?",
+      "opcoes": [
+        "Gols sofridos menos cartões",
+        "Gols marcados menos gols sofridos",
+        "Vitórias menos derrotas",
+        "Pontos ganhos menos pontos perdidos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 24,
+      "tema": "Futebol",
+      "pergunta": "Como é chamado o feito de um jogador marcar três gols na mesma partida?",
+      "opcoes": [
+        "Doblete",
+        "Hat-trick",
+        "Drible da vaca",
+        "Trinca de passes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 25,
+      "tema": "Futebol",
+      "pergunta": "O que significa dizer que um goleiro terminou a partida com um 'jogo sem sofrer gols'?",
+      "opcoes": [
+        "Que defendeu todos os pênaltis",
+        "Que não sofreu nenhum gol",
+        "Que marcou um gol",
+        "Que não fez nenhuma defesa"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Futebol",
+      "pergunta": "Qual é a função mais comum de um volante?",
+      "opcoes": [
+        "Atuar como goleiro reserva",
+        "Proteger a defesa e ajudar na construção das jogadas",
+        "Ficar apenas na área adversária",
+        "Cobrar todos os arremessos laterais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 27,
+      "tema": "Futebol",
+      "pergunta": "Qual posição costuma atuar pelo centro da defesa?",
+      "opcoes": [
+        "Ponta",
+        "Zagueiro",
+        "Centroavante",
+        "Meia-atacante"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 28,
+      "tema": "Futebol",
+      "pergunta": "Qual é uma função comum dos laterais?",
+      "opcoes": [
+        "Atuar nas faixas direita e esquerda da defesa, apoiando também o ataque",
+        "Ficar exclusivamente dentro da pequena área",
+        "Comandar a arbitragem",
+        "Atuar somente como atacante central"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 29,
+      "tema": "Futebol",
+      "pergunta": "Qual jogador é normalmente responsável por defender a baliza?",
+      "opcoes": [
+        "Volante",
+        "Goleiro",
+        "Ponta",
+        "Centroavante"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Futebol",
+      "pergunta": "Em qual região do campo os pontas costumam atuar?",
+      "opcoes": [
+        "Pelas laterais do ataque",
+        "Somente dentro da própria pequena área",
+        "Apenas no círculo central",
+        "Atrás do próprio gol"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 31,
+      "tema": "Futebol",
+      "pergunta": "O que é um contra-ataque?",
+      "opcoes": [
+        "Uma cobrança de falta repetida",
+        "Uma ação ofensiva rápida após recuperar a bola",
+        "Uma troca obrigatória de goleiros",
+        "Uma jogada em que todos ficam parados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 32,
+      "tema": "Futebol",
+      "pergunta": "O que é um drible?",
+      "opcoes": [
+        "Uma forma de substituir um jogador",
+        "Uma ação para superar um adversário mantendo o controle da bola",
+        "Uma cobrança feita do meio-campo",
+        "Um tipo de cartão"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 33,
+      "tema": "Futebol",
+      "pergunta": "O que caracteriza uma bicicleta no futebol?",
+      "opcoes": [
+        "Um passe feito com a cabeça",
+        "Um chute acrobático no ar, geralmente de costas para o gol",
+        "Uma cobrança de lateral com os pés",
+        "Uma defesa com os joelhos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Futebol",
+      "pergunta": "No futebol, o que é uma 'caneta'?",
+      "opcoes": [
+        "Um chute colocado no ângulo",
+        "Um passe ou drible em que a bola passa entre as pernas do adversário",
+        "Uma defesa feita com os pés",
+        "Uma cobrança de escanteio curta"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 35,
+      "tema": "Futebol",
+      "pergunta": "O que é pressão alta?",
+      "opcoes": [
+        "Uma estratégia de pressionar a saída de bola do adversário perto do gol dele",
+        "Uma cobrança de pênalti muito forte",
+        "Uma formação com cinco goleiros",
+        "Um tipo de prorrogação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Futebol",
+      "pergunta": "O que é um gol contra?",
+      "opcoes": [
+        "Um gol marcado de fora da área",
+        "Um gol marcado involuntariamente na própria equipe",
+        "Um gol feito de cabeça",
+        "Um gol marcado durante os acréscimos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 37,
+      "tema": "Futebol",
+      "pergunta": "Quando um defensor comete uma infração que normalmente resultaria em tiro livre direto dentro da própria área penal, qual reinício é marcado contra sua equipe?",
+      "opcoes": [
+        "Escanteio",
+        "Pênalti",
+        "Arremesso lateral",
+        "Tiro de saída"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Futebol",
+      "pergunta": "O que é uma disputa por pênaltis?",
+      "opcoes": [
+        "Uma sequência de cobranças da marca penal para decidir um vencedor, quando prevista pelo regulamento",
+        "Uma série de escanteios",
+        "Uma disputa entre os capitães sem goleiros",
+        "Uma prorrogação com menos jogadores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 39,
+      "tema": "Futebol",
+      "pergunta": "O que é uma prorrogação em uma partida eliminatória?",
+      "opcoes": [
+        "Um intervalo maior",
+        "Um tempo adicional de jogo para tentar definir o vencedor",
+        "Uma nova partida em outro estádio",
+        "Uma disputa de cobranças de lateral"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 40,
+      "tema": "Futebol",
+      "pergunta": "Em que ano foi realizada a primeira Copa do Mundo masculina da FIFA?",
+      "opcoes": [
+        "1920",
+        "1930",
+        "1940",
+        "1950"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 41,
+      "tema": "Futebol",
+      "pergunta": "Qual país sediou a primeira Copa do Mundo masculina, em 1930?",
+      "opcoes": [
+        "Brasil",
+        "Itália",
+        "Uruguai",
+        "Argentina"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 42,
+      "tema": "Futebol",
+      "pergunta": "Qual seleção venceu a primeira Copa do Mundo masculina, em 1930?",
+      "opcoes": [
+        "Brasil",
+        "Uruguai",
+        "Itália",
+        "Argentina"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 43,
+      "tema": "Futebol",
+      "pergunta": "Quantas vezes a seleção masculina do Brasil conquistou a Copa do Mundo até a edição de 2022?",
+      "opcoes": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 44,
+      "tema": "Futebol",
+      "pergunta": "Em que ano o Brasil conquistou sua primeira Copa do Mundo masculina?",
+      "opcoes": [
+        "1950",
+        "1954",
+        "1958",
+        "1962"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 45,
+      "tema": "Futebol",
+      "pergunta": "Qual jogador brasileiro é conhecido por ter conquistado três Copas do Mundo como atleta?",
+      "opcoes": [
+        "Zico",
+        "Romário",
+        "Pelé",
+        "Ronaldo Fenômeno"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 46,
+      "tema": "Futebol",
+      "pergunta": "A que acontecimento histórico o termo 'Maracanazo' se refere?",
+      "opcoes": [
+        "À vitória do Brasil sobre a Alemanha em 2014",
+        "À vitória do Uruguai sobre o Brasil no Maracanã, em 1950",
+        "À primeira partida da história no Maracanã",
+        "À conquista brasileira da Copa de 1970"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 47,
+      "tema": "Futebol",
+      "pergunta": "Qual foi o placar da final da Copa do Mundo masculina de 2002 entre Brasil e Alemanha?",
+      "opcoes": [
+        "1 a 0 para o Brasil",
+        "2 a 0 para o Brasil",
+        "2 a 1 para a Alemanha",
+        "3 a 2 para o Brasil"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 48,
+      "tema": "Futebol",
+      "pergunta": "Qual seleção venceu a Copa do Mundo masculina de 2010, disputada na África do Sul?",
+      "opcoes": [
+        "Alemanha",
+        "Países Baixos",
+        "Espanha",
+        "Brasil"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 49,
+      "tema": "Futebol",
+      "pergunta": "Qual seleção conquistou a Copa do Mundo masculina de 2022?",
+      "opcoes": [
+        "França",
+        "Brasil",
+        "Argentina",
+        "Croácia"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 50,
+      "tema": "Futebol",
+      "pergunta": "Em que ano a FIFA foi fundada?",
+      "opcoes": [
+        "1895",
+        "1904",
+        "1914",
+        "1924"
+      ],
+      "resposta_correta": 1
+    }
+  ]
+}

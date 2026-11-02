@@ -1,0 +1,607 @@
+{
+  "tema": "Curso Técnico em ADM",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é o principal objetivo da Administração em uma organização?",
+      "opcoes": [
+        "Aumentar tarefas sem planejamento",
+        "Coordenar recursos para alcançar objetivos",
+        "Eliminar toda forma de comunicação",
+        "Substituir todos os funcionários por máquinas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Quais são as quatro funções administrativas clássicas?",
+      "opcoes": [
+        "Comprar, vender, produzir e divulgar",
+        "Contratar, demitir, pagar e fiscalizar",
+        "Planejar, organizar, dirigir e controlar",
+        "Pesquisar, anunciar, entregar e cobrar"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa planejar em uma empresa?",
+      "opcoes": [
+        "Definir objetivos e ações para alcançá-los",
+        "Executar tarefas sem estabelecer prioridades",
+        "Registrar somente os resultados passados",
+        "Distribuir salários entre os setores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual função administrativa envolve distribuir tarefas e recursos?",
+      "opcoes": [
+        "Controle",
+        "Direção",
+        "Planejamento",
+        "Organização"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Na Administração, dirigir significa principalmente:",
+      "opcoes": [
+        "Conferir apenas os documentos fiscais",
+        "Orientar, liderar e motivar as pessoas",
+        "Definir exclusivamente o preço dos produtos",
+        "Arquivar os relatórios antigos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é a finalidade da função de controle?",
+      "opcoes": [
+        "Impedir qualquer mudança nos processos",
+        "Criar novos cargos sem necessidade",
+        "Comparar resultados com metas e corrigir desvios",
+        "Substituir o planejamento"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual alternativa representa um exemplo de recurso material?",
+      "opcoes": [
+        "Conhecimento dos funcionários",
+        "Experiência da equipe",
+        "Reputação da marca",
+        "Máquinas e equipamentos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 8,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Quem é conhecido por desenvolver princípios gerais da Administração e funções administrativas?",
+      "opcoes": [
+        "Frederick Taylor",
+        "Henri Fayol",
+        "Peter Drucker",
+        "Elton Mayo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 9,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "A Administração Científica, associada a Frederick Taylor, tinha como foco inicial:",
+      "opcoes": [
+        "A informalidade nas relações de trabalho",
+        "A propaganda e a identidade visual",
+        "A eficiência das tarefas e dos métodos de trabalho",
+        "A gestão de redes sociais"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 10,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é organograma?",
+      "opcoes": [
+        "Representação gráfica da estrutura hierárquica da organização",
+        "Lista de preços dos produtos",
+        "Documento usado apenas para controlar o estoque",
+        "Calendário de férias dos clientes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 11,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é uma estrutura organizacional?",
+      "opcoes": [
+        "O conjunto de propagandas de uma empresa",
+        "A relação de fornecedores de uma loja",
+        "O histórico financeiro dos funcionários",
+        "A forma como cargos, responsabilidades e setores são organizados"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 12,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é uma característica de uma boa comunicação interna?",
+      "opcoes": [
+        "Transmitir informações incompletas",
+        "Ser clara, objetiva e adequada ao público",
+        "Evitar o diálogo entre setores",
+        "Usar somente mensagens informais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 13,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa delegar uma tarefa?",
+      "opcoes": [
+        "Transferir uma atividade e a autoridade necessária para executá-la",
+        "Abandonar todas as responsabilidades de gestão",
+        "Cancelar uma atividade sem avisar",
+        "Entregar uma tarefa ao cliente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 14,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é uma prática adequada de gestão de pessoas?",
+      "opcoes": [
+        "Ignorar as necessidades de treinamento",
+        "Avaliar todos os funcionários por critérios diferentes e secretos",
+        "Oferecer orientação, desenvolvimento e feedback",
+        "Evitar a comunicação com a equipe"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é o objetivo de um processo de recrutamento?",
+      "opcoes": [
+        "Calcular o lucro mensal",
+        "Selecionar fornecedores de matéria-prima",
+        "Controlar a entrada e a saída de mercadorias",
+        "Atrair candidatos para vagas de trabalho"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 16,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é seleção de pessoas?",
+      "opcoes": [
+        "A etapa de escolher, entre os candidatos, quem melhor atende aos requisitos da vaga",
+        "A divulgação de produtos aos consumidores",
+        "O cálculo do valor dos impostos",
+        "A organização do estoque físico"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 17,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é treinamento de funcionários?",
+      "opcoes": [
+        "Uma forma de reduzir a comunicação",
+        "Uma atividade para desenvolver conhecimentos e habilidades",
+        "Um método de definir o preço de venda",
+        "Uma técnica de armazenar mercadorias"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa feedback no ambiente profissional?",
+      "opcoes": [
+        "Uma punição automática",
+        "Uma conversa sem relação com o trabalho",
+        "Uma devolutiva sobre comportamentos ou resultados, visando melhorias",
+        "Um documento exclusivo do setor financeiro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual atitude demonstra ética profissional?",
+      "opcoes": [
+        "Divulgar informações sigilosas",
+        "Favorecer amigos em decisões da empresa",
+        "Alterar dados para esconder erros",
+        "Agir com honestidade e respeitar as regras e as pessoas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 20,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é fluxo de caixa?",
+      "opcoes": [
+        "O registro das entradas e saídas de dinheiro em determinado período",
+        "A lista de presença dos funcionários",
+        "O desenho da estrutura da empresa",
+        "O planejamento das campanhas publicitárias"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 21,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é receita em uma empresa?",
+      "opcoes": [
+        "Todo dinheiro que a empresa deve pagar",
+        "O valor que entra por vendas ou prestação de serviços",
+        "A quantidade de produtos armazenados",
+        "O número de funcionários contratados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que são despesas?",
+      "opcoes": [
+        "Somente os valores recebidos dos clientes",
+        "Os bens que pertencem aos fornecedores",
+        "Gastos necessários para manter as atividades da empresa",
+        "A quantidade de vendas realizadas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Como é calculado o lucro, de forma simplificada?",
+      "opcoes": [
+        "Receitas menos custos e despesas",
+        "Despesas mais dívidas",
+        "Estoque dividido pelo número de clientes",
+        "Salários multiplicados pelas vendas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é orçamento empresarial?",
+      "opcoes": [
+        "Um documento que apresenta somente os produtos vendidos",
+        "Uma lista de nomes dos funcionários",
+        "Um relatório que não considera o futuro",
+        "Uma previsão organizada de receitas, custos e despesas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é a função do setor de contas a pagar?",
+      "opcoes": [
+        "Registrar somente os elogios dos clientes",
+        "Acompanhar e organizar os compromissos financeiros que a empresa deve quitar",
+        "Definir as férias dos fornecedores",
+        "Criar campanhas de marketing"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é capital de giro?",
+      "opcoes": [
+        "O dinheiro destinado exclusivamente à compra de imóveis",
+        "O total de seguidores nas redes sociais",
+        "Os recursos necessários para manter as operações do dia a dia",
+        "O valor de todas as propagandas realizadas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa ponto de equilíbrio financeiro ou contábil em uma análise simplificada?",
+      "opcoes": [
+        "Nível de vendas em que receitas igualam os custos e as despesas considerados",
+        "Momento em que a empresa deixa de vender",
+        "Quantidade máxima de funcionários",
+        "Valor reservado apenas para publicidade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 28,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é o objetivo do marketing?",
+      "opcoes": [
+        "Vender sem conhecer o consumidor",
+        "Aumentar os custos sem avaliar resultados",
+        "Evitar pesquisas de mercado",
+        "Identificar necessidades dos clientes e criar valor para atendê-las"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Quais são os 4 Ps tradicionais do marketing?",
+      "opcoes": [
+        "Pessoas, processos, pesquisa e produção",
+        "Produto, preço, praça e promoção",
+        "Planejamento, poder, prazo e pagamento",
+        "Produto, público, pessoal e patrimônio"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é público-alvo?",
+      "opcoes": [
+        "Qualquer pessoa que nunca comprará o produto",
+        "O conjunto de empresas concorrentes",
+        "Grupo de consumidores que a organização pretende alcançar",
+        "Somente os funcionários da empresa"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Para que serve uma pesquisa de mercado?",
+      "opcoes": [
+        "Conhecer consumidores, concorrentes e condições do mercado",
+        "Garantir que todos os produtos terão o mesmo preço",
+        "Substituir o atendimento ao cliente",
+        "Eliminar a necessidade de planejamento"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é marca de uma empresa?",
+      "opcoes": [
+        "Apenas o endereço do estabelecimento",
+        "Somente o registro de ponto dos funcionários",
+        "A lista de equipamentos do escritório",
+        "Conjunto de elementos que identifica e diferencia a organização ou seus produtos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é atendimento ao cliente de qualidade?",
+      "opcoes": [
+        "Interromper o cliente para acelerar a conversa",
+        "Ouvir, orientar e buscar soluções com respeito",
+        "Prometer algo que a empresa não pode cumprir",
+        "Ignorar reclamações"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é logística?",
+      "opcoes": [
+        "A criação de logotipos e slogans",
+        "A contratação exclusiva de profissionais de marketing",
+        "O planejamento e controle do fluxo de materiais, produtos e informações",
+        "A apuração de impostos pessoais"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é a finalidade do controle de estoque?",
+      "opcoes": [
+        "Acompanhar quantidades armazenadas e evitar faltas ou excessos",
+        "Impedir a entrada de novos produtos",
+        "Registrar apenas as vendas parceladas",
+        "Substituir o controle financeiro"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa PEPS (Primeiro que Entra, Primeiro que Sai)?",
+      "opcoes": [
+        "Vender primeiro os produtos mais caros",
+        "Guardar os produtos novos na frente dos antigos",
+        "Retirar os produtos aleatoriamente",
+        "Dar saída primeiro aos itens que chegaram primeiro"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 37,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual documento geralmente registra a compra e a venda de mercadorias e serviços para fins fiscais?",
+      "opcoes": [
+        "Organograma",
+        "Nota fiscal",
+        "Currículo",
+        "Ata de reunião"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é um fornecedor?",
+      "opcoes": [
+        "A pessoa que compra o produto para uso próprio",
+        "O funcionário responsável pelo atendimento",
+        "A pessoa ou empresa que fornece produtos ou serviços",
+        "O órgão que define a missão da empresa"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é empreendedorismo?",
+      "opcoes": [
+        "Identificar oportunidades e organizar recursos para criar ou desenvolver um negócio ou iniciativa",
+        "Evitar qualquer tipo de inovação",
+        "Copiar decisões sem analisar o mercado",
+        "Trabalhar sem objetivos definidos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é um plano de negócios?",
+      "opcoes": [
+        "Uma lista informal de desejos pessoais",
+        "Um documento usado somente para registrar férias",
+        "Um catálogo de produtos sem informações financeiras",
+        "Um documento que descreve o negócio, o mercado, a operação e o planejamento financeiro"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é inovação em uma organização?",
+      "opcoes": [
+        "Manter todos os processos iguais, mesmo quando não funcionam",
+        "Implementar ideias ou melhorias que gerem valor",
+        "Aumentar preços sem justificativa",
+        "Eliminar o contato com os clientes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 42,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que significa sustentabilidade empresarial?",
+      "opcoes": [
+        "Priorizar apenas o lucro imediato",
+        "Ignorar os impactos das atividades",
+        "Buscar resultados considerando aspectos econômicos, sociais e ambientais",
+        "Usar recursos sem controle"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é responsabilidade social empresarial?",
+      "opcoes": [
+        "Considerar os impactos da empresa na sociedade e agir para contribuir positivamente",
+        "Transferir todas as decisões aos concorrentes",
+        "Realizar ações somente para aumentar o estoque",
+        "Evitar o cumprimento de leis trabalhistas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é o objetivo de um indicador de desempenho (KPI)?",
+      "opcoes": [
+        "Substituir todos os objetivos da empresa",
+        "Impedir a comparação de resultados",
+        "Registrar apenas opiniões sem critérios",
+        "Acompanhar resultados e avaliar o desempenho em relação a metas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é melhoria contínua?",
+      "opcoes": [
+        "Fazer mudanças sem avaliar seus efeitos",
+        "Buscar aperfeiçoamentos constantes em processos, produtos ou serviços",
+        "Evitar sugestões dos funcionários",
+        "Manter erros conhecidos sem correção"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é a ferramenta 5W2H?",
+      "opcoes": [
+        "Um método exclusivo para calcular salários",
+        "Uma técnica de decoração de ambientes",
+        "Uma ferramenta de planejamento que organiza ações por perguntas como o quê, por quê, quem, quando, onde, como e quanto custa",
+        "Um tipo de nota fiscal"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Em uma análise SWOT, o que representa a letra F (Forças)?",
+      "opcoes": [
+        "Características internas positivas da organização",
+        "Ameaças externas que podem prejudicar o negócio",
+        "Fraquezas internas da organização",
+        "Oportunidades externas do mercado"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 48,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "O que é concorrência no mercado?",
+      "opcoes": [
+        "A relação entre funcionários de um mesmo setor",
+        "A soma de todas as despesas administrativas",
+        "O processo de contratação de fornecedores",
+        "A disputa entre empresas que oferecem produtos ou serviços semelhantes ou substitutos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Qual é uma atitude adequada ao lidar com um conflito na equipe?",
+      "opcoes": [
+        "Espalhar comentários para pressionar os envolvidos",
+        "Ouvir os lados, dialogar e buscar uma solução respeitosa",
+        "Ignorar o problema até que aumente",
+        "Culpar alguém antes de entender a situação"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 50,
+      "tema": "Curso Técnico em ADM",
+      "pergunta": "Por que a proteção de dados e o sigilo são importantes na Administração?",
+      "opcoes": [
+        "Porque impedem qualquer comunicação",
+        "Porque permitem divulgar dados de clientes livremente",
+        "Porque ajudam a proteger informações pessoais e estratégicas e a manter a confiança",
+        "Porque tornam desnecessários os controles internos"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

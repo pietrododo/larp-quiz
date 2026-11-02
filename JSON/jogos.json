@@ -1,0 +1,607 @@
+{
+  "tema": "Jogos",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Jogos",
+      "pergunta": "Qual empresa desenvolveu o jogo Minecraft?",
+      "opcoes": [
+        "Nintendo",
+        "Mojang",
+        "Ubisoft",
+        "Rockstar Games"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Jogos",
+      "pergunta": "Em Minecraft, qual ferramenta é normalmente usada para quebrar blocos de pedra mais rapidamente?",
+      "opcoes": [
+        "Enxada",
+        "Pá",
+        "Picareta",
+        "Tesoura"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Jogos",
+      "pergunta": "Qual personagem é o principal protagonista da série Super Mario?",
+      "opcoes": [
+        "Mario",
+        "Sonic",
+        "Link",
+        "Donkey Kong"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Jogos",
+      "pergunta": "Qual é o nome do irmão de Mario?",
+      "opcoes": [
+        "Wario",
+        "Toad",
+        "Yoshi",
+        "Luigi"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Jogos",
+      "pergunta": "Qual empresa criou a franquia Pokémon?",
+      "opcoes": [
+        "Sega",
+        "The Pokémon Company, com origem na Game Freak e na Nintendo",
+        "Valve",
+        "Electronic Arts"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Jogos",
+      "pergunta": "Qual é o nome do mascote azul da Sega?",
+      "opcoes": [
+        "Kirby",
+        "Crash Bandicoot",
+        "Sonic",
+        "Mega Man"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Jogos",
+      "pergunta": "Em Fortnite, qual é o objetivo principal do modo Battle Royale tradicional?",
+      "opcoes": [
+        "Ser o último jogador ou equipe sobrevivente",
+        "Construir uma cidade permanente",
+        "Completar uma corrida de carros",
+        "Resolver enigmas em fases lineares"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 8,
+      "tema": "Jogos",
+      "pergunta": "Qual empresa desenvolveu Fortnite?",
+      "opcoes": [
+        "Capcom",
+        "Bandai Namco",
+        "Square Enix",
+        "Epic Games"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por permitir a criação de experiências feitas pelos próprios usuários?",
+      "opcoes": [
+        "Tetris",
+        "Roblox",
+        "FIFA",
+        "Street Fighter"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Jogos",
+      "pergunta": "Qual é o objetivo básico do jogo Tetris?",
+      "opcoes": [
+        "Fazer gols com peças geométricas",
+        "Encontrar objetos escondidos em um mapa",
+        "Encaixar peças para completar linhas",
+        "Derrotar adversários em uma corrida"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Jogos",
+      "pergunta": "Qual console é produzido pela Nintendo e possui controles destacáveis chamados Joy-Con?",
+      "opcoes": [
+        "Nintendo Switch",
+        "PlayStation 5",
+        "Xbox Series X",
+        "Mega Drive"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 12,
+      "tema": "Jogos",
+      "pergunta": "Qual empresa produz os consoles PlayStation?",
+      "opcoes": [
+        "Microsoft",
+        "Nintendo",
+        "Sega",
+        "Sony"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 13,
+      "tema": "Jogos",
+      "pergunta": "Qual empresa desenvolve a linha de consoles Xbox?",
+      "opcoes": [
+        "Sony",
+        "Microsoft",
+        "Nintendo",
+        "Atari"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 14,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por partidas de construção e sobrevivência em um mundo de blocos?",
+      "opcoes": [
+        "The Sims",
+        "Gran Turismo",
+        "Minecraft",
+        "Mortal Kombat"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Jogos",
+      "pergunta": "Em Pokémon, como é chamado o dispositivo usado pelos treinadores para registrar informações das criaturas?",
+      "opcoes": [
+        "Pokédex",
+        "Master Sword",
+        "Omnitrix",
+        "Compêndio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 16,
+      "tema": "Jogos",
+      "pergunta": "Qual personagem é conhecido por usar uma espada chamada Master Sword na série The Legend of Zelda?",
+      "opcoes": [
+        "Mario",
+        "Kirby",
+        "Samus",
+        "Link"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 17,
+      "tema": "Jogos",
+      "pergunta": "Qual é o gênero de jogo em que o jogador normalmente controla um personagem e enfrenta desafios em fases, pulando obstáculos?",
+      "opcoes": [
+        "Simulação de negócios",
+        "Plataforma",
+        "Estratégia por turnos",
+        "Jogo de cartas colecionáveis"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Jogos",
+      "pergunta": "O que significa a sigla RPG no contexto dos videogames?",
+      "opcoes": [
+        "Realidade Programada de Gráficos",
+        "Rede de Partidas Globais",
+        "Role-Playing Game (jogo de interpretação de papéis)",
+        "Ritmo, Performance e Gestão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é um exemplo conhecido de MOBA?",
+      "opcoes": [
+        "League of Legends",
+        "The Sims 4",
+        "Minecraft",
+        "Need for Speed"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de tiro em primeira pessoa (FPS), de onde a ação costuma ser visualizada?",
+      "opcoes": [
+        "De cima do mapa",
+        "Por uma câmera distante do personagem",
+        "A partir de uma câmera lateral",
+        "Pela perspectiva do personagem"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 21,
+      "tema": "Jogos",
+      "pergunta": "Qual é o nome do encanador protagonista da franquia Super Mario?",
+      "opcoes": [
+        "Waluigi",
+        "Mario",
+        "Bowser",
+        "Toad"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Jogos",
+      "pergunta": "Qual personagem costuma ser o principal antagonista da série Super Mario?",
+      "opcoes": [
+        "Yoshi",
+        "Donkey Kong",
+        "Bowser",
+        "Toadette"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Jogos",
+      "pergunta": "Qual jogo de corrida apresenta personagens da Nintendo competindo em pistas com itens?",
+      "opcoes": [
+        "Mario Kart",
+        "Forza Horizon",
+        "Gran Turismo",
+        "Trackmania"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é focado principalmente em futebol?",
+      "opcoes": [
+        "NBA 2K",
+        "Madden NFL",
+        "F1",
+        "EA Sports FC"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Jogos",
+      "pergunta": "Em jogos, para que serve geralmente um tutorial?",
+      "opcoes": [
+        "Aumentar a dificuldade sem explicação",
+        "Ensinar os controles e as mecânicas básicas",
+        "Impedir o jogador de salvar o progresso",
+        "Substituir todas as fases do jogo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Jogos",
+      "pergunta": "O que é um checkpoint em um videogame?",
+      "opcoes": [
+        "Um item que sempre aumenta a velocidade",
+        "Uma modalidade exclusiva de corrida",
+        "Um ponto de progresso a partir do qual o jogador pode continuar após falhar",
+        "Um tipo de controle sem fio"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Jogos",
+      "pergunta": "O que significa multiplayer?",
+      "opcoes": [
+        "Modo em que duas ou mais pessoas podem jogar na mesma partida",
+        "Modo em que não existe interação com o jogo",
+        "Jogo que funciona apenas sem internet",
+        "Uma fase jogada obrigatoriamente sozinho"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 28,
+      "tema": "Jogos",
+      "pergunta": "O que caracteriza um jogo single-player?",
+      "opcoes": [
+        "É sempre jogado em um campeonato oficial",
+        "Exige dois controles conectados",
+        "Permite apenas partidas pela internet",
+        "É projetado para ser jogado por uma pessoa, mesmo que possa ter recursos adicionais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por simular a vida cotidiana de personagens em uma casa e em uma cidade?",
+      "opcoes": [
+        "Doom",
+        "The Sims",
+        "Counter-Strike",
+        "Celeste"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Jogos",
+      "pergunta": "Em Among Us, qual é o papel dos impostores?",
+      "opcoes": [
+        "Construir veículos para a tripulação",
+        "Organizar torneios de corrida",
+        "Sabotar a nave e eliminar tripulantes sem serem descobertos",
+        "Resolver todas as tarefas para vencer junto com a tripulação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Jogos",
+      "pergunta": "Qual é o objetivo principal no jogo Pac-Man?",
+      "opcoes": [
+        "Comer pontos pelo labirinto e evitar os fantasmas",
+        "Marcar gols em uma arena",
+        "Construir pontes sobre rios",
+        "Vencer uma disputa de cartas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por combates entre personagens de diferentes franquias da Nintendo?",
+      "opcoes": [
+        "Animal Crossing",
+        "Splatoon",
+        "Fire Emblem",
+        "Super Smash Bros."
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Jogos",
+      "pergunta": "Qual é o nome do personagem amarelo da Nintendo que é conhecido por sua habilidade de copiar poderes?",
+      "opcoes": [
+        "Pikachu",
+        "Kirby",
+        "Jigglypuff",
+        "Pac-Man"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Jogos",
+      "pergunta": "Qual franquia de jogos tem como protagonista uma personagem chamada Lara Croft?",
+      "opcoes": [
+        "Uncharted",
+        "Resident Evil",
+        "Tomb Raider",
+        "Silent Hill"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Jogos",
+      "pergunta": "Qual estúdio é conhecido por desenvolver a série Grand Theft Auto (GTA)?",
+      "opcoes": [
+        "Rockstar Games",
+        "Mojang",
+        "Nintendo",
+        "Riot Games"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 36,
+      "tema": "Jogos",
+      "pergunta": "Em GTA, o que significa a sigla GTA?",
+      "opcoes": [
+        "Global Team Arena",
+        "Grand Tournament Adventure",
+        "Game Traffic Alliance",
+        "Grand Theft Auto"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 37,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por seu modo competitivo de construção e batalhas em arenas com heróis?",
+      "opcoes": [
+        "Stardew Valley",
+        "League of Legends",
+        "The Sims",
+        "Euro Truck Simulator"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 38,
+      "tema": "Jogos",
+      "pergunta": "Qual é a principal função de um controle ou joystick?",
+      "opcoes": [
+        "Aumentar a resolução da televisão",
+        "Armazenar jogos na nuvem por conta própria",
+        "Permitir que o jogador envie comandos ao jogo",
+        "Substituir o processador do console"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Jogos",
+      "pergunta": "O que é uma DLC em um videogame?",
+      "opcoes": [
+        "Conteúdo adicional disponibilizado para um jogo",
+        "Um tipo de cabo de vídeo",
+        "Um controle especial para computador",
+        "Um programa que limpa o console"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 40,
+      "tema": "Jogos",
+      "pergunta": "O que significa a expressão 'mundo aberto' em jogos?",
+      "opcoes": [
+        "Um jogo que não possui objetivos",
+        "Um jogo que só pode ser jogado em equipe",
+        "Um jogo sem personagens controláveis",
+        "Um ambiente amplo que permite explorar e realizar atividades com liberdade"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 41,
+      "tema": "Jogos",
+      "pergunta": "Qual destes jogos é conhecido por sua temática de fazenda, cultivo e relacionamento com moradores?",
+      "opcoes": [
+        "Apex Legends",
+        "Stardew Valley",
+        "Tekken",
+        "Overwatch"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 42,
+      "tema": "Jogos",
+      "pergunta": "Qual franquia apresenta o personagem Kratos como protagonista?",
+      "opcoes": [
+        "Halo",
+        "God of War",
+        "Uncharted",
+        "Assassin's Creed"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Jogos",
+      "pergunta": "Qual é o nome do console lançado pela Nintendo em 1983 no Japão e conhecido internacionalmente como NES?",
+      "opcoes": [
+        "Nintendo Entertainment System",
+        "Nintendo Switch",
+        "Game Boy Advance",
+        "Nintendo 64"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Jogos",
+      "pergunta": "Qual destes dispositivos é portátil e ficou famoso por jogos como Tetris e Pokémon nas versões clássicas?",
+      "opcoes": [
+        "Xbox One",
+        "PlayStation 2",
+        "Dreamcast",
+        "Game Boy"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de estratégia, qual costuma ser uma atividade central?",
+      "opcoes": [
+        "Apertar comandos aleatórios sem planejamento",
+        "Planejar recursos, unidades e ações para alcançar objetivos",
+        "Apenas acompanhar uma história sem interagir",
+        "Controlar exclusivamente a velocidade de um veículo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Jogos",
+      "pergunta": "O que é 'lag' em jogos online?",
+      "opcoes": [
+        "Uma melhoria automática dos gráficos",
+        "Um tipo de personagem secreto",
+        "Atraso na resposta ou comunicação durante a partida",
+        "Uma ferramenta para editar mapas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Jogos",
+      "pergunta": "Para que serve um servidor em um jogo online?",
+      "opcoes": [
+        "Conectar jogadores e gerenciar informações da partida",
+        "Aumentar fisicamente a memória do controle",
+        "Desenhar os personagens no papel",
+        "Substituir a conexão de internet do jogador"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 48,
+      "tema": "Jogos",
+      "pergunta": "O que significa 'save' em um videogame?",
+      "opcoes": [
+        "Uma fase bônus",
+        "Uma opção para alterar o idioma",
+        "Um tipo de pontuação",
+        "Salvar o progresso do jogo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Jogos",
+      "pergunta": "Qual recurso permite que o jogador retome uma partida a partir de um progresso registrado?",
+      "opcoes": [
+        "Modo demonstração",
+        "Sistema de salvamento",
+        "Tela de créditos",
+        "Modo espectador"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 50,
+      "tema": "Jogos",
+      "pergunta": "Qual gênero é mais associado a jogos como Street Fighter e Tekken?",
+      "opcoes": [
+        "Simulação",
+        "Quebra-cabeça",
+        "Luta",
+        "Corrida"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

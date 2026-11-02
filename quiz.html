@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090b">
+    <meta name="description" content="LARP QUIZ — responda às perguntas do tema escolhido.">
+    <title>LARP QUIZ — Desafio</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="JS/config.js" defer></script>
+    <script src="JS/script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="LARP QUIZ, início"><img src="assets/logo-larp-quiz.png" alt="LARP QUIZ"></a>
+        <nav class="topo-nav" aria-label="Principal">
+            <a href="index.html">Início</a>
+            <a href="ranking.html">Ranking</a>
+        </nav>
+    </header>
+
+    <main class="pagina pagina-quiz" aria-label="Desafio LARP QUIZ">
+        <div class="quiz-topo">
+            <div>
+                <h1>Seu desafio</h1>
+                <p class="tema-quiz-atual" id="temaQuizAtual">Carregando tema...</p>
+            </div>
+            <p class="saudacao" id="saudacaoJogador" hidden></p>
+        </div>
+
+        <div class="progresso" role="status" aria-live="polite">
+            <span id="progressoTexto">0 de 0 respondidas</span>
+            <span class="cronometro" id="cronometro" aria-hidden="true">0:00</span>
+            <span class="progresso-trilho" aria-hidden="true"><span class="progresso-barra" id="progressoBarra"></span></span>
+        </div>
+
+        <div class="lista-questoes" id="listaQuestoes" aria-live="polite"></div>
+        <div id="resultado" aria-live="polite"></div>
+
+        <div class="acoes">
+            <a href="temas.html" id="voltarTemas" class="btn btn-secundario">Trocar tema</a>
+            <button type="button" id="finalizarQuiz" class="btn btn-primario" disabled>Carregando perguntas...</button>
+        </div>
+    </main>
+
+    <footer class="rodape"><p>LARP QUIZ <span>·</span> Conhecimento em jogo.</p></footer>
+</body>
+</html>

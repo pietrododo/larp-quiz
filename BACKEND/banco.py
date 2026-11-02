@@ -1,0 +1,74 @@
+import os
+import mysql.connector
+
+
+def conectar():
+    """Abre uma conexão com o MySQL usando variáveis de ambiente."""
+    configuracao = {
+        "host": os.getenv("DB_HOST", "localhost"),
+        "port": int(os.getenv("DB_PORT", "3306")),
+        "user": os.getenv("DB_USER", "root"),
+        "password": os.getenv("DB_PASSWORD", ""),
+        "database": os.getenv("DB_NAME", "banco_ranking"),
+    }
+
+    # Em provedores que exigem SSL, informe o caminho do certificado CA.
+    certificado = os.getenv("DB_SSL_CA")
+    if certificado:
+        configuracao["ssl_ca"] = certificado
+        configuracao["ssl_verify_cert"] = True
+
+    return mysql.connector.connect(**configuracao)
+
+
+def listar_ranking():
+    conexao = conectar()
+    cursor = conexao.cursor()
+
+    try:
+        cursor.execute(
+            """
+            SELECT RANK() OVER (ORDER BY Nota DESC) AS posicao,
+                   Jogador, Tema, Nota
+            FROM tbl_ranking
+            ORDER BY Nota DESC, Jogador ASC
+            """
+        )
+
+        tabela = cursor.fetchall()
+        ranking = []
+
+        for linha in tabela:
+            jogador = {
+                "posicao": linha[0],
+                "Jogador": linha[1],
+                "Tema": linha[2],
+                "Nota": linha[3],
+            }
+            ranking.append(jogador)
+
+        return ranking
+    finally:
+        cursor.close()
+        conexao.close()
+
+
+def salvar_pontuacao(nome, tema, nota):
+    conexao = conectar()
+    cursor = conexao.cursor()
+
+    try:
+        cursor.execute(
+            """
+            INSERT INTO tbl_ranking (Jogador, Tema, Nota)
+            VALUES (%s, %s, %s)
+            """,
+            (nome, tema, nota),
+        )
+        conexao.commit()
+    except Exception:
+        conexao.rollback()
+        raise
+    finally:
+        cursor.close()
+        conexao.close()

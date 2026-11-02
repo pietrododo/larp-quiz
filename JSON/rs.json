@@ -1,0 +1,607 @@
+{
+  "tema": "Redes Sociais",
+  "meta_questoes": 50,
+  "total_questoes": 50,
+  "perguntas": [
+    {
+      "id": 1,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é a principal finalidade das redes sociais?",
+      "opcoes": [
+        "Permitir exclusivamente compras pela internet",
+        "Conectar pessoas e facilitar a criação e o compartilhamento de conteúdos",
+        "Substituir todos os meios de comunicação",
+        "Armazenar apenas documentos escolares"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 2,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual plataforma é conhecida principalmente pelo compartilhamento de vídeos curtos?",
+      "opcoes": [
+        "LinkedIn",
+        "Pinterest",
+        "TikTok",
+        "Google Maps"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 3,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual rede social é bastante conhecida por publicações profissionais e oportunidades de carreira?",
+      "opcoes": [
+        "LinkedIn",
+        "Snapchat",
+        "TikTok",
+        "Twitch"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é um feed nas redes sociais?",
+      "opcoes": [
+        "Um programa usado para consertar computadores",
+        "Uma senha de acesso",
+        "Um tipo de conexão de internet",
+        "Uma sequência de publicações exibidas ao usuário"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 5,
+      "tema": "Redes Sociais",
+      "pergunta": "O que significa seguir um perfil em uma rede social?",
+      "opcoes": [
+        "Bloquear todas as publicações do perfil",
+        "Passar a acompanhar suas publicações e atualizações",
+        "Assumir o controle da conta",
+        "Compartilhar automaticamente a senha"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 6,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é a função de uma hashtag (#) em muitas redes sociais?",
+      "opcoes": [
+        "Apagar comentários antigos",
+        "Proteger a conta contra vírus",
+        "Agrupar conteúdos relacionados a um assunto",
+        "Impedir que uma publicação seja encontrada"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 7,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é uma mensagem direta (DM)?",
+      "opcoes": [
+        "Uma mensagem enviada de forma privada a outro usuário ou grupo",
+        "Uma publicação obrigatoriamente visível a todos",
+        "Um anúncio exibido em vídeo",
+        "Uma ferramenta para editar fotografias"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 8,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é uma publicação patrocinada?",
+      "opcoes": [
+        "Uma postagem feita sem acesso à internet",
+        "Uma mensagem enviada somente a familiares",
+        "Uma publicação que não pode ser identificada",
+        "Um conteúdo promovido mediante investimento em publicidade"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 9,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é uma característica comum de uma conta privada?",
+      "opcoes": [
+        "Qualquer pessoa pode ver todos os conteúdos sem restrições",
+        "O acesso a determinadas publicações fica limitado a seguidores aprovados",
+        "A conta não pode receber mensagens",
+        "O perfil deixa de existir nos resultados de busca"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 10,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é autenticação em dois fatores?",
+      "opcoes": [
+        "Usar a mesma senha em vários sites",
+        "Compartilhar uma conta com duas pessoas",
+        "Adicionar uma segunda etapa de verificação ao acesso à conta",
+        "Trocar o nome de usuário diariamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual atitude ajuda a criar uma senha mais segura?",
+      "opcoes": [
+        "Usar uma combinação longa e única, difícil de adivinhar",
+        "Usar apenas a própria data de nascimento",
+        "Escolher sequências como 123456",
+        "Repetir a senha em todos os serviços"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 12,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que não é recomendado compartilhar senhas com outras pessoas?",
+      "opcoes": [
+        "Porque senhas não funcionam em celulares",
+        "Porque isso aumenta a velocidade da internet",
+        "Porque toda senha expira em um dia",
+        "Porque outra pessoa pode acessar e alterar a conta sem autorização"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 13,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é phishing?",
+      "opcoes": [
+        "Uma atualização automática do aplicativo",
+        "Uma tentativa de enganar pessoas para obter dados ou informações confidenciais",
+        "Um recurso para organizar fotos",
+        "Um tipo de chamada de vídeo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 14,
+      "tema": "Redes Sociais",
+      "pergunta": "Ao receber um link suspeito por mensagem, qual é a atitude mais segura?",
+      "opcoes": [
+        "Abrir imediatamente para verificar",
+        "Encaminhar para todos os contatos",
+        "Não clicar e verificar a origem por um canal confiável",
+        "Informar a senha para confirmar a identidade"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 15,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é cyberbullying?",
+      "opcoes": [
+        "Uso de tecnologia para estudar em grupo",
+        "Publicidade feita por influenciadores",
+        "Criação de um perfil profissional",
+        "Prática de intimidação, humilhação ou agressão por meios digitais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 16,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual atitude é adequada ao presenciar uma situação de cyberbullying?",
+      "opcoes": [
+        "Não compartilhar o conteúdo, apoiar a pessoa afetada e procurar ajuda de um adulto ou responsável",
+        "Repassar a publicação para aumentar seu alcance",
+        "Criar comentários ofensivos em resposta",
+        "Divulgar dados pessoais de quem participou"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 17,
+      "tema": "Redes Sociais",
+      "pergunta": "O que são fake news?",
+      "opcoes": [
+        "Notícias publicadas apenas em jornais impressos",
+        "Informações falsas ou enganosas apresentadas como se fossem verdadeiras",
+        "Mensagens que sempre vêm de órgãos oficiais",
+        "Textos que não possuem imagens"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 18,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é uma boa prática antes de compartilhar uma notícia?",
+      "opcoes": [
+        "Compartilhar somente pelo título",
+        "Confiar em qualquer mensagem recebida",
+        "Verificar a fonte, a data e se outros veículos confiáveis confirmam a informação",
+        "Alterar o texto para parecer mais convincente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 19,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é uma fonte confiável de informação?",
+      "opcoes": [
+        "Uma fonte que apresenta autoria, evidências e permite verificar suas informações",
+        "Qualquer publicação com muitas curtidas",
+        "Um perfil que não informa de onde obteve os dados",
+        "Uma mensagem encaminhada muitas vezes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 20,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é algoritmo de recomendação em uma rede social?",
+      "opcoes": [
+        "Um equipamento que aumenta a memória do celular",
+        "Uma regra que impede a publicação de vídeos",
+        "Um tipo de senha de administrador",
+        "Um sistema que seleciona e ordena conteúdos com base em critérios e sinais de uso"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 21,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que duas pessoas podem visualizar feeds diferentes na mesma rede social?",
+      "opcoes": [
+        "Porque os aplicativos sempre mostram tudo em ordem alfabética",
+        "Porque sistemas de recomendação podem considerar interesses e interações diferentes",
+        "Porque cada usuário acessa a internet em um país diferente",
+        "Porque o feed é escolhido manualmente por cada contato"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 22,
+      "tema": "Redes Sociais",
+      "pergunta": "O que são dados pessoais?",
+      "opcoes": [
+        "Somente fotografias publicadas em redes sociais",
+        "Apenas senhas bancárias",
+        "Informações que identificam ou podem identificar uma pessoa",
+        "Somente dados armazenados em papel"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 23,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual destes exemplos é um dado pessoal?",
+      "opcoes": [
+        "Número de telefone associado a uma pessoa",
+        "A cor de um objeto sem relação com alguém",
+        "A previsão do tempo de uma cidade",
+        "A quantidade de letras de uma palavra"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 24,
+      "tema": "Redes Sociais",
+      "pergunta": "O que significa pegada digital?",
+      "opcoes": [
+        "A marca deixada por um aparelho na tela",
+        "O tamanho da memória de um celular",
+        "A velocidade de digitação do usuário",
+        "O conjunto de rastros e registros deixados pelas atividades no ambiente digital"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 25,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que é importante pensar antes de publicar uma foto ou comentário?",
+      "opcoes": [
+        "Porque toda publicação desaparece em poucos minutos",
+        "Porque conteúdos podem ser copiados, compartilhados e permanecer acessíveis",
+        "Porque as redes sociais não permitem excluir postagens",
+        "Porque somente empresas conseguem visualizar publicações"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 26,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é direito autoral no ambiente digital?",
+      "opcoes": [
+        "Uma regra que permite copiar qualquer obra",
+        "Uma função para aumentar a qualidade de uma imagem",
+        "A proteção legal das criações intelectuais de seus autores",
+        "Uma autorização automática para usar músicas comerciais"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 27,
+      "tema": "Redes Sociais",
+      "pergunta": "Ao utilizar uma imagem criada por outra pessoa, qual é uma atitude correta?",
+      "opcoes": [
+        "Verificar a licença ou autorização de uso e dar os créditos quando exigido",
+        "Retirar a assinatura do autor",
+        "Afirmar que a imagem é própria",
+        "Compartilhar a imagem como se não tivesse autor"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 28,
+      "tema": "Redes Sociais",
+      "pergunta": "O que caracteriza um influenciador digital?",
+      "opcoes": [
+        "Uma pessoa que desenvolve exclusivamente sistemas operacionais",
+        "Um profissional que trabalha apenas em emissoras de rádio",
+        "Alguém que não publica conteúdos na internet",
+        "Uma pessoa que produz conteúdo e pode influenciar públicos em plataformas digitais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 29,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é engajamento em uma rede social?",
+      "opcoes": [
+        "O número de aplicativos instalados no celular",
+        "As interações do público com um conteúdo, como curtidas, comentários e compartilhamentos",
+        "O tempo necessário para carregar uma página",
+        "A quantidade de senhas cadastradas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 30,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é alcance de uma publicação?",
+      "opcoes": [
+        "O total de comentários escritos pelo autor",
+        "O número de vezes que o usuário editou o post",
+        "A quantidade de contas que visualizaram o conteúdo",
+        "O espaço ocupado pelo arquivo no celular"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 31,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é a diferença entre alcance e impressões?",
+      "opcoes": [
+        "Alcance indica contas únicas que viram o conteúdo; impressões contam as exibições, inclusive repetidas",
+        "Alcance conta comentários e impressões contam curtidas",
+        "São termos que significam exatamente a mesma coisa em todos os contextos",
+        "Alcance mede o tamanho da imagem e impressões medem sua resolução"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 32,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é marketing de influência?",
+      "opcoes": [
+        "Uma técnica para impedir comentários em publicações",
+        "Um método de apagar avaliações negativas",
+        "Uma ferramenta exclusiva de edição de vídeo",
+        "Uma estratégia de divulgação que utiliza criadores de conteúdo para comunicar marcas ou produtos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 33,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que uma parceria publicitária feita por um influenciador deve ser identificada?",
+      "opcoes": [
+        "Para aumentar automaticamente o número de seguidores",
+        "Para deixar claro ao público que existe uma relação comercial ou publicidade",
+        "Para impedir que o conteúdo seja recomendado",
+        "Para substituir a descrição do produto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 34,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é uma atitude que demonstra respeito em uma discussão on-line?",
+      "opcoes": [
+        "Atacar a aparência de quem discorda",
+        "Publicar informações pessoais do outro",
+        "Argumentar sobre as ideias sem ofender ou ameaçar as pessoas",
+        "Criar perfis falsos para perseguir participantes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 35,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é discurso de ódio?",
+      "opcoes": [
+        "Uma crítica respeitosa a uma ideia",
+        "Uma avaliação negativa de um produto",
+        "Uma conversa sobre diferenças culturais",
+        "Uma manifestação que promove hostilidade ou discriminação contra pessoas ou grupos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 36,
+      "tema": "Redes Sociais",
+      "pergunta": "O que significa bloquear alguém em uma rede social?",
+      "opcoes": [
+        "Dar à pessoa acesso de administrador",
+        "Restringir a interação ou o contato daquela conta com o seu perfil",
+        "Enviar automaticamente uma solicitação de amizade",
+        "Compartilhar todas as suas publicações com ela"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 37,
+      "tema": "Redes Sociais",
+      "pergunta": "Para que serve a opção de denunciar conteúdo em uma plataforma?",
+      "opcoes": [
+        "Informar à plataforma uma publicação ou comportamento que pode violar suas regras",
+        "Garantir que a conta denunciada seja excluída imediatamente",
+        "Aumentar o número de curtidas da publicação",
+        "Enviar a senha do denunciante ao autor do conteúdo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 38,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é spam?",
+      "opcoes": [
+        "Uma conversa privada solicitada pelo usuário",
+        "Um recurso para organizar os contatos",
+        "Mensagens ou conteúdos indesejados enviados em grande quantidade",
+        "Uma ferramenta de proteção contra acessos indevidos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 39,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é um cuidado importante ao usar redes Wi-Fi públicas?",
+      "opcoes": [
+        "Realizar qualquer operação sem verificar a conexão",
+        "Compartilhar senhas com pessoas próximas",
+        "Desativar todas as atualizações de segurança",
+        "Evitar acessar informações sensíveis em conexões não confiáveis e preferir sites com conexão segura"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 40,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é uma configuração de privacidade?",
+      "opcoes": [
+        "Um ajuste que permite controlar quem pode ver informações e interagir com uma conta",
+        "Um filtro que melhora automaticamente todas as fotos",
+        "Uma ferramenta que apaga o histórico de todos os usuários",
+        "Um recurso que aumenta a quantidade de seguidores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 41,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é uma prática recomendada ao publicar a localização em tempo real?",
+      "opcoes": [
+        "Compartilhar a localização com qualquer pessoa",
+        "Avaliar os riscos e limitar o compartilhamento a pessoas de confiança quando necessário",
+        "Publicar também o endereço residencial",
+        "Manter a localização sempre disponível publicamente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 42,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é tempo de tela?",
+      "opcoes": [
+        "A duração da bateria de um celular",
+        "O tempo necessário para instalar um aplicativo",
+        "O período em que uma pessoa utiliza dispositivos com telas",
+        "A quantidade de vídeos armazenados na nuvem"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 43,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual atitude contribui para um uso equilibrado das redes sociais?",
+      "opcoes": [
+        "Estabelecer limites de uso e reservar tempo para estudos, descanso e atividades fora da tela",
+        "Deixar notificações interromperem todas as atividades",
+        "Comparar constantemente a própria vida com publicações de outras pessoas",
+        "Usar redes sociais durante todas as refeições e tarefas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 44,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é comparação social nas redes?",
+      "opcoes": [
+        "Comparar a velocidade de duas conexões de internet",
+        "Medir a quantidade de dados de dois celulares",
+        "Organizar perfis em ordem alfabética",
+        "Avaliar a própria vida ou características em relação ao que outras pessoas publicam"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 45,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que as publicações nas redes sociais nem sempre mostram a realidade completa?",
+      "opcoes": [
+        "Porque todas as publicações são inventadas",
+        "Porque as pessoas podem selecionar, editar e destacar momentos específicos",
+        "Porque as câmeras não registram imagens reais",
+        "Porque nenhuma rede social permite vídeos espontâneos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 46,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é acessibilidade digital em redes sociais?",
+      "opcoes": [
+        "A possibilidade de acessar uma conta sem senha",
+        "A publicação de conteúdos apenas em alta resolução",
+        "A criação de recursos para que pessoas com diferentes necessidades possam acessar e compreender conteúdos",
+        "A restrição de conteúdo a um único tipo de dispositivo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 47,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual recurso pode ajudar pessoas com deficiência visual a compreender vídeos?",
+      "opcoes": [
+        "Descrição de informações visuais e recursos compatíveis com leitores de tela",
+        "Reduzir o contraste de todo o conteúdo",
+        "Remover títulos e descrições",
+        "Publicar vídeos sem qualquer contexto"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 48,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é moderação de conteúdo?",
+      "opcoes": [
+        "Aumentar automaticamente o número de comentários",
+        "Transformar toda publicação em anúncio",
+        "Permitir qualquer comportamento sem regras",
+        "Aplicar regras e revisar conteúdos ou comportamentos em uma comunidade digital"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 49,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é uma responsabilidade de quem administra uma comunidade on-line?",
+      "opcoes": [
+        "Compartilhar dados privados dos membros",
+        "Definir regras claras e agir diante de conteúdos que violem essas regras",
+        "Impedir qualquer opinião diferente",
+        "Promover discussões ofensivas para gerar engajamento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 50,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é cidadania digital?",
+      "opcoes": [
+        "O uso da internet sem considerar outras pessoas",
+        "A participação exclusiva em jogos on-line",
+        "O exercício de direitos e deveres com responsabilidade, respeito e segurança no ambiente digital",
+        "A criação de perfis em todas as redes sociais"
+      ],
+      "resposta_correta": 2
+    }
+  ]
+}

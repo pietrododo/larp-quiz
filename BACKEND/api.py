@@ -3,7 +3,7 @@ import os
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
-from BACKEND.banco import listar_ranking, salvar_pontuacao
+from banco import listar_ranking, salvar_pontuacao
 
 app = Flask(__name__)
 

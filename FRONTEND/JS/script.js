@@ -379,40 +379,17 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
 // ENVIO DA PONTUAÇÃO PARA A API PYTHON
 
 async function enviarPontuacao(nome, tema, nota) {
-
     try {
+        const resposta = await fetch(`${API_URL}/api/ranking`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ nome, tema, nota })
+        });
 
-        const resposta = await fetch(
-            `${API_URL}/api/ranking`,
-            {
-                method: "POST",
-
-                headers: {
-                    "Content-Type": "application/json"
-                },
-
-                body: JSON.stringify({
-                    nome: nome,
-                    tema: tema,
-                    nota: nota
-                })
-            }
-        );
-
-        const resultado = await resposta.json();
-
-        if (!resposta.ok) {
-            throw new Error(resultado.erro || `Erro HTTP ${resposta.status}`);
-        }
-
-        console.log(resultado.mensagem);
-
-        return true;
+        return resposta.ok;
 
     } catch (erro) {
-
         console.error("Erro ao enviar pontuação:", erro);
-
         return false;
     }
 }

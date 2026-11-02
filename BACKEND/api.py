@@ -15,7 +15,11 @@ origens = os.getenv(
 ).split(",")
 origens = [origem.strip() for origem in origens if origem.strip()]
 
-CORS(app, resources={r"/api/*": {"origins": origens}})
+CORS(app, resources={
+    r"/api/*": {
+        "origins": "https://larp-quiz.onrender.com"
+    }
+})
 
 
 @app.route("/api/ranking", methods=["GET"])

@@ -1587,3 +1587,39 @@ svg {
         transform: none;
     }
 }
+
+/* Filtro de temas da página de ranking */
+.filtro-ranking {
+    display: grid;
+    gap: 0.45rem;
+    max-width: 24rem;
+    margin-top: 1.5rem;
+}
+
+.filtro-ranking label {
+    color: var(--tinta-suave);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.filtro-ranking select {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.7rem 0.9rem;
+    background: var(--papel);
+    border: 1px solid var(--linha-forte);
+    border-radius: 9px;
+    color: var(--tinta);
+    font: 600 0.95rem var(--fonte-texto);
+}
+
+.filtro-ranking select:focus-visible {
+    outline: 3px solid var(--caneta);
+    outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+    .filtro-ranking {
+        max-width: none;
+    }
+}

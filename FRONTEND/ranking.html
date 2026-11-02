@@ -19,9 +19,9 @@
   </head>
   <body>
     <header class="topo">
-      <a class="marca" href="index.html" aria-label="LARP QUIZ, início"
-        ><img src="assets/logo-larp-quiz.png" alt="LARP QUIZ"
-      /></a>
+      <a class="marca" href="index.html" aria-label="LARP QUIZ, início">
+        <img src="assets/logo-larp-quiz.png" alt="LARP QUIZ" />
+      </a>
       <nav class="topo-nav" aria-label="Principal">
         <a href="index.html">Início</a>
         <a href="ranking.html" aria-current="page">Ranking</a>
@@ -34,6 +34,14 @@
         <p class="ranking-descricao">
           Confira as melhores pontuações dos jogadores em cada tema.
         </p>
+
+        <div class="filtro-ranking">
+          <label for="filtroTema">Escolha o tema do ranking:</label>
+          <select id="filtroTema">
+            <option value="todos">Todos os temas</option>
+          </select>
+        </div>
+
         <ul class="ranking-resumo" id="rankingResumo" hidden>
           <li><strong id="resAlunos">0</strong>jogadores</li>
           <li><strong id="resMedia">0</strong>média de acertos</li>
@@ -51,7 +59,6 @@
               <th>Nota</th>
             </tr>
           </thead>
-
           <tbody id="rankingLista"></tbody>
         </table>
       </div>
@@ -65,6 +72,7 @@
     <footer class="rodape">
       <p>LARP QUIZ <span>·</span> Conhecimento em jogo.</p>
     </footer>
+
     <script src="JS/config.js" defer></script>
     <script src="JS/ranking.js" defer></script>
   </body>

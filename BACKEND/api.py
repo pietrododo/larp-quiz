@@ -1,5 +1,3 @@
-import os
-
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
@@ -7,14 +5,7 @@ from banco import listar_ranking, salvar_pontuacao
 
 app = Flask(__name__)
 
-# Local development origins by default. Set FRONTEND_URLS on the host
-# to the exact public frontend origin when the site is deployed.
-origens = os.getenv(
-    "FRONTEND_URLS",
-    "http://127.0.0.1:5500,http://localhost:5500",
-).split(",")
-origens = [origem.strip() for origem in origens if origem.strip()]
-
+# Permite que o site acesse a API.
 CORS(app, resources={
     r"/api/*": {
         "origins": "https://larp-quiz.onrender.com"
@@ -22,16 +13,21 @@ CORS(app, resources={
 })
 
 
+# Consultar o ranking.
 @app.route("/api/ranking", methods=["GET"])
 def consultar_ranking():
     try:
         ranking = listar_ranking()
         return jsonify(ranking)
+
     except Exception:
         app.logger.exception("Erro ao consultar o ranking")
-        return jsonify({"erro": "Não foi possível consultar o ranking."}), 500
+        return jsonify({
+            "erro": "Não foi possível consultar o ranking."
+        }), 500
 
 
+# Registrar uma pontuação.
 @app.route("/api/ranking", methods=["POST"])
 def registrar_pontuacao():
     dados = request.get_json(silent=True)
@@ -54,10 +50,16 @@ def registrar_pontuacao():
 
     try:
         salvar_pontuacao(nome.strip(), tema.strip(), nota)
-        return jsonify({"mensagem": "Pontuação registrada!"}), 201
+
+        return jsonify({
+            "mensagem": "Pontuação registrada!"
+        }), 201
+
     except Exception:
         app.logger.exception("Erro ao salvar pontuação")
-        return jsonify({"erro": "Não foi possível salvar a pontuação."}), 500
+        return jsonify({
+            "erro": "Não foi possível salvar a pontuação."
+        }), 500
 
 
 if __name__ == "__main__":

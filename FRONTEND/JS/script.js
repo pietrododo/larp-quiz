@@ -1,4 +1,4 @@
-const PERGUNTAS_POR_RODADA = 10;
+const PERGUNTAS_POR_RODADA = 20;
 let inicioQuiz = Date.now();
 let relogio = null;
 

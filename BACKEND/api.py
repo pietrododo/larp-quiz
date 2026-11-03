@@ -1,7 +1,7 @@
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
-from banco import listar_ranking, salvar_pontuacao
+from .banco import listar_ranking, salvar_pontuacao
 
 app = Flask(__name__)
 
@@ -45,7 +45,7 @@ def registrar_pontuacao():
     if not isinstance(tema, str) or not tema.strip():
         return jsonify({"erro": "Tema inválido."}), 400
 
-    if type(nota) is not int or not 0 <= nota <= 10:
+    if type(nota) is not int or not 0 <= nota <= 20:
         return jsonify({"erro": "Nota inválida."}), 400
 
     try:

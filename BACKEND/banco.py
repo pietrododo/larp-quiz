@@ -3,17 +3,36 @@ import mysql.connector
 
 
 def conectar():
-    """Abre uma conexão com o banco MySQL configurado no ambiente."""
+    if os.getenv("RENDER") == "true":
+        obrigatorias = [
+            "DB_HOST",
+            "DB_USER",
+            "DB_PASSWORD",
+            "DB_NAME"
+        ]
+
+        faltando = [
+            nome for nome in obrigatorias
+            if not os.getenv(nome)
+        ]
+
+        if faltando:
+            raise RuntimeError(
+                "Variáveis do banco não configuradas: "
+                + ", ".join(faltando)
+            )
+
     configuracao = {
         "host": os.getenv("DB_HOST", "localhost"),
         "port": int(os.getenv("DB_PORT", "3306")),
         "user": os.getenv("DB_USER", "root"),
         "password": os.getenv("DB_PASSWORD", ""),
-        "database": os.getenv("DB_NAME", "defaultdb"),
+        "database": os.getenv("DB_NAME", "banco_ranking"),
+        "connection_timeout": 10
     }
 
-    # Para a Aiven, DB_SSL_CA deve conter o caminho do certificado CA.
     certificado = os.getenv("DB_SSL_CA")
+
     if certificado:
         configuracao["ssl_ca"] = certificado
         configuracao["ssl_verify_cert"] = True

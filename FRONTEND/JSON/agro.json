@@ -1,605 +1,1205 @@
 {
   "tema": "Agropecuária",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
       "tema": "Agropecuária",
-      "pergunta": "Qual é o principal objetivo da análise do solo antes do plantio?",
+      "pergunta": "Antes de recomendar calagem, o técnico coleta amostras representativas em diferentes pontos e profundidades adequadas. O principal motivo é",
       "opcoes": [
-        "Identificar a cor mais bonita do terreno",
-        "Avaliar características e nutrientes para orientar o manejo e a adubação",
-        "Descobrir a idade exata de todas as plantas da área",
-        "Determinar quantos animais podem viver na propriedade"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 2,
-      "tema": "Agropecuária",
-      "pergunta": "Qual nutriente é especialmente importante para o crescimento das folhas e dos caules das plantas?",
-      "opcoes": [
-        "Nitrogênio",
-        "Sódio",
-        "Cloro",
-        "Alumínio"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 3,
-      "tema": "Agropecuária",
-      "pergunta": "O que significa o valor de pH de um solo?",
-      "opcoes": [
-        "A quantidade de sementes existentes no solo",
-        "A velocidade de crescimento das raízes",
-        "O grau de acidez ou alcalinidade do solo",
-        "A profundidade do lençol freático"
+        "determinar diretamente a produtividade futura",
+        "garantir que todas as plantas tenham a mesma idade",
+        "reduzir o erro de diagnóstico e representar a variabilidade da área",
+        "substituir a análise laboratorial por inspeção visual"
       ],
       "resposta_correta": 2
     },
     {
-      "id": 4,
+      "id": 2,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a função principal da matéria orgânica no solo?",
+      "pergunta": "Uma análise indica acidez elevada e baixa saturação por bases. A prática mais diretamente relacionada à correção é",
       "opcoes": [
-        "Eliminar a necessidade de água",
-        "Impedir o desenvolvimento de microrganismos",
-        "Transformar todo o solo em areia",
-        "Melhorar a estrutura do solo e contribuir para a disponibilidade de nutrientes"
+        "realizar colheita antecipada",
+        "aumentar a irrigação sem avaliar o solo",
+        "aplicar nitrogênio como corretivo principal",
+        "calagem calculada conforme análise e recomendação técnica"
       ],
       "resposta_correta": 3
     },
     {
+      "id": 3,
+      "tema": "Agropecuária",
+      "pergunta": "A aplicação de calcário superficial em sistema consolidado de plantio direto exige atenção porque",
+      "opcoes": [
+        "a correção pode ocorrer mais lentamente em camadas profundas",
+        "a acidez deixa de existir em qualquer profundidade",
+        "a água impede toda reação química",
+        "o calcário elimina a necessidade de cobertura vegetal"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 4,
+      "tema": "Agropecuária",
+      "pergunta": "A matéria orgânica do solo contribui para",
+      "opcoes": [
+        "esterilizar o solo",
+        "estrutura, retenção de água, ciclagem de nutrientes e atividade biológica",
+        "impedir a infiltração",
+        "eliminar a necessidade de nutrientes minerais"
+      ],
+      "resposta_correta": 1
+    },
+    {
       "id": 5,
       "tema": "Agropecuária",
-      "pergunta": "O que é erosão do solo?",
+      "pergunta": "A compactação do solo pode reduzir a produtividade porque",
       "opcoes": [
-        "A perda e o transporte de partículas do solo pela água ou pelo vento",
-        "A absorção de nutrientes pelas folhas",
-        "A formação natural de sementes",
-        "O aumento da matéria orgânica por compostagem"
+        "dificulta crescimento radicular, infiltração e circulação de ar",
+        "aumenta sempre a porosidade total",
+        "eleva automaticamente a matéria orgânica",
+        "estimula raízes a atravessar qualquer camada"
       ],
       "resposta_correta": 0
     },
     {
       "id": 6,
       "tema": "Agropecuária",
-      "pergunta": "Qual prática ajuda a reduzir a erosão em terrenos inclinados?",
+      "pergunta": "Em uma área com erosão laminar, uma medida preventiva adequada é",
       "opcoes": [
-        "Retirar toda a vegetação do terreno",
-        "Preparar o solo sempre no sentido da descida",
-        "Construir curvas de nível e manter cobertura vegetal",
-        "Deixar o solo exposto durante o período chuvoso"
+        "manter cobertura do solo e adotar práticas conservacionistas",
+        "deixar o solo exposto entre safras",
+        "cultivar morro abaixo",
+        "remover restos culturais"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 0
     },
     {
       "id": 7,
       "tema": "Agropecuária",
-      "pergunta": "O que é rotação de culturas?",
+      "pergunta": "O plantio em nível reduz a erosão porque",
       "opcoes": [
-        "Plantar a mesma espécie continuamente na mesma área",
-        "Alternar diferentes culturas em uma área ao longo das safras",
-        "Colher todas as plantas antes de produzirem frutos",
-        "Mudar as máquinas agrícolas de lugar diariamente"
+        "concentra água em sulcos longos",
+        "elimina a necessidade de drenagem",
+        "diminui a velocidade do escoamento superficial ao acompanhar curvas de nível",
+        "aumenta o declive do terreno"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 2
     },
     {
       "id": 8,
       "tema": "Agropecuária",
-      "pergunta": "Qual é uma vantagem comum do sistema de plantio direto?",
+      "pergunta": "A rotação de culturas pode melhorar o sistema produtivo ao",
       "opcoes": [
-        "Exigir a retirada de toda a palhada",
-        "Aumentar obrigatoriamente a erosão",
-        "Dispensar qualquer planejamento agrícola",
-        "Manter resíduos vegetais na superfície e reduzir o revolvimento do solo"
+        "manter o mesmo hospedeiro continuamente",
+        "impedir a ciclagem de nutrientes",
+        "aumentar obrigatoriamente a erosão",
+        "interromper ciclos de pragas e diversificar raízes e resíduos"
       ],
       "resposta_correta": 3
     },
     {
       "id": 9,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a função das raízes na maioria das plantas?",
+      "pergunta": "A cobertura vegetal entre safras é importante porque",
       "opcoes": [
-        "Absorver água e nutrientes e ajudar na fixação da planta",
-        "Realizar a polinização das flores",
-        "Produzir luz para o crescimento",
-        "Transformar oxigênio em sementes"
+        "elimina todos os organismos do solo",
+        "substitui integralmente a adubação",
+        "protege a superfície e pode reciclar nutrientes",
+        "impede toda infiltração de água"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 2
     },
     {
       "id": 10,
       "tema": "Agropecuária",
-      "pergunta": "Em qual estrutura das plantas ocorre principalmente a fotossíntese?",
+      "pergunta": "O plantio direto depende de",
       "opcoes": [
-        "Nas raízes, exclusivamente",
-        "Nas flores, exclusivamente",
-        "Nas folhas, em estruturas que contêm clorofila",
-        "Nas sementes secas, exclusivamente"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 11,
-      "tema": "Agropecuária",
-      "pergunta": "Qual é a principal função da clorofila?",
-      "opcoes": [
-        "Absorver água do solo",
-        "Captar energia luminosa para a fotossíntese",
-        "Transportar sementes pelo vento",
-        "Proteger as raízes contra impactos"
+        "aração frequente e solo descoberto",
+        "mínimo revolvimento, cobertura permanente e rotação de culturas",
+        "eliminação de palhada",
+        "queima dos resíduos e monocultura contínua"
       ],
       "resposta_correta": 1
     },
     {
-      "id": 12,
+      "id": 11,
       "tema": "Agropecuária",
-      "pergunta": "O que é germinação?",
+      "pergunta": "Uma deficiência de nitrogênio costuma afetar primeiro folhas mais velhas porque",
       "opcoes": [
-        "A retirada de frutos da planta",
-        "A perda de água de uma folha adulta",
-        "A aplicação de fertilizante no solo",
-        "O início do desenvolvimento de uma planta a partir da semente"
+        "o nitrogênio é imóvel e fica preso nas raízes",
+        "folhas novas não realizam fotossíntese",
+        "a planta absorve nitrogênio apenas pelos frutos",
+        "o nutriente é móvel na planta e pode ser redistribuído"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 13,
+      "id": 12,
       "tema": "Agropecuária",
-      "pergunta": "O que é irrigação na produção agrícola?",
+      "pergunta": "A deficiência de ferro tende a aparecer primeiro em folhas jovens porque",
       "opcoes": [
-        "O fornecimento artificial de água às culturas",
-        "A retirada de nutrientes das plantas",
-        "A limpeza de máquinas após a colheita",
-        "A substituição do solo por fertilizante"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 14,
-      "tema": "Agropecuária",
-      "pergunta": "Qual sistema de irrigação aplica água em gotas diretamente ou próximo à região das raízes?",
-      "opcoes": [
-        "Inundação permanente",
-        "Aspersão convencional",
-        "Gotejamento",
-        "Enxurrada controlada"
+        "as folhas velhas não possuem clorofila",
+        "o ferro é altamente móvel no floema",
+        "o ferro apresenta baixa mobilidade na planta",
+        "o nutriente é produzido pela planta"
       ],
       "resposta_correta": 2
     },
     {
+      "id": 13,
+      "tema": "Agropecuária",
+      "pergunta": "A análise foliar complementa a análise do solo porque",
+      "opcoes": [
+        "substitui a identificação da cultura",
+        "determina sozinha a disponibilidade de água",
+        "mede apenas a textura do solo",
+        "indica o estado nutricional efetivo da planta"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 14,
+      "tema": "Agropecuária",
+      "pergunta": "A adubação fosfatada localizada pode ser eficiente porque",
+      "opcoes": [
+        "o fósforo é altamente móvel na água",
+        "elimina a necessidade de raízes",
+        "dispensa avaliação da dose",
+        "reduz o contato do fósforo com grande volume de solo e sua fixação"
+      ],
+      "resposta_correta": 3
+    },
+    {
       "id": 15,
       "tema": "Agropecuária",
-      "pergunta": "Por que o excesso de irrigação pode prejudicar as plantas?",
+      "pergunta": "O parcelamento do nitrogênio pode reduzir perdas quando",
       "opcoes": [
-        "Porque sempre aumenta a quantidade de oxigênio no solo",
-        "Porque pode reduzir a aeração das raízes e favorecer doenças",
-        "Porque transforma nutrientes em luz",
-        "Porque impede a absorção de energia solar pelas folhas"
+        "é feito sem considerar a fase da planta",
+        "acompanha a demanda da cultura e considera clima e solo",
+        "toda a dose é aplicada antes de chuva intensa",
+        "a cultura já foi colhida"
       ],
       "resposta_correta": 1
     },
     {
       "id": 16,
       "tema": "Agropecuária",
-      "pergunta": "O que é adubação?",
+      "pergunta": "A inoculação de leguminosas com rizóbios busca",
       "opcoes": [
-        "A retirada de plantas daninhas",
-        "O corte de galhos improdutivos",
-        "A separação de animais por idade",
-        "A aplicação de materiais para fornecer nutrientes às plantas"
-      ],
-      "resposta_correta": 3
-    },
-    {
-      "id": 17,
-      "tema": "Agropecuária",
-      "pergunta": "Qual é a finalidade da calagem em solos agrícolas?",
-      "opcoes": [
-        "Corrigir a acidez e fornecer cálcio e magnésio, conforme a necessidade",
-        "Aumentar a salinidade de qualquer solo",
-        "Eliminar a necessidade de análise do solo",
-        "Substituir todas as formas de adubação"
+        "favorecer a fixação biológica de nitrogênio",
+        "substituir a fotossíntese",
+        "eliminar a necessidade de água",
+        "aumentar a absorção de sódio"
       ],
       "resposta_correta": 0
     },
     {
+      "id": 17,
+      "tema": "Agropecuária",
+      "pergunta": "A fixação biológica de nitrogênio depende de",
+      "opcoes": [
+        "aplicação de fungicida em qualquer dose",
+        "solo totalmente esterilizado",
+        "ausência de raízes",
+        "simbiose funcional entre planta e microrganismos compatíveis"
+      ],
+      "resposta_correta": 3
+    },
+    {
       "id": 18,
       "tema": "Agropecuária",
-      "pergunta": "O que são plantas daninhas?",
+      "pergunta": "O excesso de fertilizante pode causar",
       "opcoes": [
-        "Plantas que sempre causam doenças em pessoas",
-        "Espécies cultivadas exclusivamente para alimentação animal",
-        "Plantas que crescem onde não são desejadas e podem competir com as culturas",
-        "Árvores utilizadas obrigatoriamente para produzir madeira"
+        "eliminação de lixiviação",
+        "aumento garantido da produtividade",
+        "salinidade, desequilíbrio nutricional e danos às raízes",
+        "melhoria ilimitada da absorção"
       ],
       "resposta_correta": 2
     },
     {
       "id": 19,
       "tema": "Agropecuária",
-      "pergunta": "O que é manejo integrado de pragas?",
+      "pergunta": "A diferença entre adubação de manutenção e correção é que",
       "opcoes": [
-        "Usar somente produtos químicos em qualquer situação",
-        "Combinar métodos de controle e monitoramento para manter as pragas em níveis aceitáveis",
-        "Eliminar todos os insetos de uma propriedade",
-        "Aplicar defensivos em datas fixas sem observar a lavoura"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 20,
-      "tema": "Agropecuária",
-      "pergunta": "Qual é uma medida importante antes de aplicar um defensivo agrícola?",
-      "opcoes": [
-        "Misturar produtos sem verificar compatibilidade",
-        "Aplicar o produto contra o vento",
-        "Ignorar as orientações do fabricante",
-        "Ler o rótulo e a bula e seguir as orientações de segurança e uso"
-      ],
-      "resposta_correta": 3
-    },
-    {
-      "id": 21,
-      "tema": "Agropecuária",
-      "pergunta": "Na pecuária, o que é manejo sanitário?",
-      "opcoes": [
-        "O conjunto de medidas para prevenir, identificar e controlar doenças nos animais",
-        "A escolha da cor dos abrigos dos animais",
-        "A organização dos produtos no depósito",
-        "O cálculo do preço de venda da propriedade"
+        "a correção busca ajustar limitações do solo e a manutenção repõe exportações e perdas",
+        "manutenção corrige qualquer acidez profunda",
+        "correção serve apenas para fornecer água",
+        "ambas dispensam análise"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 22,
+      "id": 20,
       "tema": "Agropecuária",
-      "pergunta": "Por que a vacinação é importante na criação de animais?",
+      "pergunta": "A exportação de nutrientes pela colheita deve ser considerada para",
       "opcoes": [
-        "Porque substitui a alimentação balanceada",
-        "Porque impede qualquer doença sem exceção",
-        "Porque ajuda a prevenir doenças específicas e reduzir prejuízos sanitários",
-        "Porque dispensa acompanhamento veterinário"
+        "calcular a umidade do ar",
+        "definir o preço de venda exclusivamente",
+        "planejar reposição e manter a fertilidade ao longo dos ciclos",
+        "escolher a raça dos animais"
       ],
       "resposta_correta": 2
     },
     {
+      "id": 21,
+      "tema": "Agropecuária",
+      "pergunta": "O manejo integrado de pragas prioriza",
+      "opcoes": [
+        "aplicações calendarizadas sem monitoramento",
+        "uso exclusivo de um inseticida",
+        "monitoramento, níveis de ação e combinação de métodos",
+        "erradicação de todos os insetos do ambiente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 22,
+      "tema": "Agropecuária",
+      "pergunta": "O nível de dano econômico representa",
+      "opcoes": [
+        "o limite máximo de fertilizante",
+        "a quantidade de pragas que nunca causa perda",
+        "a produtividade potencial da lavoura",
+        "a densidade da praga em que o prejuízo iguala o custo de controle"
+      ],
+      "resposta_correta": 3
+    },
+    {
       "id": 23,
       "tema": "Agropecuária",
-      "pergunta": "O que significa bem-estar animal?",
+      "pergunta": "A amostragem periódica da lavoura permite",
       "opcoes": [
-        "Manter os animais sempre sem contato com o ambiente",
-        "Garantir condições adequadas de saúde, conforto, alimentação e comportamento",
-        "Aumentar a produção independentemente das condições de criação",
-        "Oferecer água somente em horários determinados, sem considerar a necessidade"
+        "detectar tendências populacionais antes de decisões de controle",
+        "substituir o registro climático",
+        "garantir ausência de pragas",
+        "dispensar identificação da espécie"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 0
     },
     {
       "id": 24,
       "tema": "Agropecuária",
-      "pergunta": "Qual é um cuidado essencial na criação de bovinos?",
+      "pergunta": "A resistência de pragas a inseticidas é favorecida por",
       "opcoes": [
-        "Manter os animais sem sombra em regiões muito quentes",
-        "Evitar o fornecimento de água limpa",
-        "Misturar animais doentes ao rebanho sem observação",
-        "Fornecer água limpa, alimentação adequada e instalações seguras"
+        "monitoramento e rotação de mecanismos",
+        "uso criterioso conforme recomendação",
+        "controle cultural diversificado",
+        "uso repetido de mecanismos de ação semelhantes sem rotação adequada"
       ],
       "resposta_correta": 3
     },
     {
       "id": 25,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a principal finalidade da identificação individual dos animais?",
+      "pergunta": "A seletividade de um defensivo é importante porque",
       "opcoes": [
-        "Permitir o acompanhamento de origem, saúde, reprodução e desempenho",
-        "Substituir o controle de alimentação",
-        "Impedir que os animais recebam vacinas",
-        "Determinar automaticamente o preço da carne"
+        "permite controlar o alvo reduzindo impactos sobre organismos não alvo",
+        "garante ausência de risco em qualquer situação",
+        "dispensa equipamento de proteção",
+        "torna desnecessário respeitar o rótulo"
       ],
       "resposta_correta": 0
     },
     {
       "id": 26,
       "tema": "Agropecuária",
-      "pergunta": "O que é pastagem?",
+      "pergunta": "O controle biológico clássico ou aplicado utiliza",
       "opcoes": [
-        "Uma instalação usada exclusivamente para armazenar grãos",
-        "Um equipamento para ordenha de vacas",
-        "Uma área com vegetação utilizada para alimentar animais em pastejo",
-        "Um tipo de fertilizante mineral"
+        "inimigos naturais ou agentes biológicos para reduzir organismos-praga",
+        "apenas fertilizantes foliares",
+        "máquinas de colheita",
+        "sementes sem vigor"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 0
     },
     {
       "id": 27,
       "tema": "Agropecuária",
-      "pergunta": "Qual é uma vantagem do pastejo rotacionado?",
+      "pergunta": "Uma doença causada por fungo pode se disseminar por",
       "opcoes": [
-        "Manter os animais continuamente na mesma parcela",
-        "Permitir períodos de descanso para a recuperação das áreas de pastagem",
-        "Eliminar a necessidade de manejo da lotação",
-        "Impedir o crescimento das plantas forrageiras"
+        "esporos transportados por vento, água, ferramentas ou material vegetal",
+        "somente por herança genética",
+        "apenas por luz solar",
+        "exclusivamente por falta de adubo"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 0
     },
     {
       "id": 28,
       "tema": "Agropecuária",
-      "pergunta": "O que é silagem?",
+      "pergunta": "A rotação de culturas auxilia no manejo de doenças porque",
       "opcoes": [
-        "Uma mistura de solo e calcário",
-        "Um tipo de vacina para bovinos",
-        "Uma técnica de irrigação por gotejamento",
-        "Uma forragem conservada por fermentação em ambiente sem ar"
+        "elimina todos os patógenos do solo",
+        "aumenta a uniformidade genética do patógeno",
+        "reduz a continuidade de hospedeiros para patógenos específicos",
+        "impede qualquer infecção futura"
       ],
-      "resposta_correta": 3
+      "resposta_correta": 2
     },
     {
       "id": 29,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a função dos carboidratos na alimentação dos animais?",
+      "pergunta": "Sementes certificadas reduzem riscos porque",
       "opcoes": [
-        "Fornecer energia ao organismo",
-        "Substituir todas as vitaminas e minerais",
-        "Impedir a digestão das proteínas",
-        "Atuar exclusivamente na formação dos ossos"
+        "atendem padrões de identidade, qualidade e controle estabelecidos",
+        "garantem produtividade máxima em qualquer ambiente",
+        "são imunes a todas as doenças",
+        "dispensam manejo e armazenamento"
       ],
       "resposta_correta": 0
     },
     {
       "id": 30,
       "tema": "Agropecuária",
-      "pergunta": "Qual nutriente é importante para a formação e manutenção de ossos e dentes dos animais?",
+      "pergunta": "O tratamento de sementes deve seguir recomendação técnica porque",
       "opcoes": [
-        "Amido",
-        "Gordura vegetal",
-        "Cálcio",
-        "Açúcar"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 31,
-      "tema": "Agropecuária",
-      "pergunta": "O que caracteriza os animais ruminantes, como bovinos e ovinos?",
-      "opcoes": [
-        "A ausência completa de microrganismos no sistema digestório",
-        "A presença de um estômago dividido em compartimentos, incluindo o rúmen",
-        "A capacidade de produzir alimento por fotossíntese",
-        "A digestão realizada apenas no intestino grosso"
+        "qualquer mistura aumenta vigor",
+        "dose e compatibilidade inadequadas podem afetar germinação e segurança",
+        "o tratamento substitui irrigação",
+        "a concentração não influencia fitotoxicidade"
       ],
       "resposta_correta": 1
     },
     {
-      "id": 32,
+      "id": 31,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a principal finalidade da ordenha higiênica?",
+      "pergunta": "O vigor de sementes está relacionado",
       "opcoes": [
-        "Aumentar a temperatura do leite",
-        "Reduzir a quantidade de água disponível às vacas",
-        "Dispensar a limpeza dos equipamentos",
-        "Obter leite com menor risco de contaminação e boa qualidade"
-      ],
-      "resposta_correta": 3
-    },
-    {
-      "id": 33,
-      "tema": "Agropecuária",
-      "pergunta": "O que é inseminação artificial na reprodução animal?",
-      "opcoes": [
-        "A introdução controlada de sêmen no trato reprodutivo da fêmea, sem cobertura natural",
-        "A aplicação de fertilizante na alimentação",
-        "A transferência de animais entre propriedades",
-        "A seleção de animais somente pela cor da pelagem"
+        "à capacidade de originar plântulas vigorosas sob diferentes condições",
+        "ao preço pago pelo lote",
+        "à cor da embalagem",
+        "somente ao tamanho externo"
       ],
       "resposta_correta": 0
     },
     {
+      "id": 32,
+      "tema": "Agropecuária",
+      "pergunta": "A germinação em laboratório não garante emergência uniforme no campo porque",
+      "opcoes": [
+        "condições reais de solo, água, temperatura e profundidade variam",
+        "a profundidade não influencia emergência",
+        "o laboratório mede a produtividade final",
+        "sementes germinam sem água no campo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 33,
+      "tema": "Agropecuária",
+      "pergunta": "A regulagem da semeadora deve considerar",
+      "opcoes": [
+        "o tamanho do reservatório de combustível",
+        "população desejada, espaçamento, sementes por metro e condições do solo",
+        "somente a velocidade máxima do trator",
+        "a cor da máquina"
+      ],
+      "resposta_correta": 1
+    },
+    {
       "id": 34,
       "tema": "Agropecuária",
-      "pergunta": "O que é melhoramento genético animal?",
+      "pergunta": "A semeadura muito profunda pode prejudicar a emergência porque",
       "opcoes": [
-        "Aumentar o peso dos animais somente com restrição de água",
-        "Escolher reprodutores sem avaliar características",
-        "Selecionar e combinar animais para favorecer características desejáveis nas gerações seguintes",
-        "Impedir a reprodução de todos os animais jovens"
+        "reduz a distância até a luz",
+        "aumenta sempre o perfilhamento",
+        "a plântula consome mais reservas até alcançar a superfície",
+        "impede a absorção de água"
       ],
       "resposta_correta": 2
     },
     {
       "id": 35,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a finalidade da quarentena de animais recém-chegados à propriedade?",
+      "pergunta": "A população de plantas acima do recomendado pode provocar",
       "opcoes": [
-        "Aumentar imediatamente o contato com todo o rebanho",
-        "Observar os animais e reduzir o risco de introdução de doenças",
-        "Evitar qualquer avaliação sanitária",
-        "Substituir o registro de entrada dos animais"
+        "eliminação de competição",
+        "aumento garantido de grãos por planta",
+        "redução de doenças em qualquer cultura",
+        "maior competição por luz, água e nutrientes"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 3
     },
     {
       "id": 36,
       "tema": "Agropecuária",
-      "pergunta": "Qual equipamento é utilizado para distribuir sementes no solo durante a semeadura?",
+      "pergunta": "O déficit hídrico na fase reprodutiva pode causar perdas expressivas porque",
       "opcoes": [
-        "Ordenhadeira",
-        "Pulverizador costal, exclusivamente",
-        "Resfriador de leite",
-        "Semeadora ou plantadeira"
+        "afeta formação e enchimento de estruturas reprodutivas",
+        "a planta não necessita água nessa fase",
+        "substitui a necessidade de nutrientes",
+        "aumenta invariavelmente a fecundação"
       ],
-      "resposta_correta": 3
+      "resposta_correta": 0
     },
     {
       "id": 37,
       "tema": "Agropecuária",
-      "pergunta": "Para que serve um pulverizador agrícola?",
+      "pergunta": "A evapotranspiração de referência é usada para",
       "opcoes": [
-        "Aplicar líquidos, como produtos fitossanitários, de maneira controlada",
-        "Colher grãos maduros",
-        "Compactar o solo antes do plantio",
-        "Transportar animais entre pastagens"
+        "determinar a população de insetos",
+        "estimar a demanda atmosférica de água e apoiar o manejo da irrigação",
+        "calcular o teor de proteína do grão",
+        "medir diretamente a fertilidade"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 1
     },
     {
       "id": 38,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a função de uma colheitadeira?",
+      "pergunta": "A eficiência de aplicação da irrigação expressa",
       "opcoes": [
-        "Preparar a ração dos animais",
-        "Realizar a irrigação da lavoura",
-        "Colher culturas e, conforme o equipamento, realizar operações como trilha e limpeza dos grãos",
-        "Medir o pH do solo"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 39,
-      "tema": "Agropecuária",
-      "pergunta": "Por que é importante realizar a manutenção preventiva das máquinas agrícolas?",
-      "opcoes": [
-        "Para aumentar o consumo de combustível",
-        "Para reduzir falhas, melhorar a segurança e prolongar a vida útil dos equipamentos",
-        "Para dispensar a leitura dos manuais",
-        "Para permitir a operação sem treinamento"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 40,
-      "tema": "Agropecuária",
-      "pergunta": "O que significa EPI no trabalho rural?",
-      "opcoes": [
-        "Estoque de Produtos Industriais",
-        "Equipamento de Produção Irrigada",
-        "Estudo de Plantio Integrado",
-        "Equipamento de Proteção Individual"
-      ],
-      "resposta_correta": 3
-    },
-    {
-      "id": 41,
-      "tema": "Agropecuária",
-      "pergunta": "Qual prática contribui para o uso sustentável da água na propriedade rural?",
-      "opcoes": [
-        "Monitorar a necessidade hídrica e corrigir vazamentos nos sistemas de irrigação",
-        "Irrigar nos horários mais quentes sem avaliar as condições",
-        "Manter torneiras e tubulações vazando",
-        "Usar água potável sem controle em todas as atividades"
+        "a parcela da água aplicada que fica disponível na zona radicular",
+        "o volume perdido por evaporação apenas",
+        "a pressão máxima da bomba",
+        "a velocidade do vento"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 42,
+      "id": 39,
       "tema": "Agropecuária",
-      "pergunta": "O que é compostagem?",
+      "pergunta": "A irrigação excessiva pode causar",
       "opcoes": [
-        "A queima de resíduos agrícolas a céu aberto",
-        "A aplicação de agrotóxicos sobre restos de cultura",
-        "A decomposição controlada de resíduos orgânicos para produzir composto",
-        "O armazenamento de sementes em água"
+        "aumento ilimitado de oxigênio nas raízes",
+        "eliminação de doenças",
+        "melhor aproveitamento de todos nutrientes",
+        "lixiviação, encharcamento e redução da aeração do solo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 40,
+      "tema": "Agropecuária",
+      "pergunta": "A escolha do sistema de irrigação deve considerar",
+      "opcoes": [
+        "apenas o tamanho da propriedade",
+        "a preferência estética do produtor",
+        "solo, topografia, cultura, disponibilidade hídrica, energia e custos",
+        "somente o preço inicial do equipamento"
       ],
       "resposta_correta": 2
     },
     {
-      "id": 43,
+      "id": 41,
       "tema": "Agropecuária",
-      "pergunta": "Qual é um benefício do sistema agroflorestal?",
+      "pergunta": "A outorga de uso da água é relevante porque",
       "opcoes": [
-        "Eliminar toda a diversidade de espécies",
-        "Integrar árvores com culturas agrícolas e/ou criação de animais, podendo diversificar a produção e proteger recursos naturais",
-        "Exigir solo permanentemente descoberto",
-        "Impedir qualquer atividade agrícola na propriedade"
+        "dispensa medição de consumo",
+        "regula o direito de uso de recurso hídrico conforme legislação",
+        "garante água ilimitada e gratuita",
+        "substitui licenciamento ambiental em qualquer caso"
       ],
       "resposta_correta": 1
     },
     {
+      "id": 42,
+      "tema": "Agropecuária",
+      "pergunta": "A integração lavoura-pecuária pode contribuir para",
+      "opcoes": [
+        "eliminar a necessidade de planejamento",
+        "diversificar renda e aproveitar sinergias entre culturas e pastagens",
+        "manter o solo descoberto",
+        "impedir a ciclagem de nutrientes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 43,
+      "tema": "Agropecuária",
+      "pergunta": "O pastejo rotacionado busca",
+      "opcoes": [
+        "aumentar lotação sem limite",
+        "manter animais indefinidamente no mesmo piquete",
+        "eliminar avaliação da forragem",
+        "controlar tempo de ocupação e descanso para preservar a rebrota"
+      ],
+      "resposta_correta": 3
+    },
+    {
       "id": 44,
       "tema": "Agropecuária",
-      "pergunta": "O que é produção orgânica?",
+      "pergunta": "A taxa de lotação deve ser ajustada à",
       "opcoes": [
-        "Uma produção que dispensa qualquer controle de pragas",
-        "Uma produção que utiliza somente fertilizantes sintéticos",
-        "Uma produção sem necessidade de planejamento ou manejo",
-        "Um sistema que segue normas específicas e prioriza práticas ecológicas, com restrições ao uso de insumos sintéticos"
+        "distância até o mercado",
+        "cor do pelo dos animais",
+        "quantidade de cercas apenas",
+        "capacidade de suporte da pastagem ao longo do ano"
       ],
       "resposta_correta": 3
     },
     {
       "id": 45,
       "tema": "Agropecuária",
-      "pergunta": "O que significa rastreabilidade na cadeia agropecuária?",
+      "pergunta": "A degradação de pastagens pode ser indicada por",
       "opcoes": [
-        "A possibilidade de acompanhar a origem e o histórico de um produto ou lote ao longo da cadeia",
-        "A previsão exata do clima para os próximos dez anos",
-        "A medição da altura de todas as plantas",
-        "A substituição dos registros por etiquetas decorativas"
+        "ausência de erosão em qualquer condição",
+        "redução de cobertura forrageira, invasoras e exposição do solo",
+        "melhoria de vigor sem manejo",
+        "aumento constante da cobertura útil"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 1
     },
     {
       "id": 46,
       "tema": "Agropecuária",
-      "pergunta": "Qual é a importância do armazenamento correto de grãos?",
+      "pergunta": "A análise bromatológica de forragens permite",
       "opcoes": [
-        "Aumentar a umidade para acelerar a deterioração",
-        "Manter os grãos expostos a pragas e chuva",
-        "Reduzir perdas e preservar a qualidade durante o período de armazenagem",
-        "Dispensar a limpeza dos silos"
+        "determinar a idade exata do animal",
+        "estimar composição e valor nutritivo da dieta",
+        "identificar a raça do rebanho",
+        "medir a área do piquete"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 1
     },
     {
       "id": 47,
       "tema": "Agropecuária",
-      "pergunta": "O que é agricultura de precisão?",
+      "pergunta": "A relação energia-proteína da dieta de ruminantes é importante porque",
       "opcoes": [
-        "O cultivo sem coleta de informações",
-        "O uso de dados e tecnologias para manejar áreas agrícolas de forma mais localizada e eficiente",
-        "A aplicação da mesma quantidade de insumos em qualquer situação",
-        "A substituição de todas as máquinas por trabalho manual"
+        "proteína substitui toda energia",
+        "o aproveitamento dos nutrientes depende do equilíbrio da fermentação ruminal",
+        "energia não interfere no metabolismo",
+        "a fibra não participa da digestão"
       ],
       "resposta_correta": 1
     },
     {
       "id": 48,
       "tema": "Agropecuária",
-      "pergunta": "Para que serve o calendário agrícola?",
+      "pergunta": "A fibra efetiva na dieta de ruminantes ajuda a",
       "opcoes": [
-        "Registrar apenas o preço de máquinas",
-        "Definir a quantidade de animais de estimação",
-        "Substituir a observação das condições climáticas",
-        "Organizar épocas de preparo, plantio, manejo e colheita conforme a região e a cultura"
+        "eliminar a necessidade de água",
+        "estimular mastigação e manter funcionamento ruminal adequado",
+        "substituir minerais",
+        "impedir fermentação"
       ],
-      "resposta_correta": 3
+      "resposta_correta": 1
     },
     {
       "id": 49,
       "tema": "Agropecuária",
-      "pergunta": "Por que é importante registrar custos e receitas da propriedade rural?",
+      "pergunta": "A adaptação gradual a dietas com maior concentrado reduz",
       "opcoes": [
-        "Para avaliar resultados econômicos e apoiar decisões de gestão",
-        "Para impedir o planejamento das próximas safras",
-        "Para substituir o controle de estoque",
-        "Para eliminar a necessidade de acompanhar a produção"
+        "necessidade de monitoramento",
+        "a ingestão de água",
+        "risco de distúrbios metabólicos associados à mudança brusca",
+        "a digestibilidade de toda fibra"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 2
     },
     {
       "id": 50,
       "tema": "Agropecuária",
-      "pergunta": "Qual alternativa representa uma prática adequada de biosseguridade em uma propriedade rural?",
+      "pergunta": "O escore de condição corporal auxilia a",
       "opcoes": [
-        "Permitir a circulação livre de visitantes em todas as instalações",
-        "Compartilhar equipamentos entre propriedades sem higienização",
-        "Controlar o acesso, higienizar equipamentos e adotar medidas para prevenir a entrada e a disseminação de agentes causadores de doenças",
-        "Deixar resíduos e materiais contaminados próximos aos animais"
+        "avaliar reservas energéticas e ajustar manejo nutricional",
+        "identificar parentesco genético com precisão",
+        "substituir exame clínico",
+        "medir temperatura ambiental"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 51,
+      "tema": "Agropecuária",
+      "pergunta": "O colostro é fundamental para recém-nascidos de muitas espécies porque",
+      "opcoes": [
+        "substitui permanentemente a alimentação",
+        "deve ser evitado após o parto",
+        "não possui relação com imunidade",
+        "fornece imunoglobulinas e nutrientes nas primeiras horas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Agropecuária",
+      "pergunta": "A biosseguridade em uma propriedade busca",
+      "opcoes": [
+        "prevenir entrada e disseminação de agentes infecciosos",
+        "misturar lotes sem controle",
+        "aumentar circulação irrestrita de visitantes",
+        "eliminar registros sanitários"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 53,
+      "tema": "Agropecuária",
+      "pergunta": "A quarentena de animais recém-adquiridos permite",
+      "opcoes": [
+        "observar sinais e reduzir risco de introdução de doenças",
+        "garantir que nunca haverá infecção",
+        "dispensar avaliação veterinária",
+        "substituir vacinação indicada"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 54,
+      "tema": "Agropecuária",
+      "pergunta": "O calendário sanitário deve ser definido",
+      "opcoes": [
+        "apenas pelo preço dos produtos",
+        "sem considerar idade dos animais",
+        "de forma idêntica para toda propriedade",
+        "conforme espécie, região, risco epidemiológico e orientação veterinária"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 55,
+      "tema": "Agropecuária",
+      "pergunta": "O uso responsável de antimicrobianos exige",
+      "opcoes": [
+        "indicação adequada, dose, duração e respeito aos períodos de carência",
+        "usar sobras sem diagnóstico",
+        "administrar preventivamente sem critério",
+        "interromper sempre que houver melhora inicial"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 56,
+      "tema": "Agropecuária",
+      "pergunta": "O período de carência de um medicamento veterinário corresponde",
+      "opcoes": [
+        "à idade mínima para reprodução",
+        "ao intervalo necessário antes de destinar produto animal ao consumo",
+        "ao prazo de validade da ração",
+        "ao tempo de adaptação do pasto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 57,
+      "tema": "Agropecuária",
+      "pergunta": "A vacinação coletiva não elimina a necessidade de higiene porque",
+      "opcoes": [
+        "higiene interfere apenas na produtividade vegetal",
+        "a proteção depende também da redução da exposição e da pressão de infecção",
+        "vacinas esterilizam todo o ambiente",
+        "animais vacinados não transmitem agentes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 58,
+      "tema": "Agropecuária",
+      "pergunta": "O melhoramento genético deve considerar",
+      "opcoes": [
+        "objetivos produtivos, adaptação, sanidade e variabilidade genética",
+        "somente aparência externa",
+        "um único caráter sem efeitos correlacionados",
+        "acasalamentos aleatórios sempre"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 59,
+      "tema": "Agropecuária",
+      "pergunta": "A consanguinidade elevada pode aumentar",
+      "opcoes": [
+        "a expressão de alelos recessivos prejudiciais e reduzir desempenho",
+        "a variabilidade genética",
+        "a resistência a qualquer doença",
+        "a heterose em todos os cruzamentos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 60,
+      "tema": "Agropecuária",
+      "pergunta": "A heterose é",
+      "opcoes": [
+        "o desempenho superior de cruzados em relação à média dos grupos parentais",
+        "a perda de fertilidade por ambiente",
+        "a seleção de um único indivíduo",
+        "a uniformidade absoluta de todos os animais"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 61,
+      "tema": "Agropecuária",
+      "pergunta": "O registro zootécnico é útil para",
+      "opcoes": [
+        "acompanhar desempenho, reprodução, saúde e decisões de seleção",
+        "substituir alimentação equilibrada",
+        "eliminar a necessidade de identificação",
+        "determinar clima futuro"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 62,
+      "tema": "Agropecuária",
+      "pergunta": "O intervalo entre partos é um indicador de",
+      "opcoes": [
+        "qualidade física do solo",
+        "teor de fibra da ração",
+        "eficiência da colheitadeira",
+        "eficiência reprodutiva do rebanho"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 63,
+      "tema": "Agropecuária",
+      "pergunta": "A taxa de prenhez relaciona",
+      "opcoes": [
+        "animais vendidos ao total de hectares",
+        "nascimentos ao volume de ração",
+        "machos ao total de piquetes",
+        "fêmeas diagnosticadas prenhes ao total de fêmeas expostas ou avaliadas, conforme definição adotada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 64,
+      "tema": "Agropecuária",
+      "pergunta": "A conservação de forragem na forma de silagem depende de",
+      "opcoes": [
+        "compactação, vedação e fermentação adequada em ambiente anaeróbio",
+        "entrada contínua de ar",
+        "umidade sem controle",
+        "exposição prolongada ao sol após vedação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 65,
+      "tema": "Agropecuária",
+      "pergunta": "A ensilagem mal vedada favorece",
+      "opcoes": [
+        "redução de perdas",
+        "estabilidade aeróbia prolongada",
+        "fermentação ideal garantida",
+        "entrada de oxigênio, aquecimento e deterioração"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 66,
+      "tema": "Agropecuária",
+      "pergunta": "O feno de boa qualidade exige",
+      "opcoes": [
+        "colheita após deterioração",
+        "secagem adequada para reduzir umidade sem perdas excessivas de folhas",
+        "armazenamento úmido",
+        "contaminação com solo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 67,
+      "tema": "Agropecuária",
+      "pergunta": "A colheita no ponto adequado busca equilibrar",
+      "opcoes": [
+        "apenas o tamanho da máquina",
+        "rendimento, qualidade e perdas de campo",
+        "somente a umidade do ar",
+        "a cor do implemento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 68,
+      "tema": "Agropecuária",
+      "pergunta": "A regulagem da colhedora deve ser revisada quando",
+      "opcoes": [
+        "há perdas elevadas ou danos aos grãos durante a operação",
+        "a máquina está desligada no galpão",
+        "o preço do produto sobe",
+        "o terreno muda de proprietário"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 69,
+      "tema": "Agropecuária",
+      "pergunta": "A umidade dos grãos no armazenamento deve ser controlada porque",
+      "opcoes": [
+        "umidade elevada favorece fungos, aquecimento e deterioração",
+        "a umidade não afeta qualidade",
+        "grãos úmidos ficam sempre mais estáveis",
+        "a água impede toda atividade biológica"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 70,
+      "tema": "Agropecuária",
+      "pergunta": "Aeração de grãos armazenados pode ser usada para",
+      "opcoes": [
+        "aumentar umidade indefinidamente",
+        "substituir limpeza e monitoramento",
+        "eliminar todo inseto sem controle",
+        "controlar temperatura e uniformizar condições da massa"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 71,
+      "tema": "Agropecuária",
+      "pergunta": "A rastreabilidade agropecuária permite",
+      "opcoes": [
+        "acompanhar origem, movimentação e histórico dos produtos ou lotes",
+        "garantir preço fixo",
+        "dispensar registros de produção",
+        "substituir inspeção sanitária"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 72,
+      "tema": "Agropecuária",
+      "pergunta": "As boas práticas agrícolas incluem",
+      "opcoes": [
+        "uso responsável de insumos, higiene, conservação e registros",
+        "ausência de treinamento",
+        "aplicação sem rótulo",
+        "descarte de embalagens em cursos d'água"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Agropecuária",
+      "pergunta": "O intervalo de reentrada após aplicação de defensivo protege",
+      "opcoes": [
+        "somente os equipamentos",
+        "a fertilidade genética da cultura",
+        "trabalhadores contra exposição antes do prazo indicado",
+        "o preço de comercialização"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 74,
+      "tema": "Agropecuária",
+      "pergunta": "O período de carência de defensivos agrícolas determina",
+      "opcoes": [
+        "a duração da germinação",
+        "o intervalo entre aplicação e colheita para respeitar limites de resíduos",
+        "o tempo entre duas irrigações",
+        "a validade da máquina"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 75,
+      "tema": "Agropecuária",
+      "pergunta": "A deriva de pulverização é influenciada por",
+      "opcoes": [
+        "somente a variedade da cultura",
+        "exclusivamente a idade do operador",
+        "vento, tamanho de gotas, temperatura, umidade e técnica de aplicação",
+        "apenas a cor do tanque"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 76,
+      "tema": "Agropecuária",
+      "pergunta": "A calibração do pulverizador permite",
+      "opcoes": [
+        "garantir ausência de deriva",
+        "ajustar volume e dose aplicados à área tratada",
+        "eliminar a necessidade de EPI",
+        "aumentar dose sem cálculo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 77,
+      "tema": "Agropecuária",
+      "pergunta": "O uso de equipamento de proteção individual deve seguir",
+      "opcoes": [
+        "preferência individual sem orientação",
+        "a cor do produto",
+        "rótulo, bula, treinamento e procedimentos de segurança",
+        "apenas a temperatura do dia"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 78,
+      "tema": "Agropecuária",
+      "pergunta": "A agricultura de precisão utiliza dados georreferenciados para",
+      "opcoes": [
+        "substituir todo conhecimento agronômico",
+        "identificar variabilidade espacial e orientar intervenções localizadas",
+        "eliminar a necessidade de amostragem",
+        "aplicar a mesma dose sem análise"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 79,
+      "tema": "Agropecuária",
+      "pergunta": "Mapas de produtividade podem apoiar",
+      "opcoes": [
+        "a substituição de análise do solo",
+        "a identificação de zonas de manejo e investigação de fatores limitantes",
+        "a previsão exata do clima por décadas",
+        "a identificação automática de todas as pragas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 80,
+      "tema": "Agropecuária",
+      "pergunta": "Sensores de umidade do solo ajudam a",
+      "opcoes": [
+        "determinar a fertilidade completa",
+        "acompanhar disponibilidade hídrica na zona monitorada",
+        "medir diretamente o teor de proteína",
+        "substituir a avaliação de raízes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 81,
+      "tema": "Agropecuária",
+      "pergunta": "O uso de drones na agricultura pode apoiar",
+      "opcoes": [
+        "inspeção, mapeamento e identificação de variações na área",
+        "diagnóstico infalível sem validação",
+        "eliminação da necessidade de planejamento",
+        "aplicação irrestrita em qualquer condição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 82,
+      "tema": "Agropecuária",
+      "pergunta": "A escolha de cultivar deve considerar",
+      "opcoes": [
+        "a preferência de um vizinho sem dados",
+        "adaptação regional, ciclo, resistência, mercado e época de semeadura",
+        "somente a embalagem da semente",
+        "apenas a altura da planta"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 83,
+      "tema": "Agropecuária",
+      "pergunta": "O zoneamento agrícola de risco climático orienta",
+      "opcoes": [
+        "épocas e condições de menor risco para implantação de culturas",
+        "a dispensa de seguro e manejo",
+        "o preço futuro garantido da produção",
+        "a escolha de qualquer espécie animal"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Agropecuária",
+      "pergunta": "O balanço hídrico agrícola considera",
+      "opcoes": [
+        "a concentração de fósforo",
+        "apenas o volume do reservatório",
+        "somente a precipitação anual",
+        "entradas, saídas e armazenamento de água no sistema solo-planta-atmosfera"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Agropecuária",
+      "pergunta": "A drenagem agrícola é indicada quando",
+      "opcoes": [
+        "o excesso de água compromete aeração, raízes ou operações",
+        "se deseja aumentar encharcamento",
+        "há déficit hídrico permanente",
+        "o solo já apresenta ótima aeração"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Agropecuária",
+      "pergunta": "A salinização do solo pode ocorrer por",
+      "opcoes": [
+        "aumento da matéria orgânica sempre",
+        "rotação de culturas bem planejada",
+        "acúmulo de sais associado à água, drenagem e manejo inadequados",
+        "cobertura vegetal por si só"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 87,
+      "tema": "Agropecuária",
+      "pergunta": "A condutividade elétrica do solo é utilizada como indicador de",
+      "opcoes": [
+        "atividade de máquinas",
+        "teor exato de nitrogênio orgânico",
+        "densidade de plantas",
+        "concentração de sais solúveis"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 88,
+      "tema": "Agropecuária",
+      "pergunta": "A conservação de nascentes requer",
+      "opcoes": [
+        "remoção da mata ciliar",
+        "proteção da área de recarga e manutenção da vegetação adequada",
+        "aterro do entorno",
+        "trânsito intenso de animais na nascente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 89,
+      "tema": "Agropecuária",
+      "pergunta": "A mata ciliar contribui para",
+      "opcoes": [
+        "impedir toda infiltração",
+        "proteger margens, reduzir sedimentos e manter funções ecológicas",
+        "aumentar erosão das margens",
+        "substituir tratamento de efluentes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Agropecuária",
+      "pergunta": "O manejo de dejetos animais deve priorizar",
+      "opcoes": [
+        "armazenamento e tratamento adequados para reduzir contaminação",
+        "mistura com água potável",
+        "aplicação sem considerar dose e solo",
+        "lançamento direto em rios"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 91,
+      "tema": "Agropecuária",
+      "pergunta": "A compostagem transforma resíduos orgânicos por",
+      "opcoes": [
+        "adição de plástico para acelerar o processo",
+        "decomposição biológica controlada em condições adequadas",
+        "congelamento sem atividade microbiana",
+        "combustão completa em chama aberta"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 92,
+      "tema": "Agropecuária",
+      "pergunta": "A integração de árvores com pastagens pode oferecer",
+      "opcoes": [
+        "sombra, conforto térmico e diversificação do sistema",
+        "competição inevitável sem benefícios",
+        "impossibilidade de manejo animal",
+        "eliminação de toda forragem"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 93,
+      "tema": "Agropecuária",
+      "pergunta": "O estresse térmico em animais pode reduzir",
+      "opcoes": [
+        "necessidade de água",
+        "consumo, desempenho e eficiência reprodutiva",
+        "frequência respiratória",
+        "temperatura corporal"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 94,
+      "tema": "Agropecuária",
+      "pergunta": "A ambiência em instalações pecuárias deve considerar",
+      "opcoes": [
+        "somente a distância da sede",
+        "apenas a aparência externa",
+        "ventilação, temperatura, umidade, densidade e conforto",
+        "a cor das paredes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 95,
+      "tema": "Agropecuária",
+      "pergunta": "A lotação excessiva em instalações favorece",
+      "opcoes": [
+        "maior espaço individual",
+        "estresse, competição e disseminação de doenças",
+        "redução automática de umidade",
+        "melhora universal do bem-estar"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 96,
+      "tema": "Agropecuária",
+      "pergunta": "O bem-estar animal envolve",
+      "opcoes": [
+        "saúde, conforto, nutrição, comportamento e ausência de sofrimento evitável",
+        "exclusivamente produtividade",
+        "somente ganho de peso",
+        "apenas ausência de predadores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 97,
+      "tema": "Agropecuária",
+      "pergunta": "O transporte de animais deve ser planejado para",
+      "opcoes": [
+        "misturar animais incompatíveis",
+        "maximizar lotação sem limite",
+        "reduzir estresse, lesões e riscos sanitários",
+        "dispensar descanso em qualquer trajeto"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 98,
+      "tema": "Agropecuária",
+      "pergunta": "A classificação de carcaças pode apoiar",
+      "opcoes": [
+        "identificação de sementes",
+        "padronização comercial e remuneração conforme características",
+        "controle de irrigação",
+        "diagnóstico da fertilidade do solo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 99,
+      "tema": "Agropecuária",
+      "pergunta": "A qualidade do leite depende de",
+      "opcoes": [
+        "higiene de ordenha, saúde do úbere, refrigeração e manejo",
+        "da ausência de registros",
+        "apenas da cor do recipiente",
+        "somente da raça"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 100,
+      "tema": "Agropecuária",
+      "pergunta": "A contagem de células somáticas elevada pode indicar",
+      "opcoes": [
+        "ausência de infecção",
+        "melhor qualidade microbiológica sempre",
+        "inflamação da glândula mamária, frequentemente associada à mastite",
+        "maior teor de água no solo"
       ],
       "resposta_correta": 2
     }

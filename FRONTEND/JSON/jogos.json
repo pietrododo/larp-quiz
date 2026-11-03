@@ -1,7 +1,7 @@
 {
   "tema": "Jogos",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "Corrida"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 51,
+      "tema": "Jogos",
+      "pergunta": "Em desenvolvimento de jogos, o ciclo de gameplay (core loop) representa",
+      "opcoes": [
+        "a sequência recorrente de ações e recompensas que sustenta a experiência",
+        "o procedimento de instalação do jogo no console",
+        "o tempo necessário para renderizar uma textura",
+        "a lista de créditos dos desenvolvedores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 52,
+      "tema": "Jogos",
+      "pergunta": "Um sistema de progressão baseado em habilidades tende a oferecer",
+      "opcoes": [
+        "novas possibilidades de ação conforme o jogador desenvolve competências",
+        "somente aumento automático da resolução",
+        "recompensas sem relação com desempenho",
+        "eliminação de escolhas do jogador"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 53,
+      "tema": "Jogos",
+      "pergunta": "O balanceamento de um jogo busca principalmente",
+      "opcoes": [
+        "garantir que a partida termine sempre no mesmo tempo",
+        "tornar todas as estratégias idênticas em qualquer situação",
+        "remover a necessidade de teste com jogadores",
+        "ajustar regras, desafios e recursos para preservar decisões significativas e justiça"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 54,
+      "tema": "Jogos",
+      "pergunta": "Qual é a diferença entre dificuldade e complexidade em jogos?",
+      "opcoes": [
+        "Os termos são sempre sinônimos",
+        "Dificuldade depende somente da resolução gráfica",
+        "Dificuldade envolve o desafio; complexidade envolve a quantidade e interação de regras ou sistemas",
+        "Complexidade mede apenas velocidade da internet"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 55,
+      "tema": "Jogos",
+      "pergunta": "Em jogos multiplayer, latência elevada pode causar",
+      "opcoes": [
+        "aumento automático da taxa de quadros",
+        "redução do tamanho dos arquivos de textura",
+        "atraso entre ação do jogador e resposta percebida no jogo",
+        "melhoria da precisão de sincronização"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 56,
+      "tema": "Jogos",
+      "pergunta": "Um sistema de matchmaking procura",
+      "opcoes": [
+        "substituir os controles do jogador",
+        "formar partidas com critérios como habilidade, região ou tempo de espera",
+        "garantir que todos usem o mesmo personagem",
+        "eliminar a necessidade de servidores"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 57,
+      "tema": "Jogos",
+      "pergunta": "O que é hitbox?",
+      "opcoes": [
+        "O arquivo de áudio da trilha principal",
+        "O nome dado ao menu de opções",
+        "Área lógica utilizada para detectar colisões ou acertos em elementos do jogo",
+        "A quantidade de memória do console"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 58,
+      "tema": "Jogos",
+      "pergunta": "A taxa de quadros por segundo (FPS) indica",
+      "opcoes": [
+        "a quantidade de fases do jogo",
+        "a velocidade da conexão em megabytes",
+        "quantas imagens são exibidas ou renderizadas por segundo",
+        "quantos jogadores estão conectados ao servidor"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 59,
+      "tema": "Jogos",
+      "pergunta": "O level design organiza",
+      "opcoes": [
+        "somente os diálogos dos personagens",
+        "a fabricação física dos controles",
+        "espaços, desafios, caminhos e ritmo de exploração das fases",
+        "o preço do jogo nas lojas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 60,
+      "tema": "Jogos",
+      "pergunta": "Um checkpoint tem como função principal",
+      "opcoes": [
+        "aumentar a latência da partida",
+        "impedir o salvamento do progresso",
+        "alterar a classificação indicativa",
+        "registrar um ponto de retorno para reduzir a repetição após falhas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 61,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de estratégia, o conceito de custo de oportunidade significa",
+      "opcoes": [
+        "receber recursos sem qualquer decisão",
+        "eliminar consequências das escolhas",
+        "ter sempre estoque ilimitado",
+        "abrir mão de uma alternativa ao escolher outra ação ou investimento"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 62,
+      "tema": "Jogos",
+      "pergunta": "Um jogo utiliza geração procedural quando",
+      "opcoes": [
+        "parte do conteúdo é criada por regras e algoritmos, em vez de ser totalmente desenhada à mão",
+        "a partida não possui regras",
+        "todo cenário é filmado com atores reais",
+        "o jogador precisa programar o console"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 63,
+      "tema": "Jogos",
+      "pergunta": "A acessibilidade em jogos pode incluir",
+      "opcoes": [
+        "remapeamento de controles, legendas, opções visuais e ajustes de dificuldade",
+        "bloqueio de configurações para todos",
+        "uso obrigatório de um único dispositivo",
+        "remoção de qualquer tutorial"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 64,
+      "tema": "Jogos",
+      "pergunta": "Em um jogo baseado em física, por que a taxa de atualização da simulação pode ser separada da renderização?",
+      "opcoes": [
+        "Para impedir que objetos colidam",
+        "Para garantir gráficos sem texturas",
+        "Para manter o comportamento físico mais estável mesmo quando a taxa visual varia",
+        "Para eliminar o uso da CPU"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 65,
+      "tema": "Jogos",
+      "pergunta": "O que caracteriza um metroidvania?",
+      "opcoes": [
+        "Mundo sem progressão ou exploração",
+        "Partidas exclusivamente esportivas com times reais",
+        "Exploração interconectada com áreas liberadas por novas habilidades e retornos a locais anteriores",
+        "Jogabilidade limitada a perguntas de múltipla escolha"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 66,
+      "tema": "Jogos",
+      "pergunta": "A economia interna de um jogo precisa ser monitorada porque",
+      "opcoes": [
+        "moedas virtuais não afetam a experiência",
+        "a economia substitui a programação",
+        "todos os jogadores devem acumular recursos infinitos",
+        "a oferta de recursos e recompensas influencia decisões e equilíbrio"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 67,
+      "tema": "Jogos",
+      "pergunta": "Uma mecânica de risco e recompensa apresenta",
+      "opcoes": [
+        "uma ação potencialmente vantajosa acompanhada de custo ou perigo",
+        "uma ação sem consequência possível",
+        "um sistema que impede decisões estratégicas",
+        "um tutorial que não permite escolhas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 68,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de mundo aberto, uma missão emergente pode surgir",
+      "opcoes": [
+        "da ausência total de regras",
+        "somente após o encerramento do jogo",
+        "apenas em cenas não interativas",
+        "da interação de sistemas do mundo sem depender exclusivamente de roteiro fixo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 69,
+      "tema": "Jogos",
+      "pergunta": "O que diferencia save point manual de salvamento automático?",
+      "opcoes": [
+        "Ambos funcionam apenas em jogos online",
+        "O manual salva apenas gráficos",
+        "No manual o jogador inicia o registro; no automático o sistema salva conforme regras do jogo",
+        "O automático impede continuar depois de sair"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 70,
+      "tema": "Jogos",
+      "pergunta": "Um sistema anti-cheat tem o objetivo de",
+      "opcoes": [
+        "detectar ou dificultar trapaças que comprometem a integridade competitiva",
+        "reduzir a acessibilidade",
+        "substituir o sistema operacional",
+        "aumentar o dano de todos os jogadores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 71,
+      "tema": "Jogos",
+      "pergunta": "Qual é o papel do tutorial no design de experiência?",
+      "opcoes": [
+        "Revelar obrigatoriamente o final da história",
+        "Substituir todos os desafios",
+        "Ensinar controles e sistemas em etapas compatíveis com o contexto de jogo",
+        "Impedir a experimentação do jogador"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 72,
+      "tema": "Jogos",
+      "pergunta": "Em um jogo de plataforma, o coyote time permite",
+      "opcoes": [
+        "uma pequena janela para saltar após o personagem deixar uma borda",
+        "pausar o cronômetro de uma partida online",
+        "pular indefinidamente no ar sem regra",
+        "alterar a velocidade da internet"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Jogos",
+      "pergunta": "A telemetria de jogo pode ajudar desenvolvedores a",
+      "opcoes": [
+        "identificar padrões de uso, abandono, dificuldade e comportamento",
+        "garantir que todo jogador pense da mesma forma",
+        "substituir completamente testes qualitativos",
+        "acessar senhas pessoais dos jogadores sem autorização"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 74,
+      "tema": "Jogos",
+      "pergunta": "O que é um bug de sequência (sequence break) em jogos?",
+      "opcoes": [
+        "A perda permanente da conexão elétrica",
+        "A finalização normal de uma fase",
+        "Um erro exclusivamente de áudio",
+        "Uma ação que permite acessar eventos ou áreas fora da ordem esperada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 75,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de luta, frames de recuperação representam",
+      "opcoes": [
+        "a quantidade de pixels da tela",
+        "o número de fases do modo história",
+        "o intervalo entre partidas de campeonato",
+        "o período em que um personagem ainda não pode agir após determinado movimento"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 76,
+      "tema": "Jogos",
+      "pergunta": "Por que a leitura de telegráficos de ataque é importante em jogos de ação?",
+      "opcoes": [
+        "Elimina a necessidade de movimentação",
+        "Garante dano sem interação",
+        "Substitui a regra de colisão",
+        "Permite reconhecer sinais prévios e reagir ao padrão do inimigo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 77,
+      "tema": "Jogos",
+      "pergunta": "Um servidor dedicado oferece qual vantagem comum em partidas online?",
+      "opcoes": [
+        "Elimina todos os custos de hospedagem",
+        "Garante latência zero em qualquer região",
+        "Centraliza o processamento da sessão sem depender do computador de um participante",
+        "Dispensa sincronização de estado"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 78,
+      "tema": "Jogos",
+      "pergunta": "Em um jogo roguelike, a morte do personagem costuma",
+      "opcoes": [
+        "encerrar uma tentativa e exigir nova execução, frequentemente com variações procedurais",
+        "garantir que o mapa nunca se altere",
+        "apagar obrigatoriamente todos os arquivos do console",
+        "impedir qualquer aprendizagem"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 79,
+      "tema": "Jogos",
+      "pergunta": "O design de som espacial pode ajudar o jogador a",
+      "opcoes": [
+        "eliminar a necessidade de interface",
+        "identificar direção e distância aproximada de eventos",
+        "alterar a classificação indicativa",
+        "aumentar a resolução do monitor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 80,
+      "tema": "Jogos",
+      "pergunta": "O que caracteriza uma mecânica pay-to-win?",
+      "opcoes": [
+        "A compra serve apenas para itens cosméticos",
+        "Todos recebem exatamente as mesmas vantagens gratuitamente",
+        "O jogo não possui pagamentos",
+        "A compra oferece vantagem competitiva relevante que afeta o equilíbrio"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 81,
+      "tema": "Jogos",
+      "pergunta": "A diferença entre conteúdo cosmético e funcional é que",
+      "opcoes": [
+        "o cosmético sempre aumenta dano",
+        "o cosmético altera aparência; o funcional pode modificar atributos ou desempenho",
+        "ambos significam exatamente a mesma coisa",
+        "o funcional nunca altera a jogabilidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 82,
+      "tema": "Jogos",
+      "pergunta": "Em design de jogos, feedback imediato serve para",
+      "opcoes": [
+        "impedir a aprendizagem de controles",
+        "substituir objetivos de longo prazo",
+        "informar ao jogador o efeito de suas ações de maneira compreensível",
+        "ocultar as consequências das escolhas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 83,
+      "tema": "Jogos",
+      "pergunta": "Por que testes de usabilidade são realizados com jogadores?",
+      "opcoes": [
+        "Para observar dificuldades reais de compreensão, controle e navegação",
+        "Para escolher o vencedor de torneios",
+        "Para eliminar toda necessidade de documentação",
+        "Para confirmar que não existem erros sem executar o jogo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Jogos",
+      "pergunta": "Em um jogo cooperativo assimétrico, os participantes",
+      "opcoes": [
+        "precisam controlar personagens idênticos",
+        "jogam obrigatoriamente em dispositivos incompatíveis",
+        "não interagem entre si",
+        "podem ter funções, habilidades ou objetivos diferentes que se complementam"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Jogos",
+      "pergunta": "O que é uma árvore de diálogo?",
+      "opcoes": [
+        "Estrutura de escolhas de fala que pode levar a respostas e consequências diferentes",
+        "Mapa de conexões de rede",
+        "Lista de texturas usadas no cenário",
+        "Sistema de iluminação de cutscenes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Jogos",
+      "pergunta": "Um sistema de reputação pode modificar a narrativa ao",
+      "opcoes": [
+        "impedir qualquer decisão do jogador",
+        "mudar apenas a resolução gráfica",
+        "fixar todas as respostas desde o início",
+        "alterar reações de personagens ou acesso a situações conforme escolhas anteriores"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 87,
+      "tema": "Jogos",
+      "pergunta": "Qual é a principal função de um motor de jogo?",
+      "opcoes": [
+        "Oferecer ferramentas e sistemas para renderização, física, áudio, entrada e lógica",
+        "Substituir todas as equipes de arte e roteiro",
+        "Garantir publicação em todas as plataformas",
+        "Criar automaticamente um jogo equilibrado"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 88,
+      "tema": "Jogos",
+      "pergunta": "Em um jogo competitivo, o netcode influencia",
+      "opcoes": [
+        "o tamanho do manual impresso",
+        "o número de conquistas offline",
+        "a cor da capa física",
+        "como estados e ações dos jogadores são comunicados e sincronizados pela rede"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Jogos",
+      "pergunta": "O conceito de affordance em interface de jogo está relacionado",
+      "opcoes": [
+        "ao número de inimigos por fase",
+        "a pistas que sugerem como um elemento pode ser utilizado",
+        "ao formato do disco do console",
+        "à duração da trilha sonora"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Jogos",
+      "pergunta": "Uma atualização de balanceamento deve ser avaliada após o lançamento porque",
+      "opcoes": [
+        "toda alteração melhora o jogo automaticamente",
+        "as regras não afetam a experiência competitiva",
+        "o comportamento real da comunidade pode revelar estratégias e problemas inesperados",
+        "dados de uso são sempre irrelevantes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 91,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de ritmo, a janela de timing representa",
+      "opcoes": [
+        "a duração obrigatória da campanha",
+        "a velocidade do menu",
+        "o intervalo de tempo aceito para reconhecer uma ação como sincronizada",
+        "o tempo de instalação no dispositivo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 92,
+      "tema": "Jogos",
+      "pergunta": "Um sistema de crafting combina recursos para",
+      "opcoes": [
+        "reproduzir partidas sem interação",
+        "substituir a memória do console",
+        "produzir itens ou equipamentos seguindo receitas e regras",
+        "remover os objetivos da exploração"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 93,
+      "tema": "Jogos",
+      "pergunta": "O que é um softlock?",
+      "opcoes": [
+        "Um modo de dificuldade muito fácil",
+        "Uma situação em que o jogo continua ativo, mas o progresso fica bloqueado sem solução normal",
+        "Uma técnica de compressão de vídeo",
+        "Uma opção que reduz o volume"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 94,
+      "tema": "Jogos",
+      "pergunta": "O conceito de onboarding descreve",
+      "opcoes": [
+        "o processo inicial de apresentar sistemas e orientar o novo jogador",
+        "a etapa de vender o jogo usado",
+        "a remoção de tutoriais após o lançamento",
+        "a classificação final em campeonatos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 95,
+      "tema": "Jogos",
+      "pergunta": "Por que jogos com escolhas morais precisam de consequências coerentes?",
+      "opcoes": [
+        "Para eliminar a participação do jogador",
+        "Para impedir que a história tenha continuidade",
+        "Para que decisões pareçam significativas e relacionadas ao mundo narrativo",
+        "Para que todas as escolhas tenham resultado idêntico"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 96,
+      "tema": "Jogos",
+      "pergunta": "Uma interface diegética é aquela em que",
+      "opcoes": [
+        "o menu só aparece nos créditos",
+        "elementos de interface existem dentro do universo do jogo",
+        "todos os dados são exibidos fora da tela",
+        "a interface não informa nada ao jogador"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 97,
+      "tema": "Jogos",
+      "pergunta": "A análise de retenção mede principalmente",
+      "opcoes": [
+        "a duração de cada diálogo",
+        "a qualidade do cabo HDMI",
+        "o número de texturas por personagem",
+        "a proporção de jogadores que retornam ou continuam utilizando o jogo ao longo do tempo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 98,
+      "tema": "Jogos",
+      "pergunta": "Em jogos de estratégia em tempo real, a gestão de economia envolve",
+      "opcoes": [
+        "equilibrar coleta, produção, expansão e investimento militar ou tecnológico",
+        "manter todas as unidades imóveis",
+        "evitar qualquer decisão de prioridade",
+        "controlar apenas a câmera"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 99,
+      "tema": "Jogos",
+      "pergunta": "Um sistema de dificuldade adaptativa altera desafios com base em",
+      "opcoes": [
+        "na quantidade de créditos finais",
+        "na marca do monitor",
+        "indicadores do desempenho ou comportamento do jogador",
+        "somente na cor escolhida para o personagem"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 100,
+      "tema": "Jogos",
+      "pergunta": "Em jogos, uma mecânica de cooldown estabelece",
+      "opcoes": [
+        "a duração da garantia do console",
+        "o número de jogadores permitidos em uma equipe",
+        "a velocidade de download de atualizações",
+        "um intervalo antes que uma habilidade possa ser utilizada novamente"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

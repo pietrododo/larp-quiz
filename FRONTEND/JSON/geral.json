@@ -1,7 +1,7 @@
 {
   "tema": "Conhecimentos Gerais",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "Evaporação"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 51,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma cidade registra aumento de temperatura, redução de áreas verdes e maior impermeabilização do solo. Qual medida tende a enfrentar simultaneamente parte desses problemas?",
+      "opcoes": [
+        "Substituir parques por estacionamentos",
+        "Canalizar todos os cursos d’água",
+        "Aumentar a pavimentação de calçadas",
+        "Ampliar arborização urbana e áreas permeáveis"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Um gráfico mostra que a população cresce enquanto a taxa de natalidade cai. Qual fator pode explicar esse aparente contraste?",
+      "opcoes": [
+        "A taxa de natalidade mede a quantidade de idosos",
+        "O crescimento populacional depende apenas da imigração",
+        "A população pode continuar crescendo por causa da estrutura etária e da queda da mortalidade",
+        "Toda redução da natalidade provoca queda populacional imediata"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 53,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Ao comparar duas fontes históricas sobre o mesmo acontecimento, o pesquisador encontra relatos diferentes. Qual procedimento é mais adequado?",
+      "opcoes": [
+        "Considerar verdadeira a versão mais popular",
+        "Escolher automaticamente o relato mais antigo",
+        "Descartar ambas por apresentarem divergências",
+        "Analisar autoria, contexto, finalidade e outras evidências"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 54,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma região apresenta chuvas concentradas no verão e inverno seco. Qual característica climática essa descrição indica?",
+      "opcoes": [
+        "Clima polar permanente",
+        "Ausência de variação anual",
+        "Precipitação uniforme durante todo o ano",
+        "Sazonalidade da precipitação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 55,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em uma cadeia alimentar, a redução intensa dos produtores tende a afetar primeiro qual componente?",
+      "opcoes": [
+        "Apenas os fatores abióticos",
+        "Os consumidores que dependem diretamente deles",
+        "Nenhum consumidor, pois energia é reciclada",
+        "Somente os decompositores de topo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 56,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma pesquisa apresenta correlação entre duas variáveis, mas não controla outros fatores. Qual conclusão é cientificamente mais prudente?",
+      "opcoes": [
+        "A associação não demonstra, sozinha, relação de causa e efeito",
+        "As variáveis são sempre independentes",
+        "A primeira variável necessariamente causa a segunda",
+        "A correlação elimina a necessidade de novas pesquisas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 57,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma notícia usa uma porcentagem sem informar o número de participantes. Qual informação é essencial para avaliar a representatividade?",
+      "opcoes": [
+        "A quantidade de anúncios no site",
+        "Tamanho e método de seleção da amostra",
+        "A cor do gráfico utilizado",
+        "O número de parágrafos da notícia"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 58,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Por que a escala de um mapa precisa ser considerada antes de medir distâncias?",
+      "opcoes": [
+        "Porque informa a população de cada região",
+        "Porque ela relaciona as medidas do mapa às distâncias reais",
+        "Porque substitui a orientação geográfica",
+        "Porque indica a altitude de todos os pontos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 59,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O aumento de gases de efeito estufa intensifica o aquecimento global principalmente porque",
+      "opcoes": [
+        "elimina a circulação atmosférica",
+        "impede a entrada de toda a luz solar",
+        "transforma diretamente oxigênio em ozônio",
+        "altera o balanço energético ao absorver e reemitir radiação infravermelha"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 60,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma sociedade depende de um aquífero cuja recarga é menor que a retirada anual. Qual é a consequência provável no longo prazo?",
+      "opcoes": [
+        "Rebaixamento do nível da água subterrânea",
+        "Reposição instantânea do aquífero",
+        "Conversão da água doce em água salgada por fotossíntese",
+        "Aumento ilimitado da disponibilidade hídrica"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 61,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual interpretação diferencia crescimento econômico de desenvolvimento humano?",
+      "opcoes": [
+        "O crescimento econômico mede exclusivamente a distribuição de renda",
+        "O desenvolvimento humano ignora indicadores sociais",
+        "O desenvolvimento humano também considera saúde, educação e condições de vida",
+        "Os conceitos são idênticos e medidos apenas pelo PIB"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 62,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma espécie endêmica é especialmente vulnerável à destruição de seu habitat porque",
+      "opcoes": [
+        "vive obrigatoriamente em todos os continentes",
+        "consegue mudar de ecossistema sem limitações",
+        "possui distribuição geográfica naturalmente restrita",
+        "não participa de relações ecológicas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 63,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em uma democracia representativa, a separação dos poderes busca principalmente",
+      "opcoes": [
+        "eliminar a participação política da população",
+        "subordinar o Judiciário ao Legislativo",
+        "evitar concentração de autoridade por meio de controles recíprocos",
+        "concentrar todas as decisões no Executivo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 64,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Um produto importado fica mais caro após desvalorização da moeda nacional. Qual mecanismo explica isso?",
+      "opcoes": [
+        "A moeda nacional passa a valer mais no exterior",
+        "São necessários mais unidades da moeda nacional para comprar a mesma quantidade de moeda estrangeira",
+        "A desvalorização reduz automaticamente todos os custos externos",
+        "O preço internacional deixa de existir"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 65,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a principal diferença entre tempo atmosférico e clima?",
+      "opcoes": [
+        "Os dois termos significam apenas temperatura",
+        "Tempo é global e clima é exclusivamente local",
+        "Clima muda a cada hora; tempo é uma média secular",
+        "Tempo descreve condições de curto prazo; clima representa padrões observados por longos períodos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 66,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Ao estudar uma população, a taxa de mortalidade infantil é usada porque",
+      "opcoes": [
+        "substitui todos os indicadores econômicos",
+        "mede diretamente a produção agrícola",
+        "indica condições de saúde, saneamento e assistência materno-infantil",
+        "informa apenas a proporção de idosos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 67,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A seleção natural atua diretamente sobre",
+      "opcoes": [
+        "organismos sem variação genética",
+        "necessidades individuais que alteram genes por vontade",
+        "características adquiridas que sempre passam aos descendentes",
+        "diferenças hereditárias que afetam sobrevivência e reprodução"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 68,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Por que a vacinação pode reduzir a circulação de um agente infeccioso na comunidade?",
+      "opcoes": [
+        "Porque garante imunidade idêntica e permanente a todos",
+        "Porque diminui a proporção de pessoas suscetíveis e pode reduzir cadeias de transmissão",
+        "Porque elimina a necessidade de higiene",
+        "Porque transforma vírus em bactérias inofensivas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 69,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma rocha sedimentar apresenta camadas e fósseis. Qual processo está mais associado à sua formação?",
+      "opcoes": [
+        "Evaporação instantânea de minerais metálicos",
+        "Deposição, compactação e cimentação de sedimentos",
+        "Fusão completa seguida de cristalização",
+        "Resfriamento direto de magma profundo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual situação representa melhor uma externalidade negativa?",
+      "opcoes": [
+        "Uma empresa reduz desperdícios e seus próprios custos",
+        "Um consumidor paga integralmente pelo produto que utiliza",
+        "Uma fábrica polui um rio e transfere custos ambientais à comunidade",
+        "Uma escola amplia o acesso gratuito ao conhecimento"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 71,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O princípio da progressividade tributária propõe que",
+      "opcoes": [
+        "todos paguem sempre o mesmo valor absoluto",
+        "a carga proporcional aumente conforme cresce a capacidade econômica do contribuinte",
+        "somente o consumo de alimentos seja tributado",
+        "a tributação seja independente da renda"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 72,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quando uma fonte apresenta informação sem data, autoria ou referências verificáveis, o leitor deve",
+      "opcoes": [
+        "buscar confirmação em fontes independentes e avaliar a confiabilidade",
+        "considerar o número de curtidas como comprovação",
+        "assumir que a ausência de autoria prova veracidade",
+        "compartilhar rapidamente para preservar o conteúdo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A erosão acelerada em encostas desmatadas ocorre principalmente porque",
+      "opcoes": [
+        "as raízes aumentam a velocidade da água superficial",
+        "a vegetação impede toda precipitação",
+        "o solo fica permanentemente impermeável após o corte",
+        "a retirada da cobertura vegetal reduz a proteção do solo e altera a infiltração"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 74,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual é a função ecológica dos decompositores?",
+      "opcoes": [
+        "Devolver nutrientes ao ambiente ao degradar matéria orgânica",
+        "Consumir exclusivamente organismos vivos de grande porte",
+        "Impedir a transferência de matéria entre níveis tróficos",
+        "Produzir toda a energia inicial dos ecossistemas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 75,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em um experimento, por que é importante manter constantes as variáveis que não estão sendo testadas?",
+      "opcoes": [
+        "Para impedir qualquer resultado inesperado",
+        "Para dispensar a repetição do experimento",
+        "Para garantir que o resultado confirme a hipótese",
+        "Para reduzir interferências e atribuir diferenças observadas à variável investigada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 76,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Um país possui grande PIB, mas elevada desigualdade e baixo acesso à educação. Qual conclusão é mais adequada?",
+      "opcoes": [
+        "O PIB agregado não revela sozinho como renda e oportunidades são distribuídas",
+        "A desigualdade não pode coexistir com crescimento econômico",
+        "A educação não influencia o desenvolvimento",
+        "O PIB alto garante igualdade social"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 77,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O fenômeno de ilha de calor urbana está relacionado principalmente a",
+      "opcoes": [
+        "materiais que armazenam calor, pouca vegetação e atividades urbanas",
+        "aumento permanente da umidade dos oceanos",
+        "redução da absorção de energia por superfícies construídas",
+        "diminuição de fontes artificiais de calor"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 78,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A latitude influencia o clima porque altera",
+      "opcoes": [
+        "a velocidade de rotação da Lua",
+        "o ângulo e a distribuição da radiação solar recebida",
+        "a composição química das rochas em toda a crosta",
+        "a duração do ano terrestre"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 79,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Quando um estudo utiliza grupo de controle, ele busca",
+      "opcoes": [
+        "impedir a coleta de dados quantitativos",
+        "garantir que todos recebam tratamentos diferentes",
+        "comparar os efeitos da intervenção com uma condição de referência",
+        "eliminar a necessidade de hipótese"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 80,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Por que a diversidade genética aumenta a capacidade de uma população responder a mudanças ambientais?",
+      "opcoes": [
+        "Porque elimina a competição ecológica",
+        "Porque torna todos os indivíduos geneticamente iguais",
+        "Porque impede mutações futuras",
+        "Porque amplia a variedade de características hereditárias sobre as quais a seleção pode atuar"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 81,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O princípio de não retrocesso socioambiental é associado à ideia de que",
+      "opcoes": [
+        "toda norma ambiental deve ser revogada após cinco anos",
+        "a proteção jurídica já alcançada não deve ser reduzida sem justificativa constitucional adequada",
+        "a proteção ambiental impede qualquer atividade econômica",
+        "o licenciamento é sempre dispensável"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 82,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em uma análise de inflação, por que a variação de preços deve considerar uma cesta de produtos?",
+      "opcoes": [
+        "Para representar diferentes padrões de consumo e estimar a mudança média do custo de vida",
+        "Para calcular a taxa de câmbio",
+        "Para medir somente o preço de um item de luxo",
+        "Para eliminar diferenças regionais por definição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 83,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual consequência pode ocorrer quando espécies invasoras não possuem predadores naturais no novo ambiente?",
+      "opcoes": [
+        "Podem se expandir e competir com espécies nativas",
+        "São automaticamente extintas pela falta de competição",
+        "Deixam de se reproduzir por adaptação imediata",
+        "Transformam-se sempre em espécies endêmicas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A principal razão para usar unidades padronizadas no Sistema Internacional é",
+      "opcoes": [
+        "eliminar incertezas experimentais",
+        "tornar todos os instrumentos iguais fisicamente",
+        "permitir comunicação e comparação consistente de medições",
+        "dispensar calibração dos equipamentos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 85,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A transição demográfica costuma envolver",
+      "opcoes": [
+        "a substituição de cidades por áreas rurais",
+        "o aumento obrigatório da população em todas as fases",
+        "mudanças nas taxas de natalidade e mortalidade ao longo do desenvolvimento social",
+        "a eliminação completa das migrações"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 86,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma área de preservação pode contribuir para a segurança hídrica porque",
+      "opcoes": [
+        "a vegetação e o solo conservados favorecem regulação do fluxo e proteção de nascentes",
+        "as árvores produzem água por combustão",
+        "a fauna substitui os sistemas de abastecimento",
+        "a conservação impede a infiltração no solo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 87,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O que diferencia uma hipótese científica de uma opinião pessoal?",
+      "opcoes": [
+        "A hipótese não pode ser questionada",
+        "A hipótese precisa ser aceita pela maioria",
+        "A hipótese é formulada de modo que possa ser testada por evidências",
+        "A opinião sempre exige experimento controlado"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 88,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Se uma amostra de pesquisa é composta apenas por voluntários de uma única escola, qual risco metodológico existe?",
+      "opcoes": [
+        "Garantia de amostragem aleatória nacional",
+        "Viés de seleção e baixa representatividade para uma população maior",
+        "Precisão absoluta dos resultados",
+        "Eliminação de qualquer influência cultural"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 89,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A energia disponível diminui geralmente ao longo dos níveis tróficos porque",
+      "opcoes": [
+        "parte da energia é dissipada no metabolismo e como calor a cada transferência",
+        "a energia é reciclada integralmente pelos decompositores",
+        "a matéria deixa de existir na cadeia alimentar",
+        "os produtores consomem toda a energia dos consumidores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 90,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Qual análise permite distinguir migração interna de migração internacional?",
+      "opcoes": [
+        "Comparar apenas a idade dos migrantes",
+        "Contar somente viagens de turismo",
+        "Observar exclusivamente a distância percorrida",
+        "Verificar se a mudança de residência ocorre dentro ou entre países"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 91,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "O descarte inadequado de pilhas e baterias é preocupante porque",
+      "opcoes": [
+        "impede qualquer processo de reciclagem",
+        "afeta somente a aparência dos resíduos",
+        "transforma metais em nutrientes essenciais sem risco",
+        "pode liberar substâncias contaminantes e exige coleta e destinação apropriadas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 92,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em uma democracia, liberdade de expressão não significa",
+      "opcoes": [
+        "circulação de ideias e opiniões",
+        "possibilidade de crítica a governantes",
+        "ausência de responsabilidade por violações de direitos e outros ilícitos",
+        "debate público plural"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 93,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A principal contribuição de um censo demográfico é",
+      "opcoes": [
+        "substituir todas as pesquisas científicas",
+        "determinar diretamente a renda de cada empresa",
+        "medir somente as exportações do país",
+        "produzir informações abrangentes sobre população e domicílios"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 94,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em um sistema de energia, eficiência energética significa",
+      "opcoes": [
+        "eliminar todas as perdas por definição",
+        "aumentar o consumo para elevar a potência",
+        "obter o mesmo serviço com menor consumo de energia",
+        "converter energia em matéria sem desperdício"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 95,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Por que uma cidade costeira deve considerar a elevação do nível do mar no planejamento urbano?",
+      "opcoes": [
+        "Porque pode ampliar riscos de inundação, erosão costeira e salinização",
+        "Porque reduz a influência das marés",
+        "Porque torna os aquíferos sempre mais produtivos",
+        "Porque elimina a ocorrência de tempestades"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 96,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Um indicador composto de desenvolvimento deve ser interpretado com cautela porque",
+      "opcoes": [
+        "a média elimina qualquer necessidade de dados complementares",
+        "um único número descreve perfeitamente cada indivíduo",
+        "indicadores sociais não possuem limitações",
+        "a agregação pode ocultar desigualdades internas e diferenças entre dimensões"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 97,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "A diferença entre reciclagem e reutilização é que",
+      "opcoes": [
+        "reciclar significa usar o mesmo item sem alteração",
+        "reutilizar exige sempre transformação industrial",
+        "reutilizar prolonga o uso do item; reciclar transforma o material em matéria-prima",
+        "os dois processos são idênticos em todas as etapas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 98,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Uma política pública baseada em evidências deve",
+      "opcoes": [
+        "evitar monitoramento para não alterar os resultados",
+        "ignorar indicadores após sua implantação",
+        "ser definida apenas por impressões individuais",
+        "considerar dados, avaliação de resultados e revisão diante de novas informações"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 99,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Um índice de Gini próximo de zero indica, em termos gerais, que",
+      "opcoes": [
+        "o PIB é necessariamente baixo",
+        "não existe atividade econômica",
+        "a renda está concentrada em uma única pessoa",
+        "a distribuição da renda é mais igualitária"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 100,
+      "tema": "Conhecimentos Gerais",
+      "pergunta": "Em uma bacia hidrográfica, o divisor de águas corresponde",
+      "opcoes": [
+        "às áreas mais elevadas que separam o escoamento para bacias diferentes",
+        "à área coberta exclusivamente por lagos",
+        "ao ponto mais profundo do leito do rio",
+        "à região onde a água subterrânea deixa de existir"
+      ],
+      "resposta_correta": 0
     }
   ]
 }

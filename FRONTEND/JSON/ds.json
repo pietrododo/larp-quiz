@@ -1,7 +1,7 @@
 {
   "tema": "Desenvolvimento de Sistemas",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "Para substituir todos os testes"
       ],
       "resposta_correta": 0
+    },
+    {
+      "id": 51,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em JavaScript, qual é o resultado de typeof null?",
+      "opcoes": [
+        "\"boolean\"",
+        "\"null\"",
+        "\"undefined\"",
+        "\"object\""
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que uma função assíncrona pode retornar uma Promise?",
+      "opcoes": [
+        "Porque toda operação assíncrona é síncrona",
+        "Porque Promise é um tipo de variável global obrigatória",
+        "Porque o resultado pode estar disponível após a conclusão de uma operação",
+        "Porque funções assíncronas não executam código"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 53,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em SQL, qual cláusula filtra grupos após o uso de funções de agregação?",
+      "opcoes": [
+        "ORDER BY",
+        "LIMIT",
+        "HAVING",
+        "WHERE"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 54,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a diferença entre chave primária e chave estrangeira?",
+      "opcoes": [
+        "A primária identifica unicamente registros; a estrangeira referencia uma chave de outra tabela",
+        "As duas servem apenas para ordenar registros",
+        "A primária só pode conter texto",
+        "A estrangeira sempre identifica toda linha sem repetição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 55,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em HTML semântico, por que usar elementos como main, nav e article?",
+      "opcoes": [
+        "Para comunicar a estrutura e o papel do conteúdo a navegadores e tecnologias assistivas",
+        "Para garantir que a página fique responsiva automaticamente",
+        "Para substituir completamente CSS e JavaScript",
+        "Para impedir indexação de conteúdo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 56,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "No CSS, qual é a diferença principal entre display: none e visibility: hidden?",
+      "opcoes": [
+        "Ambos sempre mantêm o espaço",
+        "visibility: hidden remove o espaço e display: none mantém",
+        "Ambos removem o elemento do DOM",
+        "display: none remove o elemento do fluxo; visibility: hidden mantém seu espaço"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 57,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que o modelo de caixa (box model) do CSS considera?",
+      "opcoes": [
+        "Somente texto e imagem",
+        "Conteúdo, padding, borda e margem",
+        "Apenas largura e altura da tela",
+        "Somente o posicionamento do cursor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 58,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em JavaScript, por que usar === em vez de == em comparações?",
+      "opcoes": [
+        "Porque == sempre gera erro",
+        "Porque === compara sem realizar coerção implícita de tipos",
+        "Porque == não pode comparar números",
+        "Porque === converte tudo em texto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 59,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Uma consulta SQL usa INNER JOIN. Quais registros aparecem?",
+      "opcoes": [
+        "Apenas os registros da tabela da direita",
+        "Somente os que possuem correspondência nas condições de junção",
+        "Somente linhas duplicadas",
+        "Todos os registros das duas tabelas, mesmo sem correspondência"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 60,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é normalização de banco de dados?",
+      "opcoes": [
+        "Remoção de todas as chaves",
+        "Conversão de todo conteúdo em texto",
+        "Organização de tabelas para reduzir redundância e anomalias de atualização",
+        "Criação de cópias idênticas de todos os dados"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 61,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a finalidade de um índice em banco de dados?",
+      "opcoes": [
+        "Impedir inserções e atualizações",
+        "Acelerar determinadas consultas, com custo adicional de armazenamento e manutenção",
+        "Garantir que toda consulta seja instantânea",
+        "Substituir a chave primária em qualquer tabela"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 62,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em uma API REST, o método GET deve ser usado preferencialmente para",
+      "opcoes": [
+        "apagar permanentemente um recurso",
+        "substituir a autenticação",
+        "criar obrigatoriamente uma nova conta",
+        "consultar ou recuperar um recurso sem alterar seu estado"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 63,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual status HTTP costuma indicar que um recurso foi criado com sucesso?",
+      "opcoes": [
+        "404 Not Found",
+        "301 Moved Permanently",
+        "201 Created",
+        "200 OK em todos os casos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 64,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é uma injeção de SQL?",
+      "opcoes": [
+        "Inserção de comandos maliciosos em entradas usadas de forma insegura em consultas",
+        "Uma técnica de compactação de tabela",
+        "Uma rotina de backup incremental",
+        "Uma forma de criar índices automaticamente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 65,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual prática ajuda a evitar SQL injection?",
+      "opcoes": [
+        "Exibir credenciais no HTML",
+        "Usar consultas parametrizadas e validar entradas",
+        "Desativar restrições do banco",
+        "Concatenar diretamente toda entrada do usuário na consulta"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 66,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em Git, qual é a finalidade de um commit?",
+      "opcoes": [
+        "Registrar um conjunto de alterações no histórico do repositório",
+        "Criar uma conta de usuário no servidor",
+        "Apagar permanentemente todos os arquivos locais",
+        "Publicar automaticamente o site em produção"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 67,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a diferença entre merge e rebase no Git, em termos gerais?",
+      "opcoes": [
+        "Ambos sempre geram os mesmos hashes e histórico",
+        "Rebase serve apenas para renomear arquivos",
+        "Merge integra históricos; rebase reaplica commits sobre outra base",
+        "Merge apaga o histórico e rebase cria um backup"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 68,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que caracteriza uma condição de corrida?",
+      "opcoes": [
+        "Uma variável que nunca muda",
+        "Um erro de sintaxe no CSS",
+        "Uma consulta SQL sem cláusula WHERE",
+        "O resultado depende da ordem ou do tempo de operações concorrentes"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 69,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em programação, a complexidade O(n) indica que",
+      "opcoes": [
+        "o algoritmo realiza exatamente n² operações",
+        "o custo cresce aproximadamente de forma linear com o tamanho da entrada",
+        "o custo é sempre constante",
+        "o tempo independe dos dados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Uma busca binária exige, em sua forma clássica, que os dados estejam",
+      "opcoes": [
+        "duplicados",
+        "criptografados",
+        "armazenados exclusivamente em texto",
+        "ordenados"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 71,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual estrutura de dados segue o princípio LIFO?",
+      "opcoes": [
+        "Pilha (stack)",
+        "Árvore de busca sempre",
+        "Lista circular obrigatoriamente",
+        "Fila (queue)"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 72,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual estrutura de dados segue o princípio FIFO?",
+      "opcoes": [
+        "Fila (queue)",
+        "Pilha (stack)",
+        "Grafo não direcionado",
+        "Tabela hash"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que validar dados no servidor mesmo quando há validação no navegador?",
+      "opcoes": [
+        "Porque validação impede qualquer ataque automaticamente",
+        "Porque a validação do cliente pode ser contornada ou manipulada",
+        "Porque o servidor não recebe dados",
+        "Porque o navegador nunca executa validações"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 74,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O princípio de menor privilégio recomenda",
+      "opcoes": [
+        "compartilhar uma conta entre equipes",
+        "fornecer acesso administrativo a todos",
+        "conceder somente as permissões necessárias a cada usuário ou serviço",
+        "desativar logs de auditoria"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 75,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em redes, DNS tem a função de",
+      "opcoes": [
+        "armazenar arquivos do site",
+        "definir a taxa de quadros de vídeos",
+        "traduzir nomes de domínio em informações de endereçamento, como IP",
+        "criptografar automaticamente todo o tráfego"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 76,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é o papel do protocolo HTTPS?",
+      "opcoes": [
+        "Proteger a comunicação HTTP usando TLS",
+        "Garantir que todo conteúdo seja verdadeiro",
+        "Substituir os registros DNS",
+        "Impedir qualquer malware no dispositivo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 77,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é cache em aplicações web?",
+      "opcoes": [
+        "Um tipo de linguagem de marcação",
+        "Armazenamento temporário de dados para reduzir latência e trabalho repetido",
+        "Uma cópia obrigatoriamente pública de senhas",
+        "Um mecanismo que elimina a necessidade de banco de dados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 78,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em JavaScript, o que o método map normalmente retorna?",
+      "opcoes": [
+        "Um valor booleano sempre",
+        "O primeiro elemento que satisfaz uma condição",
+        "Um novo array com resultados da transformação de cada elemento",
+        "O array original ordenado automaticamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 79,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é o comportamento de filter em um array JavaScript?",
+      "opcoes": [
+        "Altera obrigatoriamente todos os elementos",
+        "Retorna apenas o tamanho do array",
+        "Interrompe o navegador",
+        "Retorna um novo array com elementos que passam no teste"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 80,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que event delegation pode melhorar a gestão de eventos no DOM?",
+      "opcoes": [
+        "Impede a propagação de todos os eventos",
+        "Remove os elementos filhos do documento",
+        "Permite tratar eventos de vários elementos usando um ancestral comum",
+        "Cria um listener separado para cada pixel"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 81,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa responsividade em desenvolvimento web?",
+      "opcoes": [
+        "Impedir uso em dispositivos móveis",
+        "Garantir que o site funcione sem HTML",
+        "Fazer a página responder apenas a cliques",
+        "Adaptar layout e conteúdo a diferentes tamanhos e condições de tela"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 82,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Uma transação SQL deve obedecer ao conceito ACID. O que significa atomicidade?",
+      "opcoes": [
+        "A consulta não pode usar índices",
+        "A transação é tratada como unidade: tudo ocorre ou nada é aplicado",
+        "Os dados ficam sempre em ordem alfabética",
+        "O banco elimina registros duplicados automaticamente"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 83,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual comando SQL remove registros de uma tabela mantendo a estrutura?",
+      "opcoes": [
+        "DELETE",
+        "ALTER TABLE",
+        "CREATE INDEX",
+        "DROP DATABASE"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a diferença entre DELETE e DROP TABLE?",
+      "opcoes": [
+        "DELETE apaga o banco inteiro; DROP TABLE apaga somente uma linha",
+        "DELETE remove linhas; DROP TABLE remove a estrutura da tabela",
+        "DROP TABLE apenas consulta dados",
+        "Os comandos são equivalentes"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 85,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que caracteriza um teste unitário?",
+      "opcoes": [
+        "Testa exclusivamente o sistema em produção",
+        "Avalia a experiência de compra do usuário",
+        "Verifica uma unidade pequena e isolada de código",
+        "Substitui todos os testes de integração"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 86,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Um teste de integração busca verificar",
+      "opcoes": [
+        "se componentes ou serviços funcionam corretamente em conjunto",
+        "a compatibilidade do monitor",
+        "o tempo de digitação do programador",
+        "apenas a cor de um botão"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 87,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é uma vantagem de usar controle de versão em equipe?",
+      "opcoes": [
+        "Rastrear mudanças, comparar versões e integrar contribuições",
+        "Eliminar a necessidade de comunicação",
+        "Garantir que o código nunca tenha bugs",
+        "Impedir conflitos sem qualquer revisão"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 88,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em arquitetura cliente-servidor, o cliente normalmente",
+      "opcoes": [
+        "armazena obrigatoriamente o banco central",
+        "controla fisicamente o disco do servidor sem autorização",
+        "solicita recursos ou serviços ao servidor",
+        "substitui toda a rede"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 89,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é CORS no contexto de navegadores?",
+      "opcoes": [
+        "Um algoritmo de compressão",
+        "Mecanismo que controla requisições entre origens diferentes por meio de cabeçalhos",
+        "Uma linguagem de programação",
+        "Um banco de dados relacional"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que armazenar senhas com hash e salt é preferível a salvá-las em texto puro?",
+      "opcoes": [
+        "Porque o hash permite descriptografia simples",
+        "Porque dificulta a recuperação direta das senhas caso o banco seja exposto",
+        "Porque torna as senhas visíveis no navegador",
+        "Porque elimina a necessidade de autenticação"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 91,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a finalidade de um ambiente de homologação?",
+      "opcoes": [
+        "Executar testes diretamente nos dados reais sem controle",
+        "Testar mudanças em condições próximas às de produção antes da publicação",
+        "Substituir o ambiente de desenvolvimento",
+        "Armazenar somente arquivos pessoais"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 92,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em orientação a objetos, encapsulamento consiste em",
+      "opcoes": [
+        "duplicar todos os métodos em cada objeto",
+        "impedir a criação de classes",
+        "controlar acesso ao estado interno e expor operações bem definidas",
+        "converter classes em arquivos HTML"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 93,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Polimorfismo permite",
+      "opcoes": [
+        "que diferentes tipos respondam a uma mesma interface ou operação de formas específicas",
+        "que um objeto não possua métodos",
+        "que todas as classes tenham o mesmo estado",
+        "que o código seja executado sem tipos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 94,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que é uma foreign key com restrição ON DELETE CASCADE?",
+      "opcoes": [
+        "Ao excluir um registro, o banco apaga toda a instância",
+        "Impede qualquer exclusão na tabela pai",
+        "Ao excluir o registro referenciado, registros dependentes podem ser excluídos automaticamente",
+        "Converte valores nulos em strings"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 95,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a finalidade de uma migration em aplicações com banco de dados?",
+      "opcoes": [
+        "Duplicar dados sem histórico",
+        "Substituir o backup por consultas manuais",
+        "Migrar usuários para outro sistema operacional",
+        "Versionar e aplicar mudanças estruturais no esquema de forma controlada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 96,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a função de um load balancer?",
+      "opcoes": [
+        "Armazenar todos os arquivos estáticos em uma única tabela",
+        "Eliminar a necessidade de monitoramento",
+        "Criptografar senhas no navegador",
+        "Distribuir requisições entre múltiplos servidores ou instâncias"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 97,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Em aplicações web, por que limitar tentativas de login pode ser importante?",
+      "opcoes": [
+        "Para reduzir ataques de força bruta e tentativas automatizadas",
+        "Para aumentar a quantidade de dados expostos",
+        "Para desativar autenticação multifator",
+        "Para impedir que usuários legítimos troquem a senha"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 98,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Qual é a função de um log de aplicação bem estruturado?",
+      "opcoes": [
+        "Ajudar a diagnosticar falhas, acompanhar eventos e auditar comportamentos",
+        "Substituir todos os testes automatizados",
+        "Impedir qualquer exceção em produção",
+        "Exibir senhas em texto para facilitar suporte"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 99,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "O que significa idempotência em uma operação de API?",
+      "opcoes": [
+        "O servidor precisa reiniciar após cada chamada",
+        "Repetir a mesma requisição produz o mesmo efeito final que executá-la uma vez",
+        "Toda requisição cria um recurso novo",
+        "A operação sempre retorna um erro"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 100,
+      "tema": "Desenvolvimento de Sistemas",
+      "pergunta": "Por que separar configuração de código em aplicações?",
+      "opcoes": [
+        "Para remover qualquer documentação",
+        "Para impedir configurações diferentes entre ambientes",
+        "Para adaptar ambientes e segredos sem alterar o código-fonte",
+        "Para publicar credenciais diretamente no repositório"
+      ],
+      "resposta_correta": 2
     }
   ]
 }

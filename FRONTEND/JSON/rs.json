@@ -1,7 +1,7 @@
 {
   "tema": "Redes Sociais",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "A criação de perfis em todas as redes sociais"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 51,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma plataforma recomenda conteúdos semelhantes aos que o usuário já consumiu. Qual risco pode surgir?",
+      "opcoes": [
+        "Todos os usuários passam a ver exatamente o mesmo conteúdo",
+        "O sistema deixa de coletar sinais de interação",
+        "A recomendação impede qualquer personalização",
+        "A exposição repetida a perspectivas parecidas pode reduzir a diversidade informativa"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual prática reduz o risco de tomada de conta por reutilização de senhas?",
+      "opcoes": [
+        "Salvar senhas em mensagens públicas",
+        "Compartilhar senhas com contatos próximos",
+        "Repetir a mesma senha em todos os serviços",
+        "Usar senhas únicas e autenticação multifator"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 53,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma mensagem usa urgência, ameaça de bloqueio e link encurtado para solicitar dados. Qual ameaça ela sugere?",
+      "opcoes": [
+        "Atualização legítima obrigatória em qualquer situação",
+        "Phishing por engenharia social",
+        "Backup automático criptografado",
+        "Compactação de arquivos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 54,
+      "tema": "Redes Sociais",
+      "pergunta": "A autenticação multifator melhora a segurança porque",
+      "opcoes": [
+        "substitui qualquer necessidade de senha por curtidas",
+        "torna públicas as credenciais do usuário",
+        "impede todo tipo de golpe",
+        "exige mais de uma evidência de identidade para liberar o acesso"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 55,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é metadado em uma publicação digital?",
+      "opcoes": [
+        "Uma senha temporária do administrador",
+        "Apenas o texto principal da postagem",
+        "Um tipo de vírus de computador",
+        "Informação contextual como horário, localização ou dispositivo associada ao conteúdo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 56,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que uma conta privada não garante anonimato completo?",
+      "opcoes": [
+        "Porque a privacidade impede qualquer registro técnico",
+        "Porque o anonimato depende somente da foto de perfil",
+        "Porque toda conta privada é necessariamente pública",
+        "Porque dados podem ser compartilhados por seguidores, capturados ou tratados pela própria plataforma"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 57,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma imagem é compartilhada fora de contexto e recebe legenda enganosa. Qual técnica de verificação é útil?",
+      "opcoes": [
+        "Buscar a origem, a data e versões anteriores da imagem",
+        "Confiar na primeira legenda encontrada",
+        "Avaliar apenas a quantidade de compartilhamentos",
+        "Alterar a imagem para que pareça mais nítida"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 58,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é uma bolha de filtro?",
+      "opcoes": [
+        "Uma ferramenta que elimina todos os anúncios",
+        "Ambiente de informação personalizado que pode limitar o contato com perspectivas diferentes",
+        "Uma regra para impedir comentários em qualquer postagem",
+        "Um mecanismo físico de proteção do celular"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 59,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma rede social utiliza taxa de engajamento. Qual cálculo básico pode representá-la?",
+      "opcoes": [
+        "Quantidade de aplicativos instalados no dispositivo",
+        "Tempo de bateria dividido pelo número de curtidas",
+        "Número de senhas dividido pela idade do usuário",
+        "Interações em relação ao alcance ou número de seguidores, conforme a metodologia"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 60,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que a verificação em duas etapas deve usar um canal protegido?",
+      "opcoes": [
+        "Porque o segundo fator precisa ser publicado",
+        "Porque todo canal é igualmente seguro",
+        "Porque um segundo fator comprometido também pode ser explorado por invasores",
+        "Porque a autenticação não depende de identidade"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 61,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é o risco de conceder permissões excessivas a um aplicativo social?",
+      "opcoes": [
+        "Impossibilidade de atualização",
+        "Acesso a dados que não são necessários para a função do serviço",
+        "Eliminação de anúncios personalizados",
+        "Redução automática do consumo de dados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 62,
+      "tema": "Redes Sociais",
+      "pergunta": "Quando um conteúdo patrocinado aparece em um feed, a transparência exige",
+      "opcoes": [
+        "simular recomendação espontânea",
+        "identificação clara de que há relação comercial ou publicidade",
+        "remover qualquer informação sobre o anunciante",
+        "ocultar que existe pagamento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 63,
+      "tema": "Redes Sociais",
+      "pergunta": "O que caracteriza doxxing?",
+      "opcoes": [
+        "Publicação de um resumo acadêmico",
+        "Divulgação maliciosa de informações pessoais para expor ou intimidar alguém",
+        "Envio de conteúdo educativo aberto",
+        "Criação de cópia de segurança criptografada"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 64,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma plataforma remove conteúdo por violação de regra. Qual prática favorece transparência?",
+      "opcoes": [
+        "Alterar retroativamente as publicações de todos",
+        "Apagar qualquer registro sem justificativa",
+        "Explicar a regra aplicada e oferecer mecanismo de contestação quando cabível",
+        "Impedir que o usuário conheça as regras"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 65,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que o número de visualizações não comprova a qualidade ou veracidade de uma informação?",
+      "opcoes": [
+        "Popularidade mede circulação, não a precisão do conteúdo",
+        "Visualizações são auditorias científicas",
+        "A quantidade de views revela a autoria original",
+        "Conteúdo falso não pode ser compartilhado"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 66,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma conta falsa imita a identidade de uma pessoa conhecida para pedir dinheiro. Qual conduta é mais segura?",
+      "opcoes": [
+        "Confirmar o pedido por outro canal confiável antes de realizar qualquer transferência",
+        "Enviar o valor rapidamente para evitar bloqueio",
+        "Compartilhar dados bancários para validar a conta",
+        "Publicar códigos de confirmação nos comentários"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 67,
+      "tema": "Redes Sociais",
+      "pergunta": "A criptografia de ponta a ponta busca",
+      "opcoes": [
+        "ocultar a existência de uma conta",
+        "impedir que o destinatário faça capturas de tela",
+        "garantir que o dispositivo nunca seja infectado",
+        "impedir que intermediários leiam o conteúdo das mensagens durante o transporte"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 68,
+      "tema": "Redes Sociais",
+      "pergunta": "Um algoritmo de recomendação pode otimizar tempo de permanência. Qual efeito indesejado merece atenção?",
+      "opcoes": [
+        "A plataforma deixa de usar qualquer dado",
+        "Conteúdos sensacionalistas podem receber destaque se aumentarem a interação",
+        "Todo conteúdo educativo desaparece automaticamente",
+        "A recomendação passa a ser aleatória por definição"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 69,
+      "tema": "Redes Sociais",
+      "pergunta": "O que diferencia desinformação de informação incorreta compartilhada sem intenção?",
+      "opcoes": [
+        "Os conceitos são sempre idênticos",
+        "Desinformação envolve produção ou disseminação deliberada para enganar; erro pode ser não intencional",
+        "Desinformação ocorre apenas em jornais impressos",
+        "Informação incorreta é sempre verdadeira"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma política de minimização de dados recomenda",
+      "opcoes": [
+        "solicitar acesso a todos os sensores do aparelho",
+        "armazenar todos os dados indefinidamente",
+        "coletar apenas os dados necessários para finalidades específicas",
+        "compartilhar dados sem informar o usuário"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 71,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que é importante revisar sessões ativas de uma conta?",
+      "opcoes": [
+        "Para desativar automaticamente a autenticação",
+        "Para aumentar o número de seguidores",
+        "Para tornar o perfil mais visível",
+        "Para identificar acessos desconhecidos e encerrar dispositivos que não são reconhecidos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 72,
+      "tema": "Redes Sociais",
+      "pergunta": "Um influenciador divulga publicidade sem sinalizar a parceria. O problema central é",
+      "opcoes": [
+        "a falta de transparência sobre o caráter comercial da recomendação",
+        "o uso de qualquer linguagem informal",
+        "a presença de comentários de seguidores",
+        "a existência de conteúdo patrocinado em si"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual comportamento ajuda a proteger a reputação digital?",
+      "opcoes": [
+        "Usar a mesma senha em serviços diferentes",
+        "Publicar informações privadas para obter engajamento",
+        "Pensar no público e na permanência do conteúdo antes de publicar",
+        "Compartilhar dados pessoais de terceiros sem consentimento"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 74,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é engenharia social?",
+      "opcoes": [
+        "Manipulação de pessoas para obter informações ou induzir ações",
+        "Um método de aumentar a velocidade de conexão",
+        "Um tipo de compressão de imagem",
+        "Uma linguagem de programação visual"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 75,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que links encurtados exigem cautela?",
+      "opcoes": [
+        "Impedem qualquer rastreamento",
+        "Não funcionam em dispositivos móveis",
+        "São sempre maliciosos",
+        "Podem ocultar o endereço real de destino"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 76,
+      "tema": "Redes Sociais",
+      "pergunta": "Um usuário deseja contestar uma decisão automatizada relevante. Qual princípio é importante?",
+      "opcoes": [
+        "Publicação de seus dados pessoais como condição",
+        "Ausência de registro da decisão",
+        "Impossibilidade de contato humano em qualquer cenário",
+        "Possibilidade de revisão e explicação adequada, conforme o contexto legal aplicável"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 77,
+      "tema": "Redes Sociais",
+      "pergunta": "O que significa interoperabilidade entre plataformas?",
+      "opcoes": [
+        "Obrigação de compartilhar todas as senhas",
+        "Uso de um único aplicativo por todos",
+        "Capacidade de sistemas diferentes trocarem ou utilizarem dados de forma compatível",
+        "Eliminação de formatos padronizados"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 78,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual medida é mais adequada ao perceber uma tentativa de golpe por mensagem?",
+      "opcoes": [
+        "Não clicar, verificar por canal oficial e denunciar o conteúdo suspeito",
+        "Desativar todas as atualizações de segurança",
+        "Repassar o link aos contatos para testar",
+        "Responder com documentos pessoais para confirmar identidade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 79,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma publicação viral inclui um gráfico sem escala ou fonte. Qual atitude é mais crítica?",
+      "opcoes": [
+        "Supor que a escala é linear mesmo sem indicação",
+        "Compartilhar antes que seja apagado",
+        "Confiar no gráfico porque tem aparência profissional",
+        "Investigar a origem dos dados e a forma como foram representados"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 80,
+      "tema": "Redes Sociais",
+      "pergunta": "A pegada digital passiva pode incluir",
+      "opcoes": [
+        "dados coletados por serviços durante a navegação, mesmo sem postagem explícita",
+        "informações que nunca podem ser associadas a usuários",
+        "apenas arquivos impressos",
+        "somente publicações escritas manualmente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 81,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que a atualização do aplicativo é relevante para segurança?",
+      "opcoes": [
+        "Remove todas as permissões existentes",
+        "Substitui a necessidade de autenticação",
+        "Garante que nenhum golpe será possível",
+        "Pode corrigir vulnerabilidades conhecidas e melhorar mecanismos de proteção"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 82,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma plataforma apresenta conteúdo em ordem personalizada. O usuário deve entender que",
+      "opcoes": [
+        "o feed é necessariamente cronológico",
+        "o conteúdo exibido é verificado por jornalistas",
+        "a seleção e a ordem podem refletir sinais e objetivos definidos pelo sistema",
+        "todas as publicações têm a mesma chance de aparecer"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 83,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é a função de um aviso de conteúdo sensível?",
+      "opcoes": [
+        "Dar contexto para que a pessoa decida se deseja visualizar determinado material",
+        "Substituir a classificação etária legal",
+        "Comprovar que todo o conteúdo foi validado",
+        "Impedir qualquer compartilhamento"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é catfishing?",
+      "opcoes": [
+        "Criar identidade falsa para estabelecer relações ou obter vantagens por engano",
+        "Criar filtros de imagem para acessibilidade",
+        "Armazenar arquivos em nuvem",
+        "Fazer transmissão ao vivo com consentimento"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 85,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma pessoa recebe código de autenticação que não solicitou. O que isso pode indicar?",
+      "opcoes": [
+        "O aparelho está sem conexão",
+        "Alguém pode estar tentando acessar sua conta",
+        "A senha deixou de existir",
+        "A conta foi automaticamente excluída"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 86,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual diferença existe entre moderação e censura em debates sobre plataformas?",
+      "opcoes": [
+        "As duas palavras sempre descrevem a mesma prática",
+        "Censura significa qualquer discordância entre usuários",
+        "Toda moderação é ilegal",
+        "Moderação aplica regras de convivência e segurança; sua legitimidade depende de critérios transparentes e proporcionais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 87,
+      "tema": "Redes Sociais",
+      "pergunta": "Em uma campanha de comunicação, por que segmentar o público exige cuidado ético?",
+      "opcoes": [
+        "Porque a segmentação elimina a necessidade de consentimento",
+        "Porque segmentação nunca usa dados",
+        "Porque perfis sensíveis e inferências podem gerar discriminação ou manipulação",
+        "Porque todos os públicos devem receber mensagens idênticas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 88,
+      "tema": "Redes Sociais",
+      "pergunta": "Um vídeo é apresentado como atual, mas contém sinais de evento antigo. Como verificar?",
+      "opcoes": [
+        "Ignorar a possibilidade de edição",
+        "Confiar apenas na descrição do autor",
+        "Comparar elementos visuais, localização, data e registros de fontes independentes",
+        "Usar a quantidade de comentários como prova"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 89,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é autenticação biométrica?",
+      "opcoes": [
+        "Verificação de identidade por características físicas ou comportamentais",
+        "Armazenamento público da senha",
+        "Criação automática de perfis falsos",
+        "Verificação baseada apenas na cor do aplicativo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 90,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que uma captura de tela isolada pode ser insuficiente como prova de uma conversa?",
+      "opcoes": [
+        "Pode omitir contexto, autoria, data ou alterações no conteúdo",
+        "A imagem sempre contém metadados completos",
+        "Capturas de tela não podem ser editadas",
+        "Toda conversa tem valor jurídico automático"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 91,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual princípio orienta o tratamento responsável de dados pessoais?",
+      "opcoes": [
+        "Coleta ilimitada e compartilhamento irrestrito",
+        "Armazenamento permanente por padrão",
+        "Ausência de controle pelo titular",
+        "Finalidade, necessidade, transparência e segurança"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 92,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma comunidade online deseja reduzir assédio. Qual medida estrutural é mais eficaz?",
+      "opcoes": [
+        "Desativar todas as regras",
+        "Expor publicamente dados privados de denunciantes",
+        "Regras claras, moderação consistente, canais de denúncia e apoio aos afetados",
+        "Estimular respostas agressivas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 93,
+      "tema": "Redes Sociais",
+      "pergunta": "A diferença entre alcance e impressões em métricas digitais é que",
+      "opcoes": [
+        "os dois medem exclusivamente comentários",
+        "impressões são sempre menores que alcance",
+        "alcance estima usuários únicos; impressões contam exibições totais",
+        "alcance conta cliques; impressões contam senhas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 94,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que a transparência sobre o uso de dados é importante?",
+      "opcoes": [
+        "Elimina o risco de vazamentos",
+        "Torna desnecessária a segurança técnica",
+        "Permite que usuários compreendam finalidades e exerçam escolhas e direitos",
+        "Autoriza qualquer coleta automaticamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 95,
+      "tema": "Redes Sociais",
+      "pergunta": "Um boato é repetido por várias contas, mas todas citam a mesma postagem original sem fonte. O que isso representa?",
+      "opcoes": [
+        "Consenso científico com revisão por pares",
+        "Repetição circular, que não constitui confirmação independente",
+        "Verificação por múltiplas fontes primárias",
+        "Prova de que a informação é verdadeira"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 96,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual prática melhora a segurança de uma transmissão ao vivo?",
+      "opcoes": [
+        "Exibir documentos e notificações privadas",
+        "Compartilhar senhas com espectadores",
+        "Desativar todas as configurações de privacidade",
+        "Controlar dados visíveis, permissões, participantes e links compartilhados"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 97,
+      "tema": "Redes Sociais",
+      "pergunta": "O que é conteúdo gerado por usuário (UGC)?",
+      "opcoes": [
+        "Anúncios obrigatoriamente feitos por governos",
+        "Dados que não podem ser compartilhados",
+        "Conteúdo produzido exclusivamente pelo sistema operacional",
+        "Material criado e publicado pelos próprios usuários da plataforma"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 98,
+      "tema": "Redes Sociais",
+      "pergunta": "Um sistema de denúncia deve evitar retaliação porque",
+      "opcoes": [
+        "usuários precisam conseguir reportar riscos sem exposição indevida",
+        "a plataforma não deve registrar ocorrências",
+        "a identidade do denunciante deve sempre ser divulgada",
+        "denúncias precisam ser públicas para funcionar"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 99,
+      "tema": "Redes Sociais",
+      "pergunta": "Uma política de retenção de dados define",
+      "opcoes": [
+        "o volume máximo de curtidas por dia",
+        "quantos seguidores uma conta pode ter",
+        "por quanto tempo e em quais condições informações são mantidas",
+        "a ordem dos conteúdos no feed"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 100,
+      "tema": "Redes Sociais",
+      "pergunta": "Por que o consentimento precisa ser informado e específico?",
+      "opcoes": [
+        "Porque qualquer clique vale para todos os usos futuros",
+        "Porque não é necessário explicar o tratamento",
+        "Porque o consentimento elimina todos os deveres do controlador",
+        "Porque a pessoa deve compreender a finalidade e escolher de forma livre e clara"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

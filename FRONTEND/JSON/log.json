@@ -1,7 +1,7 @@
 {
   "tema": "Logística",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "É a divergência no preço de venda; reduz-se trocando o fornecedor"
       ],
       "resposta_correta": 1
+    },
+    {
+      "id": 51,
+      "tema": "Logística",
+      "pergunta": "Uma empresa reduz o estoque médio sem alterar o nível de serviço. Qual indicador tende a melhorar?",
+      "opcoes": [
+        "Giro de estoque",
+        "Custo de transporte por quilômetro obrigatoriamente",
+        "Taxa de avarias automaticamente",
+        "Tempo de ciclo de pedido necessariamente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 52,
+      "tema": "Logística",
+      "pergunta": "O ponto de pedido deve considerar principalmente",
+      "opcoes": [
+        "demanda durante o lead time e estoque de segurança",
+        "a capacidade total do caminhão",
+        "somente o preço de venda",
+        "o número de fornecedores cadastrados"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 53,
+      "tema": "Logística",
+      "pergunta": "O estoque de segurança existe para",
+      "opcoes": [
+        "garantir ausência total de custos",
+        "eliminar o planejamento de compras",
+        "substituir o inventário físico",
+        "absorver incertezas de demanda e de prazo de reposição"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 54,
+      "tema": "Logística",
+      "pergunta": "Uma empresa utiliza FIFO para controlar saída de produtos. Isso significa",
+      "opcoes": [
+        "produto mais caro sai primeiro sempre",
+        "último que entra é o primeiro que sai",
+        "primeiro que entra é o primeiro que sai",
+        "saída definida por ordem alfabética"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 55,
+      "tema": "Logística",
+      "pergunta": "Em produtos perecíveis, FEFO é útil porque prioriza",
+      "opcoes": [
+        "a separação dos itens mais caros",
+        "a saída dos itens com vencimento mais próximo",
+        "a saída dos itens recebidos por último",
+        "o armazenamento por ordem de fornecedor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 56,
+      "tema": "Logística",
+      "pergunta": "O lead time de compras corresponde ao",
+      "opcoes": [
+        "prazo de pagamento ao consumidor final",
+        "tempo de permanência no estoque de segurança",
+        "tempo entre a colocação do pedido e sua disponibilidade conforme o processo definido",
+        "tempo de validade do produto"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 57,
+      "tema": "Logística",
+      "pergunta": "O nível de serviço logístico mede, em geral",
+      "opcoes": [
+        "a capacidade de atender pedidos conforme critérios como prazo, quantidade e condição",
+        "somente o número de funcionários",
+        "a quantidade de fornecedores sem considerar entregas",
+        "o tamanho físico do armazém"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 58,
+      "tema": "Logística",
+      "pergunta": "Uma empresa escolhe transporte multimodal. A principal característica é",
+      "opcoes": [
+        "transportar exclusivamente cargas perigosas",
+        "utilizar apenas caminhões de diferentes marcas",
+        "utilizar mais de um modo de transporte em uma operação integrada",
+        "dispensar documentos de transporte"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 59,
+      "tema": "Logística",
+      "pergunta": "A unitização de cargas busca",
+      "opcoes": [
+        "agrupar volumes em unidades de movimentação para facilitar manuseio e transporte",
+        "aumentar o número de embalagens soltas",
+        "impedir o uso de paletes",
+        "eliminar a identificação dos produtos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 60,
+      "tema": "Logística",
+      "pergunta": "O cross-docking reduz a necessidade de armazenagem porque",
+      "opcoes": [
+        "elimina conferência e separação",
+        "transfere mercadorias recebidas para expedição com pouca ou nenhuma estocagem",
+        "impede consolidação de pedidos",
+        "exige que todo produto fique meses no armazém"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 61,
+      "tema": "Logística",
+      "pergunta": "Uma curva ABC classifica itens principalmente pelo",
+      "opcoes": [
+        "peso físico de cada caixa exclusivamente",
+        "impacto relativo em um critério, frequentemente valor de consumo anual",
+        "prazo de validade de todos os produtos",
+        "número de letras do código"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 62,
+      "tema": "Logística",
+      "pergunta": "O que representa o custo total de propriedade (TCO) na escolha de um equipamento logístico?",
+      "opcoes": [
+        "Somente o custo do frete de entrega",
+        "Apenas o preço de compra",
+        "A quantidade de unidades vendidas",
+        "Aquisição, operação, manutenção e outros custos ao longo do ciclo de vida"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 63,
+      "tema": "Logística",
+      "pergunta": "A logística reversa organiza",
+      "opcoes": [
+        "o transporte sem rastreabilidade",
+        "a movimentação exclusiva de matéria-prima virgem",
+        "o retorno de produtos, embalagens ou resíduos após o consumo ou uso",
+        "apenas a entrega inicial ao cliente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 64,
+      "tema": "Logística",
+      "pergunta": "O planejamento de demanda é importante porque",
+      "opcoes": [
+        "elimina toda incerteza do mercado",
+        "orienta compras, produção, capacidade e níveis de estoque",
+        "substitui os registros de vendas",
+        "garante que todos os produtos vendam a mesma quantidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 65,
+      "tema": "Logística",
+      "pergunta": "Uma previsão de demanda deve ser revista quando",
+      "opcoes": [
+        "um fornecedor altera o nome comercial",
+        "o estoque fica parado por um dia",
+        "o sistema muda a cor do painel",
+        "surgem mudanças relevantes em sazonalidade, mercado ou comportamento do cliente"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 66,
+      "tema": "Logística",
+      "pergunta": "A acuracidade de inventário compara",
+      "opcoes": [
+        "preço de venda com margem de lucro",
+        "quantidades registradas no sistema com quantidades físicas verificadas",
+        "número de fornecedores com número de clientes",
+        "distância planejada com distância aérea"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 67,
+      "tema": "Logística",
+      "pergunta": "O picking por zona consiste em",
+      "opcoes": [
+        "armazenar itens aleatoriamente",
+        "dividir o armazém em áreas e atribuir separação a operadores ou equipes por zona",
+        "separar sempre um pedido completo em todo o armazém por uma pessoa",
+        "expedir sem conferência"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 68,
+      "tema": "Logística",
+      "pergunta": "O slotting de armazém procura",
+      "opcoes": [
+        "definir o turno dos motoristas",
+        "determinar o preço de venda ao consumidor",
+        "posicionar itens conforme giro, características e frequência de acesso",
+        "eliminar endereçamento de estoque"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 69,
+      "tema": "Logística",
+      "pergunta": "Uma doca congestionada pode aumentar",
+      "opcoes": [
+        "a capacidade de armazenagem sem investimento",
+        "tempo de espera, custo operacional e atraso na movimentação",
+        "a acuracidade do inventário automaticamente",
+        "a vida útil dos produtos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Logística",
+      "pergunta": "A roteirização de veículos busca",
+      "opcoes": [
+        "ignorar distâncias e capacidades",
+        "eliminar as janelas de entrega",
+        "escolher apenas a cor dos caminhões",
+        "definir sequências de atendimento considerando restrições e custos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 71,
+      "tema": "Logística",
+      "pergunta": "Qual restrição deve ser considerada na roteirização de entregas?",
+      "opcoes": [
+        "A cor da embalagem secundária",
+        "Capacidade do veículo e janelas de tempo dos clientes",
+        "A ordem alfabética dos bairros exclusivamente",
+        "A marca do uniforme do motorista"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 72,
+      "tema": "Logística",
+      "pergunta": "A consolidação de cargas procura",
+      "opcoes": [
+        "eliminar planejamento de expedição",
+        "reduzir a taxa de ocupação dos veículos",
+        "fragmentar todo pedido em viagens individuais",
+        "agrupar remessas compatíveis para melhorar ocupação e eficiência do transporte"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 73,
+      "tema": "Logística",
+      "pergunta": "O indicador OTIF representa",
+      "opcoes": [
+        "entrega no prazo e completa",
+        "otimização de tráfego interno de fábrica",
+        "ordem de transporte internacional final",
+        "ocupação total do inventário físico"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 74,
+      "tema": "Logística",
+      "pergunta": "O efeito chicote na cadeia de suprimentos ocorre quando",
+      "opcoes": [
+        "pequenas variações de demanda no varejo geram oscilações maiores nos pedidos a montante",
+        "o transporte utiliza apenas um modal",
+        "os pedidos são sempre constantes em todos os elos",
+        "o estoque é reduzido a zero por decisão única"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 75,
+      "tema": "Logística",
+      "pergunta": "Uma forma de reduzir o efeito chicote é",
+      "opcoes": [
+        "realizar pedidos com base em rumores",
+        "ocultar dados de vendas dos fornecedores",
+        "aumentar lotes sem análise",
+        "compartilhar informações de demanda e coordenar reposição entre os elos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 76,
+      "tema": "Logística",
+      "pergunta": "O que diferencia armazenagem de estocagem?",
+      "opcoes": [
+        "Armazenagem abrange atividades e estrutura de guarda; estocagem é a colocação e permanência dos itens",
+        "Armazenagem ocorre apenas em portos",
+        "Os conceitos são sempre opostos",
+        "Estocagem é transporte externo e armazenagem é fabricação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 77,
+      "tema": "Logística",
+      "pergunta": "O endereçamento logístico permite",
+      "opcoes": [
+        "definir a margem financeira da empresa",
+        "alterar a validade dos itens",
+        "eliminar a necessidade de inventário",
+        "localizar produtos e orientar armazenagem e separação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 78,
+      "tema": "Logística",
+      "pergunta": "Uma embalagem primária tem como função principal",
+      "opcoes": [
+        "substituir o palete",
+        "agrupar várias unidades para transporte sempre",
+        "conter ou proteger diretamente o produto",
+        "servir apenas como publicidade externa"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 79,
+      "tema": "Logística",
+      "pergunta": "O que é logística inbound?",
+      "opcoes": [
+        "Fluxo de devolução após o consumidor final apenas",
+        "Distribuição de produto acabado exclusivamente ao varejo",
+        "Fluxo de materiais e informações de entrada, como suprimentos recebidos",
+        "Atendimento pós-venda sem movimentação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 80,
+      "tema": "Logística",
+      "pergunta": "O que é logística outbound?",
+      "opcoes": [
+        "Movimentação e distribuição de produtos em direção aos clientes ou pontos de consumo",
+        "Compra de matérias-primas dos fornecedores",
+        "Devolução de embalagens ao fabricante apenas",
+        "Auditoria fiscal de fornecedores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 81,
+      "tema": "Logística",
+      "pergunta": "A integração entre ERP e WMS permite",
+      "opcoes": [
+        "impedir o rastreamento de pedidos",
+        "substituir a conferência física por completo",
+        "sincronizar informações de gestão empresarial e operações de armazém",
+        "eliminar qualquer necessidade de cadastro de produto"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 82,
+      "tema": "Logística",
+      "pergunta": "Um sistema TMS é utilizado principalmente para",
+      "opcoes": [
+        "editar projetos gráficos",
+        "controlar exclusivamente folha de pagamento",
+        "planejar, executar e acompanhar operações de transporte",
+        "gerenciar fórmulas químicas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 83,
+      "tema": "Logística",
+      "pergunta": "A rastreabilidade de um lote é importante para",
+      "opcoes": [
+        "identificar origem, movimentações e destino de produtos",
+        "ocultar a data de fabricação",
+        "impedir qualquer recall",
+        "substituir a inspeção de qualidade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Logística",
+      "pergunta": "Uma cadeia fria exige",
+      "opcoes": [
+        "congelamento obrigatório de todos os produtos",
+        "ausência de monitoramento",
+        "exposição direta ao sol para reduzir umidade",
+        "controle de temperatura ao longo das etapas de armazenagem e transporte"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Logística",
+      "pergunta": "A logística de última milha corresponde",
+      "opcoes": [
+        "à etapa final de entrega até o destinatário",
+        "à movimentação interna entre prateleiras",
+        "à devolução de máquinas industriais",
+        "ao transporte inicial da matéria-prima até a fábrica"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Logística",
+      "pergunta": "Um indicador de ocupação de armazenagem ajuda a",
+      "opcoes": [
+        "medir diretamente a satisfação dos funcionários",
+        "identificar a composição química dos produtos",
+        "calcular a taxa de câmbio",
+        "avaliar quanto da capacidade disponível está sendo utilizada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 87,
+      "tema": "Logística",
+      "pergunta": "A paletização deve considerar",
+      "opcoes": [
+        "o nome do operador que recebeu a carga",
+        "dimensões, peso, estabilidade e compatibilidade de empilhamento",
+        "a ordem de compra dos clientes",
+        "somente a cor dos produtos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 88,
+      "tema": "Logística",
+      "pergunta": "Por que a conferência na expedição é importante?",
+      "opcoes": [
+        "Para dispensar a documentação fiscal",
+        "Para aumentar o lead time intencionalmente",
+        "Para ocultar divergências de estoque",
+        "Para reduzir erros de quantidade, identificação e destino antes do envio"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Logística",
+      "pergunta": "A logística de suprimentos procura",
+      "opcoes": [
+        "somente vender o produto final",
+        "garantir aquisição e disponibilidade de materiais adequados em condições planejadas",
+        "controlar exclusivamente campanhas publicitárias",
+        "eliminar avaliação de fornecedores"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Logística",
+      "pergunta": "A avaliação de fornecedores deve considerar",
+      "opcoes": [
+        "qualidade, prazo, custo, confiabilidade e riscos de abastecimento",
+        "apenas a proximidade física",
+        "somente o menor preço inicial",
+        "a cor do logotipo da empresa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 91,
+      "tema": "Logística",
+      "pergunta": "Um lote econômico de compra busca equilibrar",
+      "opcoes": [
+        "impostos pessoais e custos de energia doméstica",
+        "preço de venda e número de curtidas",
+        "custos de pedido e custos de manutenção de estoque",
+        "custos de publicidade e salário do diretor"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 92,
+      "tema": "Logística",
+      "pergunta": "A classificação de risco de fornecedores ajuda a",
+      "opcoes": [
+        "eliminar contratos automaticamente",
+        "priorizar ações para evitar interrupções e dependências críticas",
+        "substituir o planejamento de demanda",
+        "garantir que todos os fornecedores tenham o mesmo desempenho"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 93,
+      "tema": "Logística",
+      "pergunta": "O conceito de resiliência da cadeia de suprimentos está ligado a",
+      "opcoes": [
+        "eliminar toda relação com fornecedores",
+        "maximizar estoques sem avaliar custos",
+        "capacidade de antecipar, resistir, responder e recuperar-se de interrupções",
+        "reduzir a transparência das operações"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 94,
+      "tema": "Logística",
+      "pergunta": "Uma operação de milk run caracteriza-se por",
+      "opcoes": [
+        "rota programada que coleta ou entrega cargas em múltiplos pontos",
+        "entrega em um único destino sem retorno",
+        "uso exclusivo de transporte aéreo",
+        "armazenagem permanente em um único depósito"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 95,
+      "tema": "Logística",
+      "pergunta": "O inventário cíclico consiste em",
+      "opcoes": [
+        "registro de vendas futuras sem conferência",
+        "contagens periódicas de partes do estoque ao longo do tempo",
+        "eliminação do controle por localização",
+        "contagem completa apenas no encerramento da empresa"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 96,
+      "tema": "Logística",
+      "pergunta": "A logística sustentável considera",
+      "opcoes": [
+        "apenas o uso de embalagens coloridas",
+        "impactos ambientais, sociais e econômicos das operações",
+        "somente redução do custo de combustível",
+        "a eliminação obrigatória de toda entrega urbana"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 97,
+      "tema": "Logística",
+      "pergunta": "O planejamento de capacidade logística busca",
+      "opcoes": [
+        "substituir indicadores por estimativas informais",
+        "dispensar previsão de demanda",
+        "garantir ocupação máxima em todos os momentos",
+        "compatibilizar recursos operacionais com volumes e variações esperadas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 98,
+      "tema": "Logística",
+      "pergunta": "Uma devolução por avaria deve gerar",
+      "opcoes": [
+        "alteração do pedido original sem evidência",
+        "registro, análise da causa e encaminhamento conforme política de logística reversa",
+        "reentrada automática como produto perfeito",
+        "descarte informal sem rastreamento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 99,
+      "tema": "Logística",
+      "pergunta": "Por que a padronização de unidades de carga facilita a operação?",
+      "opcoes": [
+        "Porque torna todos os produtos de mesma massa",
+        "Porque elimina a necessidade de identificação",
+        "Porque melhora compatibilidade entre equipamentos, armazenagem e transporte",
+        "Porque impede o uso de sistemas automatizados"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 100,
+      "tema": "Logística",
+      "pergunta": "Um centro de distribuição (CD) pode agregar valor ao pedido ao",
+      "opcoes": [
+        "consolidar, separar, etiquetar e preparar mercadorias para entrega",
+        "eliminar a necessidade de estoque de segurança em todos os casos",
+        "alterar a composição do produto sem controle",
+        "substituir o fabricante"
+      ],
+      "resposta_correta": 0
     }
   ]
 }

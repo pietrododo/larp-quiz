@@ -1,607 +1,1207 @@
 {
-  "tema": "Curso Técnico em ADM",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "tema": "Administração",
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é o principal objetivo da Administração em uma organização?",
+      "tema": "Administração",
+      "pergunta": "Uma empresa percebe queda nas vendas mesmo mantendo o mesmo produto. Antes de mudar a operação, a equipe analisa dados de clientes, concorrentes e tendências. Essa etapa corresponde a",
       "opcoes": [
-        "Aumentar tarefas sem planejamento",
-        "Coordenar recursos para alcançar objetivos",
-        "Eliminar toda forma de comunicação",
-        "Substituir todos os funcionários por máquinas"
+        "execução operacional sem planejamento",
+        "controle patrimonial sem análise externa",
+        "auditoria contábil exclusivamente fiscal",
+        "diagnóstico do ambiente e análise de mercado"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 3
     },
     {
       "id": 2,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Quais são as quatro funções administrativas clássicas?",
+      "tema": "Administração",
+      "pergunta": "Ao definir metas trimestrais, responsáveis, prazos e recursos necessários, a gerência está realizando principalmente",
       "opcoes": [
-        "Comprar, vender, produzir e divulgar",
-        "Contratar, demitir, pagar e fiscalizar",
-        "Planejar, organizar, dirigir e controlar",
-        "Pesquisar, anunciar, entregar e cobrar"
+        "departamentalização",
+        "controle",
+        "planejamento",
+        "direção"
       ],
       "resposta_correta": 2
     },
     {
       "id": 3,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa planejar em uma empresa?",
+      "tema": "Administração",
+      "pergunta": "Uma meta prevê aumentar a satisfação, mas não estabelece indicador nem prazo. Qual é sua principal deficiência?",
       "opcoes": [
-        "Definir objetivos e ações para alcançá-los",
-        "Executar tarefas sem estabelecer prioridades",
-        "Registrar somente os resultados passados",
-        "Distribuir salários entre os setores"
+        "exige necessariamente mais níveis hierárquicos",
+        "transforma automaticamente a meta em estratégica",
+        "impede qualquer divisão de tarefas",
+        "não permite acompanhar objetivamente o resultado"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 3
     },
     {
       "id": 4,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual função administrativa envolve distribuir tarefas e recursos?",
+      "tema": "Administração",
+      "pergunta": "Uma organização compara o resultado obtido com o padrão definido e corrige desvios. Esse procedimento caracteriza",
       "opcoes": [
-        "Controle",
-        "Direção",
-        "Planejamento",
-        "Organização"
+        "recrutamento externo",
+        "estrutura informal",
+        "controle administrativo",
+        "benchmarking de fornecedores"
       ],
-      "resposta_correta": 3
+      "resposta_correta": 2
     },
     {
       "id": 5,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Na Administração, dirigir significa principalmente:",
+      "tema": "Administração",
+      "pergunta": "Um gerente distribui tarefas conforme a especialização dos colaboradores. Qual princípio administrativo está sendo aplicado?",
       "opcoes": [
-        "Conferir apenas os documentos fiscais",
-        "Orientar, liderar e motivar as pessoas",
-        "Definir exclusivamente o preço dos produtos",
-        "Arquivar os relatórios antigos"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 6,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é a finalidade da função de controle?",
-      "opcoes": [
-        "Impedir qualquer mudança nos processos",
-        "Criar novos cargos sem necessidade",
-        "Comparar resultados com metas e corrigir desvios",
-        "Substituir o planejamento"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 7,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual alternativa representa um exemplo de recurso material?",
-      "opcoes": [
-        "Conhecimento dos funcionários",
-        "Experiência da equipe",
-        "Reputação da marca",
-        "Máquinas e equipamentos"
+        "unidade de caixa",
+        "centralização absoluta",
+        "amplitude ilimitada de mercado",
+        "divisão do trabalho"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 8,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Quem é conhecido por desenvolver princípios gerais da Administração e funções administrativas?",
+      "id": 6,
+      "tema": "Administração",
+      "pergunta": "Uma decisão precisa ser tomada rapidamente, mas os dados disponíveis são incompletos. A conduta mais adequada é",
       "opcoes": [
-        "Frederick Taylor",
-        "Henri Fayol",
-        "Peter Drucker",
-        "Elton Mayo"
+        "decidir sem considerar consequências",
+        "escolher a alternativa mais cara",
+        "adiar indefinidamente qualquer decisão",
+        "avaliar riscos, buscar dados essenciais e registrar as premissas"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 3
     },
     {
-      "id": 9,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "A Administração Científica, associada a Frederick Taylor, tinha como foco inicial:",
+      "id": 7,
+      "tema": "Administração",
+      "pergunta": "Duas áreas disputam o mesmo recurso e atrasam entregas. A ação gerencial mais consistente é",
       "opcoes": [
-        "A informalidade nas relações de trabalho",
-        "A propaganda e a identidade visual",
-        "A eficiência das tarefas e dos métodos de trabalho",
-        "A gestão de redes sociais"
+        "retirar toda autonomia das equipes",
+        "permitir que a disputa continue",
+        "alinhar prioridades e estabelecer critérios transparentes de alocação",
+        "ocultar os prazos das áreas"
       ],
       "resposta_correta": 2
     },
     {
-      "id": 10,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é organograma?",
+      "id": 8,
+      "tema": "Administração",
+      "pergunta": "Uma empresa estabelece objetivos gerais e depois os desdobra em metas por setor. Isso favorece",
       "opcoes": [
-        "Representação gráfica da estrutura hierárquica da organização",
-        "Lista de preços dos produtos",
-        "Documento usado apenas para controlar o estoque",
-        "Calendário de férias dos clientes"
+        "a eliminação da comunicação vertical",
+        "a duplicação obrigatória de cargos",
+        "o alinhamento entre níveis organizacionais",
+        "a ausência de indicadores"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 9,
+      "tema": "Administração",
+      "pergunta": "Ao avaliar alternativas de investimento, a administração considera custo, benefício, risco e prazo. Trata-se de",
+      "opcoes": [
+        "análise para tomada de decisão",
+        "comunicação informal",
+        "improvisação operacional",
+        "avaliação estética"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 11,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é uma estrutura organizacional?",
+      "id": 10,
+      "tema": "Administração",
+      "pergunta": "Uma equipe recebe autonomia para resolver problemas dentro de limites definidos. Essa prática representa",
       "opcoes": [
-        "O conjunto de propagandas de uma empresa",
-        "A relação de fornecedores de uma loja",
-        "O histórico financeiro dos funcionários",
-        "A forma como cargos, responsabilidades e setores são organizados"
+        "centralização de todas as decisões",
+        "eliminação dos controles",
+        "delegação com responsabilidade",
+        "abdicação total da gestão"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 11,
+      "tema": "Administração",
+      "pergunta": "O organograma mostra relações formais de autoridade, mas não revela todos os vínculos de confiança entre colegas. Isso ocorre porque",
+      "opcoes": [
+        "a estrutura informal é proibida",
+        "organogramas registram apenas custos",
+        "a autoridade formal não existe",
+        "relações informais também surgem espontaneamente"
       ],
       "resposta_correta": 3
     },
     {
       "id": 12,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é uma característica de uma boa comunicação interna?",
+      "tema": "Administração",
+      "pergunta": "Uma empresa possui muitos subordinados por supervisor e começa a perder qualidade no acompanhamento. O problema pode estar relacionado à",
       "opcoes": [
-        "Transmitir informações incompletas",
-        "Ser clara, objetiva e adequada ao público",
-        "Evitar o diálogo entre setores",
-        "Usar somente mensagens informais"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 13,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa delegar uma tarefa?",
-      "opcoes": [
-        "Transferir uma atividade e a autoridade necessária para executá-la",
-        "Abandonar todas as responsabilidades de gestão",
-        "Cancelar uma atividade sem avisar",
-        "Entregar uma tarefa ao cliente"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 14,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é uma prática adequada de gestão de pessoas?",
-      "opcoes": [
-        "Ignorar as necessidades de treinamento",
-        "Avaliar todos os funcionários por critérios diferentes e secretos",
-        "Oferecer orientação, desenvolvimento e feedback",
-        "Evitar a comunicação com a equipe"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 15,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é o objetivo de um processo de recrutamento?",
-      "opcoes": [
-        "Calcular o lucro mensal",
-        "Selecionar fornecedores de matéria-prima",
-        "Controlar a entrada e a saída de mercadorias",
-        "Atrair candidatos para vagas de trabalho"
+        "falta de capital social",
+        "redução da concorrência",
+        "ausência de missão institucional",
+        "amplitude de controle excessiva para a complexidade das tarefas"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 16,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é seleção de pessoas?",
+      "id": 13,
+      "tema": "Administração",
+      "pergunta": "A departamentalização por produto tende a ser vantajosa quando",
       "opcoes": [
-        "A etapa de escolher, entre os candidatos, quem melhor atende aos requisitos da vaga",
-        "A divulgação de produtos aos consumidores",
-        "O cálculo do valor dos impostos",
-        "A organização do estoque físico"
+        "a empresa deseja eliminar responsáveis",
+        "todos os produtos têm processos idênticos e simples",
+        "linhas de produtos exigem estratégias e resultados distintos",
+        "não existem clientes diferenciados"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 14,
+      "tema": "Administração",
+      "pergunta": "A centralização pode ser adequada quando",
+      "opcoes": [
+        "a organização busca máxima autonomia das equipes",
+        "o conhecimento está exclusivamente na ponta",
+        "toda decisão local precisa de adaptação imediata",
+        "decisões uniformes e controle concentrado são essenciais"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 15,
+      "tema": "Administração",
+      "pergunta": "Uma política organizacional define diretrizes gerais, enquanto um procedimento descreve etapas de execução. A diferença é que",
+      "opcoes": [
+        "a política orienta decisões e o procedimento padroniza como agir",
+        "ambos são demonstrações financeiras",
+        "a política é sempre temporária",
+        "o procedimento define a missão e a política lista tarefas"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 17,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é treinamento de funcionários?",
+      "id": 16,
+      "tema": "Administração",
+      "pergunta": "Uma liderança consulta a equipe antes de decidir e considera diferentes perspectivas. O estilo predominante é",
       "opcoes": [
-        "Uma forma de reduzir a comunicação",
-        "Uma atividade para desenvolver conhecimentos e habilidades",
-        "Um método de definir o preço de venda",
-        "Uma técnica de armazenar mercadorias"
+        "burocrático exclusivamente",
+        "democrático ou participativo",
+        "laissez-faire sem acompanhamento",
+        "autocrático"
       ],
       "resposta_correta": 1
     },
     {
-      "id": 18,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa feedback no ambiente profissional?",
+      "id": 17,
+      "tema": "Administração",
+      "pergunta": "Um colaborador recebe ordens conflitantes de dois superiores diretos. Qual princípio foi comprometido?",
       "opcoes": [
-        "Uma punição automática",
-        "Uma conversa sem relação com o trabalho",
-        "Uma devolutiva sobre comportamentos ou resultados, visando melhorias",
-        "Um documento exclusivo do setor financeiro"
+        "equidade tributária",
+        "diversificação",
+        "economia de escala",
+        "unidade de comando"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 18,
+      "tema": "Administração",
+      "pergunta": "Um líder inspira a equipe por meio de propósito, desenvolvimento e inovação. Essa atuação se aproxima da liderança",
+      "opcoes": [
+        "transacional baseada apenas em punição",
+        "puramente informal",
+        "transformacional",
+        "coercitiva sem diálogo"
       ],
       "resposta_correta": 2
     },
     {
       "id": 19,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual atitude demonstra ética profissional?",
+      "tema": "Administração",
+      "pergunta": "Uma equipe apresenta conflitos porque responsabilidades não estão claras. A intervenção inicial mais adequada é",
       "opcoes": [
-        "Divulgar informações sigilosas",
-        "Favorecer amigos em decisões da empresa",
-        "Alterar dados para esconder erros",
-        "Agir com honestidade e respeitar as regras e as pessoas"
+        "eliminar reuniões e registros",
+        "aumentar metas sem explicação",
+        "substituir todos os integrantes",
+        "definir papéis, entregas e canais de comunicação"
       ],
       "resposta_correta": 3
     },
     {
       "id": 20,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é fluxo de caixa?",
+      "tema": "Administração",
+      "pergunta": "Um gestor oferece recompensa vinculada a metas previamente acordadas. Essa prática é característica de liderança",
       "opcoes": [
-        "O registro das entradas e saídas de dinheiro em determinado período",
-        "A lista de presença dos funcionários",
-        "O desenho da estrutura da empresa",
-        "O planejamento das campanhas publicitárias"
+        "transacional",
+        "transformacional exclusivamente",
+        "ausente de objetivos",
+        "informal sem critérios"
       ],
       "resposta_correta": 0
     },
     {
       "id": 21,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é receita em uma empresa?",
+      "tema": "Administração",
+      "pergunta": "Um processo de comunicação apresenta ruído quando",
       "opcoes": [
-        "Todo dinheiro que a empresa deve pagar",
-        "O valor que entra por vendas ou prestação de serviços",
-        "A quantidade de produtos armazenados",
-        "O número de funcionários contratados"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 22,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que são despesas?",
-      "opcoes": [
-        "Somente os valores recebidos dos clientes",
-        "Os bens que pertencem aos fornecedores",
-        "Gastos necessários para manter as atividades da empresa",
-        "A quantidade de vendas realizadas"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 23,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Como é calculado o lucro, de forma simplificada?",
-      "opcoes": [
-        "Receitas menos custos e despesas",
-        "Despesas mais dívidas",
-        "Estoque dividido pelo número de clientes",
-        "Salários multiplicados pelas vendas"
+        "algo interfere na compreensão da mensagem pelo receptor",
+        "há confirmação do entendimento",
+        "a mensagem é organizada e objetiva",
+        "o emissor escolhe um canal adequado"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 24,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é orçamento empresarial?",
+      "id": 22,
+      "tema": "Administração",
+      "pergunta": "O feedback eficaz deve ser",
       "opcoes": [
-        "Um documento que apresenta somente os produtos vendidos",
-        "Uma lista de nomes dos funcionários",
-        "Um relatório que não considera o futuro",
-        "Uma previsão organizada de receitas, custos e despesas"
+        "específico, oportuno e relacionado a comportamentos observáveis",
+        "adiado até que o problema se agrave",
+        "público para constranger o colaborador",
+        "genérico e baseado em julgamentos pessoais"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 23,
+      "tema": "Administração",
+      "pergunta": "Uma equipe confirma por escrito as decisões de uma reunião. Isso reduz principalmente",
+      "opcoes": [
+        "a necessidade de qualquer diálogo",
+        "a demanda dos clientes",
+        "o custo fixo da empresa",
+        "ambiguidades sobre responsabilidades e prazos"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 25,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é a função do setor de contas a pagar?",
+      "id": 24,
+      "tema": "Administração",
+      "pergunta": "Em uma negociação, buscar interesses comuns em vez de insistir apenas em posições favorece",
       "opcoes": [
-        "Registrar somente os elogios dos clientes",
-        "Acompanhar e organizar os compromissos financeiros que a empresa deve quitar",
-        "Definir as férias dos fornecedores",
-        "Criar campanhas de marketing"
+        "a imposição unilateral",
+        "a ocultação de informações essenciais",
+        "uma solução colaborativa",
+        "um impasse permanente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 25,
+      "tema": "Administração",
+      "pergunta": "Um cliente reclama de atraso e a empresa investiga a causa antes de responder. Essa postura prioriza",
+      "opcoes": [
+        "resposta padronizada sem apuração",
+        "escuta, análise do problema e solução",
+        "transferência automática da culpa",
+        "bloqueio do canal de atendimento"
       ],
       "resposta_correta": 1
     },
     {
       "id": 26,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é capital de giro?",
+      "tema": "Administração",
+      "pergunta": "O recrutamento interno pode ser vantajoso porque",
       "opcoes": [
-        "O dinheiro destinado exclusivamente à compra de imóveis",
-        "O total de seguidores nas redes sociais",
-        "Os recursos necessários para manter as operações do dia a dia",
-        "O valor de todas as propagandas realizadas"
+        "garante ausência de conflitos",
+        "elimina a necessidade de treinamento",
+        "aproveita talentos conhecidos e pode reduzir o tempo de adaptação",
+        "dispensa avaliação de competências"
       ],
       "resposta_correta": 2
     },
     {
       "id": 27,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa ponto de equilíbrio financeiro ou contábil em uma análise simplificada?",
+      "tema": "Administração",
+      "pergunta": "A seleção por competências procura identificar",
       "opcoes": [
-        "Nível de vendas em que receitas igualam os custos e as despesas considerados",
-        "Momento em que a empresa deixa de vender",
-        "Quantidade máxima de funcionários",
-        "Valor reservado apenas para publicidade"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 28,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é o objetivo do marketing?",
-      "opcoes": [
-        "Vender sem conhecer o consumidor",
-        "Aumentar os custos sem avaliar resultados",
-        "Evitar pesquisas de mercado",
-        "Identificar necessidades dos clientes e criar valor para atendê-las"
+        "apenas o endereço residencial",
+        "preferências pessoais do recrutador",
+        "somente a idade do candidato",
+        "conhecimentos, habilidades e atitudes necessários à função"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 29,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Quais são os 4 Ps tradicionais do marketing?",
+      "id": 28,
+      "tema": "Administração",
+      "pergunta": "Uma integração bem estruturada de novos funcionários busca",
       "opcoes": [
-        "Pessoas, processos, pesquisa e produção",
-        "Produto, preço, praça e promoção",
-        "Planejamento, poder, prazo e pagamento",
-        "Produto, público, pessoal e patrimônio"
-      ],
-      "resposta_correta": 1
-    },
-    {
-      "id": 30,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é público-alvo?",
-      "opcoes": [
-        "Qualquer pessoa que nunca comprará o produto",
-        "O conjunto de empresas concorrentes",
-        "Grupo de consumidores que a organização pretende alcançar",
-        "Somente os funcionários da empresa"
+        "substituir a avaliação de desempenho",
+        "dispensar orientações de segurança",
+        "acelerar a adaptação e esclarecer cultura, processos e responsabilidades",
+        "evitar o contato com a equipe"
       ],
       "resposta_correta": 2
     },
     {
-      "id": 31,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Para que serve uma pesquisa de mercado?",
+      "id": 29,
+      "tema": "Administração",
+      "pergunta": "Uma avaliação de desempenho baseada em critérios claros reduz",
       "opcoes": [
-        "Conhecer consumidores, concorrentes e condições do mercado",
-        "Garantir que todos os produtos terão o mesmo preço",
-        "Substituir o atendimento ao cliente",
-        "Eliminar a necessidade de planejamento"
+        "a possibilidade de desenvolvimento",
+        "a necessidade de feedback",
+        "subjetividade e percepções inconsistentes",
+        "a importância dos objetivos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 30,
+      "tema": "Administração",
+      "pergunta": "A rotatividade elevada pode aumentar custos porque",
+      "opcoes": [
+        "gera despesas de desligamento, seleção, treinamento e perda de experiência",
+        "reduz sempre os custos operacionais",
+        "elimina períodos de adaptação",
+        "garante produtividade maior"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 32,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é marca de uma empresa?",
+      "id": 31,
+      "tema": "Administração",
+      "pergunta": "Treinamento é mais efetivo quando",
       "opcoes": [
-        "Apenas o endereço do estabelecimento",
-        "Somente o registro de ponto dos funcionários",
-        "A lista de equipamentos do escritório",
-        "Conjunto de elementos que identifica e diferencia a organização ou seus produtos"
-      ],
-      "resposta_correta": 3
-    },
-    {
-      "id": 33,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é atendimento ao cliente de qualidade?",
-      "opcoes": [
-        "Interromper o cliente para acelerar a conversa",
-        "Ouvir, orientar e buscar soluções com respeito",
-        "Prometer algo que a empresa não pode cumprir",
-        "Ignorar reclamações"
+        "não considera o público participante",
+        "parte de necessidades identificadas e possui objetivos avaliáveis",
+        "substitui todos os processos de gestão",
+        "é aplicado sem relação com o trabalho"
       ],
       "resposta_correta": 1
     },
     {
-      "id": 34,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é logística?",
+      "id": 32,
+      "tema": "Administração",
+      "pergunta": "Uma pesquisa de clima organizacional mede principalmente",
       "opcoes": [
-        "A criação de logotipos e slogans",
-        "A contratação exclusiva de profissionais de marketing",
-        "O planejamento e controle do fluxo de materiais, produtos e informações",
-        "A apuração de impostos pessoais"
+        "percepções dos trabalhadores sobre o ambiente e as relações de trabalho",
+        "a quantidade de estoque físico",
+        "a tributação sobre produtos",
+        "o valor de mercado dos concorrentes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 33,
+      "tema": "Administração",
+      "pergunta": "A motivação no trabalho tende a ser mais sustentável quando",
+      "opcoes": [
+        "há condições adequadas, reconhecimento, autonomia e sentido nas atividades",
+        "existe apenas cobrança por resultados",
+        "recompensas são imprevisíveis e injustas",
+        "a comunicação é deliberadamente reduzida"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 34,
+      "tema": "Administração",
+      "pergunta": "Uma empresa identifica que sua margem caiu apesar do aumento das vendas. Uma hipótese relevante é",
+      "opcoes": [
+        "o faturamento não tem relação com margem",
+        "o número de clientes sempre caiu",
+        "os custos ou despesas cresceram proporcionalmente mais que a receita",
+        "o estoque deixou de existir"
       ],
       "resposta_correta": 2
     },
     {
       "id": 35,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é a finalidade do controle de estoque?",
+      "tema": "Administração",
+      "pergunta": "O fluxo de caixa é importante porque",
       "opcoes": [
-        "Acompanhar quantidades armazenadas e evitar faltas ou excessos",
-        "Impedir a entrada de novos produtos",
-        "Registrar apenas as vendas parceladas",
-        "Substituir o controle financeiro"
+        "mede exclusivamente lucro contábil",
+        "substitui o balanço patrimonial",
+        "acompanha entradas e saídas e ajuda a prever necessidades de liquidez",
+        "registra apenas vendas a prazo"
       ],
-      "resposta_correta": 0
+      "resposta_correta": 2
     },
     {
       "id": 36,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa PEPS (Primeiro que Entra, Primeiro que Sai)?",
+      "tema": "Administração",
+      "pergunta": "Uma empresa vende a prazo, mas precisa pagar fornecedores antes de receber. O risco imediato é",
       "opcoes": [
-        "Vender primeiro os produtos mais caros",
-        "Guardar os produtos novos na frente dos antigos",
-        "Retirar os produtos aleatoriamente",
-        "Dar saída primeiro aos itens que chegaram primeiro"
+        "excesso automático de lucro",
+        "redução do prazo de recebimento",
+        "eliminação da necessidade de caixa",
+        "desequilíbrio de capital de giro"
       ],
       "resposta_correta": 3
     },
     {
       "id": 37,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual documento geralmente registra a compra e a venda de mercadorias e serviços para fins fiscais?",
+      "tema": "Administração",
+      "pergunta": "O ponto de equilíbrio financeiro-operacional indica",
       "opcoes": [
-        "Organograma",
-        "Nota fiscal",
-        "Currículo",
-        "Ata de reunião"
+        "o maior lucro possível",
+        "o nível de atividade em que receitas cobrem custos e despesas considerados",
+        "o valor de todos os ativos",
+        "a taxa de crescimento do mercado"
       ],
       "resposta_correta": 1
     },
     {
       "id": 38,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é um fornecedor?",
+      "tema": "Administração",
+      "pergunta": "Se o custo variável unitário aumenta e o preço permanece constante, a margem de contribuição unitária",
       "opcoes": [
-        "A pessoa que compra o produto para uso próprio",
-        "O funcionário responsável pelo atendimento",
-        "A pessoa ou empresa que fornece produtos ou serviços",
-        "O órgão que define a missão da empresa"
-      ],
-      "resposta_correta": 2
-    },
-    {
-      "id": 39,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é empreendedorismo?",
-      "opcoes": [
-        "Identificar oportunidades e organizar recursos para criar ou desenvolver um negócio ou iniciativa",
-        "Evitar qualquer tipo de inovação",
-        "Copiar decisões sem analisar o mercado",
-        "Trabalhar sem objetivos definidos"
+        "diminui",
+        "permanece sempre igual",
+        "aumenta na mesma proporção",
+        "torna-se igual ao custo fixo"
       ],
       "resposta_correta": 0
     },
     {
-      "id": 40,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é um plano de negócios?",
+      "id": 39,
+      "tema": "Administração",
+      "pergunta": "A diferença entre lucro e caixa ocorre porque",
       "opcoes": [
-        "Uma lista informal de desejos pessoais",
-        "Um documento usado somente para registrar férias",
-        "Um catálogo de produtos sem informações financeiras",
-        "Um documento que descreve o negócio, o mercado, a operação e o planejamento financeiro"
+        "lucro e caixa são sempre sinônimos",
+        "regime de competência e datas de recebimento/pagamento não coincidem necessariamente",
+        "despesas nunca afetam resultados",
+        "toda venda é recebida à vista"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 40,
+      "tema": "Administração",
+      "pergunta": "Uma análise vertical das demonstrações financeiras compara",
+      "opcoes": [
+        "apenas quantidades físicas",
+        "valores de empresas sem relação",
+        "somente dados de anos futuros",
+        "cada conta com um total de referência da mesma demonstração"
       ],
       "resposta_correta": 3
     },
     {
       "id": 41,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é inovação em uma organização?",
+      "tema": "Administração",
+      "pergunta": "Uma análise horizontal permite observar",
       "opcoes": [
-        "Manter todos os processos iguais, mesmo quando não funcionam",
-        "Implementar ideias ou melhorias que gerem valor",
-        "Aumentar preços sem justificativa",
-        "Eliminar o contato com os clientes"
+        "a estrutura informal da equipe",
+        "a composição percentual de um único período",
+        "a evolução de contas ao longo de períodos",
+        "a localização dos fornecedores"
       ],
-      "resposta_correta": 1
+      "resposta_correta": 2
     },
     {
       "id": 42,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que significa sustentabilidade empresarial?",
+      "tema": "Administração",
+      "pergunta": "O orçamento empresarial contribui para",
       "opcoes": [
-        "Priorizar apenas o lucro imediato",
-        "Ignorar os impactos das atividades",
-        "Buscar resultados considerando aspectos econômicos, sociais e ambientais",
-        "Usar recursos sem controle"
+        "garantir lucro independentemente da gestão",
+        "eliminar incertezas do mercado",
+        "prever recursos, coordenar áreas e comparar planejado com realizado",
+        "substituir todos os registros contábeis"
       ],
       "resposta_correta": 2
     },
     {
       "id": 43,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é responsabilidade social empresarial?",
+      "tema": "Administração",
+      "pergunta": "A conciliação bancária consiste em",
       "opcoes": [
-        "Considerar os impactos da empresa na sociedade e agir para contribuir positivamente",
-        "Transferir todas as decisões aos concorrentes",
-        "Realizar ações somente para aumentar o estoque",
-        "Evitar o cumprimento de leis trabalhistas"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 44,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é o objetivo de um indicador de desempenho (KPI)?",
-      "opcoes": [
-        "Substituir todos os objetivos da empresa",
-        "Impedir a comparação de resultados",
-        "Registrar apenas opiniões sem critérios",
-        "Acompanhar resultados e avaliar o desempenho em relação a metas"
+        "definir preços de concorrentes",
+        "somar vendas sem documentos",
+        "calcular depreciação de máquinas",
+        "comparar registros internos com o extrato bancário e investigar diferenças"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 45,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é melhoria contínua?",
+      "id": 44,
+      "tema": "Administração",
+      "pergunta": "Uma compra deve ser aprovada com base em necessidade, orçamento e cotação. Isso fortalece",
       "opcoes": [
-        "Fazer mudanças sem avaliar seus efeitos",
-        "Buscar aperfeiçoamentos constantes em processos, produtos ou serviços",
-        "Evitar sugestões dos funcionários",
-        "Manter erros conhecidos sem correção"
+        "a ausência de rastreabilidade",
+        "o controle interno e a economicidade",
+        "a concentração de riscos em uma pessoa",
+        "a informalidade das aquisições"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 45,
+      "tema": "Administração",
+      "pergunta": "O estoque de segurança serve para",
+      "opcoes": [
+        "eliminar todo custo de armazenagem",
+        "reduzir o risco de falta diante de variações de demanda ou prazo de reposição",
+        "aumentar perdas por vencimento",
+        "substituir o inventário"
       ],
       "resposta_correta": 1
     },
     {
       "id": 46,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é a ferramenta 5W2H?",
+      "tema": "Administração",
+      "pergunta": "O método PEPS considera que",
       "opcoes": [
-        "Um método exclusivo para calcular salários",
-        "Uma técnica de decoração de ambientes",
-        "Uma ferramenta de planejamento que organiza ações por perguntas como o quê, por quê, quem, quando, onde, como e quanto custa",
-        "Um tipo de nota fiscal"
+        "todos os itens têm custo zero",
+        "os primeiros itens que entram são os primeiros a sair",
+        "a saída ocorre sem critério",
+        "os últimos itens recebidos saem primeiro"
       ],
-      "resposta_correta": 2
+      "resposta_correta": 1
     },
     {
       "id": 47,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Em uma análise SWOT, o que representa a letra F (Forças)?",
+      "tema": "Administração",
+      "pergunta": "O inventário físico divergente do sistema exige",
       "opcoes": [
-        "Características internas positivas da organização",
-        "Ameaças externas que podem prejudicar o negócio",
-        "Fraquezas internas da organização",
-        "Oportunidades externas do mercado"
-      ],
-      "resposta_correta": 0
-    },
-    {
-      "id": 48,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "O que é concorrência no mercado?",
-      "opcoes": [
-        "A relação entre funcionários de um mesmo setor",
-        "A soma de todas as despesas administrativas",
-        "O processo de contratação de fornecedores",
-        "A disputa entre empresas que oferecem produtos ou serviços semelhantes ou substitutos"
+        "ignorar diferenças pequenas",
+        "alteração sem registro",
+        "descarte imediato de todos os itens",
+        "apuração da causa, documentação e ajuste autorizado"
       ],
       "resposta_correta": 3
     },
     {
-      "id": 49,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Qual é uma atitude adequada ao lidar com um conflito na equipe?",
+      "id": 48,
+      "tema": "Administração",
+      "pergunta": "O lead time de suprimentos representa",
       "opcoes": [
-        "Espalhar comentários para pressionar os envolvidos",
-        "Ouvir os lados, dialogar e buscar uma solução respeitosa",
-        "Ignorar o problema até que aumente",
-        "Culpar alguém antes de entender a situação"
+        "o lucro obtido por fornecedor",
+        "a quantidade máxima vendida",
+        "o tempo entre o início do processo de reposição e a disponibilidade do item",
+        "o custo fixo mensal"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 49,
+      "tema": "Administração",
+      "pergunta": "A escolha de fornecedor deve considerar além do preço",
+      "opcoes": [
+        "exclusivamente o menor prazo prometido",
+        "qualidade, prazo, confiabilidade e condições de fornecimento",
+        "apenas proximidade pessoal",
+        "somente aparência da proposta"
       ],
       "resposta_correta": 1
     },
     {
       "id": 50,
-      "tema": "Curso Técnico em ADM",
-      "pergunta": "Por que a proteção de dados e o sigilo são importantes na Administração?",
+      "tema": "Administração",
+      "pergunta": "Uma falha recorrente na entrega pode ser investigada com",
       "opcoes": [
-        "Porque impedem qualquer comunicação",
-        "Porque permitem divulgar dados de clientes livremente",
-        "Porque ajudam a proteger informações pessoais e estratégicas e a manter a confiança",
-        "Porque tornam desnecessários os controles internos"
+        "aumento aleatório do estoque sem análise",
+        "eliminação dos registros de compras",
+        "troca de produto sem avaliação",
+        "análise de causa raiz e indicadores de desempenho do fornecedor"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 51,
+      "tema": "Administração",
+      "pergunta": "A padronização de processos ajuda a",
+      "opcoes": [
+        "tornar todas as tarefas idênticas em qualquer contexto",
+        "impedir qualquer melhoria",
+        "eliminar a necessidade de indicadores",
+        "reduzir variações indesejadas e facilitar treinamento e controle"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Administração",
+      "pergunta": "O ciclo PDCA organiza a melhoria contínua em",
+      "opcoes": [
+        "produzir, distribuir, cobrar e arquivar",
+        "planejar, divulgar, comprar e vender",
+        "prever, demitir, contratar e avaliar",
+        "planejar, executar, verificar e agir"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 53,
+      "tema": "Administração",
+      "pergunta": "No diagrama de Ishikawa, as causas de um problema são",
+      "opcoes": [
+        "organizadas em categorias para apoiar a investigação",
+        "substituídas por metas comerciais",
+        "convertidas diretamente em despesas",
+        "classificadas por ordem alfabética apenas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 54,
+      "tema": "Administração",
+      "pergunta": "O indicador de produtividade relaciona",
+      "opcoes": [
+        "resultados produzidos aos recursos utilizados",
+        "receita ao número de concorrentes",
+        "estoque ao patrimônio líquido",
+        "somente satisfação à publicidade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 55,
+      "tema": "Administração",
+      "pergunta": "Uma empresa reduz o tempo de atendimento sem aumentar erros. O ganho indica melhoria de",
+      "opcoes": [
+        "somente participação societária",
+        "eficiência com preservação da eficácia",
+        "apenas liquidez",
+        "eficácia sem qualquer eficiência"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 56,
+      "tema": "Administração",
+      "pergunta": "A eficácia está mais ligada a",
+      "opcoes": [
+        "alcançar os objetivos definidos",
+        "cumprir somente rotinas burocráticas",
+        "usar o mínimo de recursos independentemente do resultado",
+        "reduzir o número de funcionários"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 57,
+      "tema": "Administração",
+      "pergunta": "A eficiência está mais ligada a",
+      "opcoes": [
+        "utilizar recursos de modo adequado para produzir resultados",
+        "escolher objetivos sem avaliar recursos",
+        "atingir metas por qualquer custo",
+        "aumentar atividades sem medir resultados"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 58,
+      "tema": "Administração",
+      "pergunta": "A responsabilidade social empresarial envolve",
+      "opcoes": [
+        "fazer doações e ignorar impactos operacionais",
+        "substituir obrigações legais por propaganda",
+        "priorizar somente resultados de curto prazo",
+        "considerar impactos das decisões sobre sociedade e partes interessadas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 59,
+      "tema": "Administração",
+      "pergunta": "A sustentabilidade corporativa busca equilibrar",
+      "opcoes": [
+        "somente lucro imediato",
+        "exclusivamente redução de pessoal",
+        "apenas expansão física",
+        "dimensões econômica, social e ambiental"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 60,
+      "tema": "Administração",
+      "pergunta": "Uma prática de compliance procura",
+      "opcoes": [
+        "ocultar conflitos de interesse",
+        "prevenir, detectar e responder a desvios e descumprimentos",
+        "substituir auditoria por confiança pessoal",
+        "garantir vendas sem concorrência"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 61,
+      "tema": "Administração",
+      "pergunta": "Um conflito de interesses ocorre quando",
+      "opcoes": [
+        "um setor cumpre sua meta",
+        "um fornecedor entrega no prazo",
+        "um funcionário participa de treinamento",
+        "um interesse particular pode influenciar indevidamente uma decisão profissional"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 62,
+      "tema": "Administração",
+      "pergunta": "A proteção de dados pessoais exige",
+      "opcoes": [
+        "manter dados indefinidamente sem propósito",
+        "compartilhar cadastros livremente",
+        "finalidade legítima, necessidade e medidas adequadas de segurança",
+        "coletar todos os dados possíveis sem justificativa"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 63,
+      "tema": "Administração",
+      "pergunta": "Uma informação confidencial enviada ao destinatário errado deve gerar",
+      "opcoes": [
+        "apagamento dos registros para evitar rastros",
+        "inércia até que haja reclamação",
+        "contenção do incidente e comunicação conforme procedimentos aplicáveis",
+        "divulgação pública indiscriminada"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 64,
+      "tema": "Administração",
+      "pergunta": "A estratégia competitiva baseada em diferenciação procura",
+      "opcoes": [
+        "oferecer atributos percebidos como únicos e valorizados pelo cliente",
+        "competir somente pelo menor preço",
+        "eliminar pesquisa de mercado",
+        "atender todos os segmentos sem foco"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 65,
+      "tema": "Administração",
+      "pergunta": "Uma análise SWOT classifica fatores em",
+      "opcoes": [
+        "missão, visão, metas e cargos",
+        "forças, fraquezas, oportunidades e ameaças",
+        "clientes, produtos, preços e prazos",
+        "custos, receitas, ativos e passivos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 66,
+      "tema": "Administração",
+      "pergunta": "Uma oportunidade na matriz SWOT é",
+      "opcoes": [
+        "uma capacidade exclusiva da equipe",
+        "uma deficiência interna",
+        "um fator externo favorável que pode ser aproveitado",
+        "um custo fixo obrigatório"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 67,
+      "tema": "Administração",
+      "pergunta": "A missão organizacional expressa",
+      "opcoes": [
+        "o resultado financeiro de um mês",
+        "a lista completa de procedimentos",
+        "a razão de existir e o propósito central da organização",
+        "o organograma dos departamentos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 68,
+      "tema": "Administração",
+      "pergunta": "A visão organizacional descreve",
+      "opcoes": [
+        "as tarefas diárias de cada cargo",
+        "o histórico detalhado de compras",
+        "a regra de cálculo de impostos",
+        "uma situação futura desejada para a organização"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 69,
+      "tema": "Administração",
+      "pergunta": "Valores organizacionais orientam",
+      "opcoes": [
+        "comportamentos e critérios éticos nas decisões",
+        "a quantidade de produtos em estoque",
+        "somente a escolha do prédio",
+        "exclusivamente a política de preços"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 70,
+      "tema": "Administração",
+      "pergunta": "Uma pesquisa de satisfação apresenta viés de seleção quando",
+      "opcoes": [
+        "a pergunta é objetiva",
+        "os respondentes não representam adequadamente o público pesquisado",
+        "a amostra é selecionada adequadamente",
+        "os resultados são analisados por segmento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 71,
+      "tema": "Administração",
+      "pergunta": "Segmentar o mercado significa",
+      "opcoes": [
+        "eliminar diferenças entre clientes",
+        "oferecer o mesmo produto sem análise",
+        "definir preços sem conhecer demanda",
+        "agrupar consumidores com características ou necessidades semelhantes"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 72,
+      "tema": "Administração",
+      "pergunta": "O posicionamento de marca corresponde",
+      "opcoes": [
+        "ao endereço físico da sede",
+        "ao registro contábil de estoques",
+        "à forma como a oferta pretende ser percebida em relação às alternativas",
+        "à quantidade de funcionários"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 73,
+      "tema": "Administração",
+      "pergunta": "Uma campanha tem muitas visualizações e poucas conversões. A análise deve investigar",
+      "opcoes": [
+        "apenas o número de funcionários",
+        "aumentar o alcance sem avaliar a conversão",
+        "adequação da oferta, público, mensagem e jornada de compra",
+        "somente o tamanho do logotipo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 74,
+      "tema": "Administração",
+      "pergunta": "A taxa de conversão mede",
+      "opcoes": [
+        "a quantidade absoluta de estoque",
+        "a proporção de pessoas que realiza a ação desejada entre as expostas ou visitantes",
+        "o prazo médio de pagamento",
+        "o custo total de produção"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 75,
+      "tema": "Administração",
+      "pergunta": "A pesquisa qualitativa é especialmente útil para",
+      "opcoes": [
+        "medir somente o faturamento",
+        "compreender motivações, percepções e razões por trás de comportamentos",
+        "estimar com precisão uma proporção populacional sem amostra",
+        "substituir todos os dados quantitativos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 76,
+      "tema": "Administração",
+      "pergunta": "A pesquisa quantitativa permite",
+      "opcoes": [
+        "eliminar erros amostrais automaticamente",
+        "dispensar definição de indicadores",
+        "interpretar exclusivamente relatos profundos",
+        "mensurar variáveis e identificar padrões em dados estruturados"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 77,
+      "tema": "Administração",
+      "pergunta": "A curva ABC de estoques classifica itens principalmente por",
+      "opcoes": [
+        "ordem alfabética do fornecedor",
+        "tamanho físico isolado",
+        "data de fabricação apenas",
+        "relevância de valor ou impacto acumulado"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 78,
+      "tema": "Administração",
+      "pergunta": "A classificação ABC sugere concentrar controles mais rigorosos nos itens",
+      "opcoes": [
+        "de menor valor total, sempre classe C",
+        "sem movimentação e sem valor",
+        "escolhidos aleatoriamente",
+        "de maior impacto acumulado, frequentemente classe A"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 79,
+      "tema": "Administração",
+      "pergunta": "A logística reversa trata",
+      "opcoes": [
+        "do retorno de produtos, embalagens ou materiais após uso ou consumo",
+        "da contratação de funcionários",
+        "somente do transporte da fábrica ao varejo",
+        "da publicidade de lançamento"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 80,
+      "tema": "Administração",
+      "pergunta": "Um gargalo produtivo é",
+      "opcoes": [
+        "um estoque sempre excedente",
+        "uma etapa cuja capacidade limita o fluxo total do processo",
+        "um indicador de satisfação",
+        "uma tarefa sem relação com o fluxo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 81,
+      "tema": "Administração",
+      "pergunta": "A capacidade ociosa ocorre quando",
+      "opcoes": [
+        "o processo opera acima do limite",
+        "os recursos disponíveis não são plenamente utilizados",
+        "não existe recurso produtivo",
+        "a demanda supera toda a capacidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 82,
+      "tema": "Administração",
+      "pergunta": "Uma análise de risco deve considerar",
+      "opcoes": [
+        "probabilidade, impacto e medidas de tratamento",
+        "apenas a opinião do gestor",
+        "somente o custo passado",
+        "o número de páginas do relatório"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 83,
+      "tema": "Administração",
+      "pergunta": "Um plano de contingência define",
+      "opcoes": [
+        "ações alternativas para responder a eventos que comprometam a operação",
+        "a identidade visual da empresa",
+        "metas comerciais sem responsáveis",
+        "a estrutura de remuneração anual"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Administração",
+      "pergunta": "A governança corporativa busca",
+      "opcoes": [
+        "eliminar os direitos dos acionistas",
+        "substituir controles por informalidade",
+        "equilibrar transparência, prestação de contas, equidade e responsabilidade",
+        "concentrar decisões sem fiscalização"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 85,
+      "tema": "Administração",
+      "pergunta": "A prestação de contas em gestão implica",
+      "opcoes": [
+        "transferir toda responsabilidade a terceiros",
+        "evitar indicadores desfavoráveis",
+        "explicar decisões e resultados aos públicos responsáveis",
+        "divulgar dados sigilosos indiscriminadamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 86,
+      "tema": "Administração",
+      "pergunta": "Um contrato de prestação de serviços deve deixar claros",
+      "opcoes": [
+        "somente o nome fantasia",
+        "exclusivamente a cor da marca",
+        "objeto, responsabilidades, prazos, valores e condições",
+        "apenas a expectativa verbal"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 87,
+      "tema": "Administração",
+      "pergunta": "A nota fiscal é importante porque",
+      "opcoes": [
+        "substitui contrato em qualquer situação",
+        "documenta a operação e subsidia registros fiscais e contábeis",
+        "comprova qualidade técnica por si só",
+        "elimina obrigações tributárias"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 88,
+      "tema": "Administração",
+      "pergunta": "A segregação de funções reduz riscos porque",
+      "opcoes": [
+        "impede a comunicação entre setores",
+        "dispensa conferências",
+        "aumenta a dependência de um único funcionário",
+        "evita que uma única pessoa controle todas as etapas críticas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Administração",
+      "pergunta": "Uma auditoria interna avalia",
+      "opcoes": [
+        "apenas a aparência dos produtos",
+        "a preferência pessoal dos clientes",
+        "processos, controles e conformidade para apoiar melhorias e gestão de riscos",
+        "somente a publicidade externa"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 90,
+      "tema": "Administração",
+      "pergunta": "A inovação incremental consiste em",
+      "opcoes": [
+        "repetir um processo sem alteração",
+        "melhorias graduais em produtos, processos ou serviços existentes",
+        "eliminar toda tecnologia",
+        "criar necessariamente um mercado do zero"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 91,
+      "tema": "Administração",
+      "pergunta": "A gestão de projetos utiliza escopo, prazo e custo porque",
+      "opcoes": [
+        "eliminam riscos externos",
+        "essas dimensões precisam ser coordenadas para entregar o resultado",
+        "substituem a definição de qualidade",
+        "são independentes em qualquer projeto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 92,
+      "tema": "Administração",
+      "pergunta": "Uma alteração de escopo sem ajuste de prazo ou recursos pode",
+      "opcoes": [
+        "aumentar automaticamente a qualidade",
+        "eliminar dependências",
+        "garantir redução de custos",
+        "comprometer a entrega e gerar desvios no projeto"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 93,
+      "tema": "Administração",
+      "pergunta": "O caminho crítico de um projeto identifica",
+      "opcoes": [
+        "os riscos sem impacto no prazo",
+        "as tarefas de menor custo isoladamente",
+        "a sequência de atividades que determina a duração mínima total",
+        "os funcionários com melhor avaliação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 94,
+      "tema": "Administração",
+      "pergunta": "Uma matriz RACI esclarece",
+      "opcoes": [
+        "quem executa, responde, é consultado e informado em cada atividade",
+        "o valor de mercado de cada produto",
+        "a classificação tributária de clientes",
+        "a composição de custos e receitas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 95,
+      "tema": "Administração",
+      "pergunta": "A gestão do conhecimento busca",
+      "opcoes": [
+        "registrar, compartilhar e aplicar conhecimentos relevantes da organização",
+        "substituir aprendizagem por punição",
+        "evitar documentação de processos",
+        "concentrar informações em uma única pessoa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 96,
+      "tema": "Administração",
+      "pergunta": "Uma decisão baseada em evidências exige",
+      "opcoes": [
+        "ignorar limitações da amostra",
+        "dados confiáveis, critérios explícitos e interpretação contextual",
+        "seguir somente a primeira opinião",
+        "confundir correlação com causalidade"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 97,
+      "tema": "Administração",
+      "pergunta": "Quando duas variáveis apresentam correlação, isso significa que",
+      "opcoes": [
+        "não existe relação possível",
+        "ambas têm valores idênticos",
+        "uma causa obrigatoriamente a outra",
+        "há associação observada, mas não prova necessariamente causalidade"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 98,
+      "tema": "Administração",
+      "pergunta": "Uma empresa compara seu processo com organizações reconhecidas para identificar práticas melhores. Isso é",
+      "opcoes": [
+        "terceirização",
+        "depreciação",
+        "departamentalização",
+        "benchmarking"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 99,
+      "tema": "Administração",
+      "pergunta": "A terceirização deve ser avaliada considerando",
+      "opcoes": [
+        "a transferência integral da responsabilidade legal",
+        "somente o menor preço nominal",
+        "custo total, qualidade, riscos, dependência e competências estratégicas",
+        "a ausência de contrato"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 100,
+      "tema": "Administração",
+      "pergunta": "Uma vantagem do trabalho em equipe é",
+      "opcoes": [
+        "garantir consenso em todas as decisões",
+        "eliminar a necessidade de coordenação",
+        "impedir especialização",
+        "combinar competências complementares para resolver problemas complexos"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

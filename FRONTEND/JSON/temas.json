@@ -1,7 +1,7 @@
 {
   "perguntas_por_rodada": 10,
-  "meta_questoes_por_tema": 50,
-  "total_temas": 14,
+  "meta_questoes_por_tema": 100,
+  "total_temas": 11,
   "temas": [
     {
       "id": "geral",
@@ -9,8 +9,8 @@
       "descricao": "História, geografia, ciências, cultura e atualidades..",
       "simbolo": "🌍",
       "arquivo": "geral.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -19,8 +19,8 @@
       "descricao": "Conhecimentos Gerais sobre Futebol",
       "simbolo": "⚽",
       "arquivo": "fut.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -29,8 +29,8 @@
       "descricao": "Conhecimentos Gerais sobre Filmes",
       "simbolo": "📹",
       "arquivo": "filmes.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -39,8 +39,8 @@
       "descricao": "Videogames, consoles, personagens e jogos clássicos",
       "simbolo": "🎮",
       "arquivo": "jogos.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -49,8 +49,8 @@
       "descricao": "Plataformas digitais, comunicação, privacidade e segurança.",
       "simbolo": "📱",
       "arquivo": "rs.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -59,8 +59,8 @@
       "descricao": "Administração, gestão, finanças e negócios.",
       "simbolo": "📊",
       "arquivo": "adm.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -69,8 +69,8 @@
       "descricao": "Agricultura, pecuária, manejo e produção rural.",
       "simbolo": "🌱",
       "arquivo": "agro.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -79,8 +79,8 @@
       "descricao": "Ecologia, sustentabilidade, gestão ambiental e conservação.",
       "simbolo": "🌳",
       "arquivo": "ma.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -89,8 +89,8 @@
       "descricao": "Química geral, laboratório, cálculos e processos químicos.",
       "simbolo": "🧪",
       "arquivo": "quimica.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -99,8 +99,8 @@
       "descricao": "Programação, lógica, banco de dados e desenvolvimento web.",
       "simbolo": "🖥️",
       "arquivo": "ds.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     },
     {
@@ -109,8 +109,8 @@
       "descricao": "Transportes, estoques, armazenagem e cadeia de suprimentos.",
       "simbolo": "🚚",
       "arquivo": "log.json",
-      "questoes": 50,
-      "meta_questoes": 50,
+      "questoes": 100,
+      "meta_questoes": 100,
       "disponivel": true
     }
   ]

@@ -1,7 +1,7 @@
 {
   "tema": "Meio Ambiente",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "É usado apenas para calcular o consumo de energia dos funcionários"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 51,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma lagoa recebe excesso de fertilizantes e passa a apresentar proliferação de algas e queda de oxigênio dissolvido. O processo é chamado de",
+      "opcoes": [
+        "eutrofização",
+        "biomagnificação",
+        "desertificação",
+        "sucessão primária"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 52,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em uma cadeia alimentar aquática contaminada por mercúrio, a concentração pode aumentar nos níveis tróficos superiores por",
+      "opcoes": [
+        "fixação biológica de nitrogênio",
+        "infiltração",
+        "fotossíntese",
+        "biomagnificação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 53,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual indicador é mais adequado para avaliar a pressão de uma população sobre recursos naturais?",
+      "opcoes": [
+        "Somente a temperatura média diária",
+        "A altitude do ponto mais alto",
+        "A quantidade de feriados",
+        "Pegada ecológica, considerada junto a outros indicadores"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 54,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma área fragmentada mantém pequenos remanescentes de floresta isolados. Qual problema ecológico pode se intensificar?",
+      "opcoes": [
+        "Eliminação de efeitos de borda",
+        "Aumento obrigatório da diversidade genética",
+        "Interrupção de toda competição entre espécies",
+        "Redução do fluxo gênico e maior vulnerabilidade de populações pequenas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 55,
+      "tema": "Meio Ambiente",
+      "pergunta": "O efeito de borda em fragmentos florestais ocorre porque",
+      "opcoes": [
+        "a área central fica sempre mais quente que qualquer margem",
+        "as bordas impedem a entrada de luz",
+        "o fragmento deixa de ter organismos",
+        "as condições ambientais nas margens diferem das condições do interior"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 56,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma cidade implanta coleta seletiva, mas não possui triagem nem destino adequado. Qual problema permanece?",
+      "opcoes": [
+        "A coleta seletiva transforma automaticamente todo resíduo em matéria-prima",
+        "A triagem é dispensável em qualquer material",
+        "O resíduo desaparece durante o transporte",
+        "A separação na origem não garante reciclagem sem cadeia de recuperação e destinação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 57,
+      "tema": "Meio Ambiente",
+      "pergunta": "A recuperação de mata ciliar contribui para rios porque",
+      "opcoes": [
+        "aumenta o lançamento de sedimentos",
+        "reduz erosão, filtra parte do escoamento e protege margens",
+        "elimina o ciclo hidrológico local",
+        "impede qualquer infiltração no solo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 58,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual estratégia representa melhor a hierarquia de gestão de resíduos?",
+      "opcoes": [
+        "Priorizar descarte em aterro para todos os materiais",
+        "Incinerar todo resíduo sem triagem",
+        "Misturar resíduos para reduzir custos de coleta",
+        "Priorizar não geração e redução, depois reutilização, reciclagem e tratamento adequado"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 59,
+      "tema": "Meio Ambiente",
+      "pergunta": "Em uma análise de qualidade da água, a DBO elevada geralmente indica",
+      "opcoes": [
+        "maior demanda de oxigênio por decomposição de matéria orgânica",
+        "salinidade nula",
+        "excesso de oxigênio produzido por combustão",
+        "ausência total de microrganismos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 60,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma área úmida é drenada para expansão urbana. Qual serviço ecossistêmico pode ser perdido?",
+      "opcoes": [
+        "Regulação da rotação terrestre",
+        "Fixação de carbono exclusivamente por rochas",
+        "Armazenamento temporário de água e amortecimento de cheias",
+        "Produção industrial de plástico"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 61,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que caracteriza uma espécie indicadora?",
+      "opcoes": [
+        "Não responde a alterações ambientais",
+        "Ela vive obrigatoriamente em todos os habitats",
+        "Sua presença ou ausência pode fornecer pistas sobre condições ambientais",
+        "É sempre a espécie mais abundante"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 62,
+      "tema": "Meio Ambiente",
+      "pergunta": "A restauração ecológica difere de uma simples arborização porque busca",
+      "opcoes": [
+        "plantar somente espécies ornamentais sem considerar o local",
+        "substituir toda a fauna nativa",
+        "produzir uma monocultura de crescimento rápido",
+        "recuperar processos, estrutura e funções de um ecossistema"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 63,
+      "tema": "Meio Ambiente",
+      "pergunta": "Um sistema de logística reversa visa",
+      "opcoes": [
+        "misturar resíduos perigosos ao lixo comum",
+        "retornar produtos ou resíduos ao setor empresarial para reaproveitamento ou destinação adequada",
+        "eliminar a responsabilidade pós-consumo",
+        "levar apenas produtos novos ao consumidor"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 64,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que monoculturas extensas podem aumentar vulnerabilidade ecológica?",
+      "opcoes": [
+        "A uniformidade impede qualquer doença",
+        "A monocultura sempre aumenta diversidade de habitats",
+        "O solo deixa de sofrer erosão",
+        "A baixa diversidade pode favorecer disseminação de pragas e reduzir resiliência"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 65,
+      "tema": "Meio Ambiente",
+      "pergunta": "A acidificação dos oceanos está relacionada principalmente à",
+      "opcoes": [
+        "absorção de dióxido de carbono e formação de espécies químicas que reduzem o pH",
+        "redução da salinidade por fotossíntese",
+        "entrada de oxigênio puro na água",
+        "evaporação completa do sal"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 66,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual situação representa adaptação climática?",
+      "opcoes": [
+        "Ignorar projeções de risco",
+        "Aumentar emissões para compensar perdas",
+        "Remover áreas verdes para elevar a temperatura",
+        "Readequar drenagem urbana para lidar com chuvas intensas mais frequentes"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 67,
+      "tema": "Meio Ambiente",
+      "pergunta": "Mitigação climática se refere a",
+      "opcoes": [
+        "construir barreiras contra ressacas sem reduzir emissões",
+        "reduzir fontes de gases de efeito estufa ou ampliar sumidouros",
+        "preparar hospitais apenas para ondas de calor",
+        "transferir resíduos de um município para outro"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 68,
+      "tema": "Meio Ambiente",
+      "pergunta": "O conceito de capacidade de suporte ambiental indica",
+      "opcoes": [
+        "limites de pressão que um ambiente pode suportar sem perder suas funções de forma significativa",
+        "número de pessoas que cabem em uma sala",
+        "quantidade ilimitada de recursos disponíveis",
+        "velocidade de crescimento de uma espécie invasora"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 69,
+      "tema": "Meio Ambiente",
+      "pergunta": "A contaminação difusa é difícil de controlar porque",
+      "opcoes": [
+        "não depende da chuva",
+        "provém de múltiplas fontes espalhadas, como escoamento agrícola e urbano",
+        "é produzida apenas por vulcões",
+        "ocorre sempre em um único tubo identificável"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é o objetivo de corredores ecológicos?",
+      "opcoes": [
+        "Separar definitivamente populações",
+        "Conectar fragmentos de habitats e facilitar deslocamento e fluxo gênico",
+        "Impedir a dispersão de sementes",
+        "Substituir unidades de conservação por estradas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 71,
+      "tema": "Meio Ambiente",
+      "pergunta": "O uso de bioindicadores em rios pode ajudar a",
+      "opcoes": [
+        "medir diretamente todas as substâncias sem análise",
+        "eliminar a necessidade de coleta de água",
+        "garantir que a água seja potável",
+        "detectar efeitos integrados de alterações ambientais ao longo do tempo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 72,
+      "tema": "Meio Ambiente",
+      "pergunta": "A sucessão ecológica primária ocorre em locais",
+      "opcoes": [
+        "com floresta madura intacta",
+        "sem solo desenvolvido e sem comunidade anterior estabelecida",
+        "onde apenas há alternância de estações",
+        "onde a comunidade não sofre mudanças"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 73,
+      "tema": "Meio Ambiente",
+      "pergunta": "A diferença entre conservação e preservação, em uso ambiental comum, é que",
+      "opcoes": [
+        "preservação significa exploração intensiva",
+        "os termos não possuem distinção de uso",
+        "conservação proíbe qualquer manejo",
+        "conservação admite uso sustentável; preservação tende a restringir interferências"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 74,
+      "tema": "Meio Ambiente",
+      "pergunta": "A chuva ácida pode afetar ecossistemas porque",
+      "opcoes": [
+        "aumenta sempre a fertilidade de todos os solos",
+        "neutraliza qualquer poluente atmosférico",
+        "altera o pH de solos e águas e pode mobilizar determinados metais",
+        "impede a dissolução de minerais"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 75,
+      "tema": "Meio Ambiente",
+      "pergunta": "O princípio do poluidor-pagador busca",
+      "opcoes": [
+        "autorizar poluição mediante pagamento fixo ilimitado",
+        "atribuir ao responsável os custos de prevenção e reparação da poluição",
+        "transferir todos os custos à comunidade",
+        "eliminar a fiscalização ambiental"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 76,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma avaliação de impacto ambiental deve ocorrer",
+      "opcoes": [
+        "antes da decisão de implantação, para antecipar impactos e medidas de controle",
+        "apenas quando não houver impacto previsto",
+        "sem participação de especialistas",
+        "somente depois de encerrada a atividade"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 77,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a função de uma unidade de conservação de uso sustentável?",
+      "opcoes": [
+        "Conciliar proteção ambiental com usos compatíveis e manejo dos recursos",
+        "Eliminar toda atividade humana em qualquer hipótese",
+        "Permitir extração ilimitada sem controle",
+        "Substituir a legislação ambiental"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 78,
+      "tema": "Meio Ambiente",
+      "pergunta": "A compostagem aeróbia depende de",
+      "opcoes": [
+        "ausência completa de microrganismos",
+        "mistura de resíduos eletrônicos e orgânicos",
+        "oxigênio e atividade de organismos decompositores",
+        "temperaturas congelantes permanentes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 79,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que a queima de resíduos a céu aberto é problemática?",
+      "opcoes": [
+        "Produz energia sem emissão ou risco",
+        "Elimina a necessidade de coleta",
+        "Converte todos os materiais em água pura",
+        "Pode liberar poluentes atmosféricos e partículas prejudiciais à saúde"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 80,
+      "tema": "Meio Ambiente",
+      "pergunta": "A restauração de manguezais é relevante porque esses ecossistemas",
+      "opcoes": [
+        "protegem a costa, armazenam carbono e servem de berçário para espécies",
+        "não possuem relação com a pesca",
+        "impedem a deposição de sedimentos",
+        "existem apenas em ambientes de água doce"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 81,
+      "tema": "Meio Ambiente",
+      "pergunta": "Um inventário de emissões de gases de efeito estufa serve para",
+      "opcoes": [
+        "medir somente a temperatura do ar",
+        "substituir a análise da qualidade da água",
+        "identificar fontes e quantificar emissões para orientar metas de redução",
+        "calcular o volume de chuva anual"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 82,
+      "tema": "Meio Ambiente",
+      "pergunta": "A análise do ciclo de vida de um produto considera",
+      "opcoes": [
+        "somente o preço de venda",
+        "exclusivamente o consumo de energia durante o transporte",
+        "impactos desde a extração de matérias-primas até etapas de uso e fim de vida",
+        "apenas a embalagem na loja"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 83,
+      "tema": "Meio Ambiente",
+      "pergunta": "O conceito de justiça ambiental chama atenção para",
+      "opcoes": [
+        "a igualdade automática de exposição a poluentes",
+        "o uso exclusivo de indicadores econômicos",
+        "a distribuição desigual de riscos e benefícios ambientais entre grupos sociais",
+        "a ausência de relação entre ambiente e desigualdade"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 84,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual prática agrícola tende a reduzir erosão em áreas inclinadas?",
+      "opcoes": [
+        "Arações no sentido da maior declividade",
+        "Retirada de toda vegetação nas margens",
+        "Solo descoberto no período chuvoso",
+        "Plantio em curvas de nível e manutenção de cobertura do solo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Meio Ambiente",
+      "pergunta": "A restauração de áreas degradadas deve considerar espécies nativas porque",
+      "opcoes": [
+        "toda espécie exótica é sempre mais adequada",
+        "plantas nativas não precisam de água",
+        "a origem não influencia interações ecológicas",
+        "elas tendem a estar adaptadas às condições locais e às relações ecológicas da região"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 86,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que é um sumidouro de carbono?",
+      "opcoes": [
+        "Um depósito de resíduos sem controle",
+        "Um equipamento que produz dióxido de carbono",
+        "Sistema que absorve mais carbono do que libera em determinado período",
+        "Qualquer fonte de emissão de fumaça"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 87,
+      "tema": "Meio Ambiente",
+      "pergunta": "A sobrepesca pode provocar",
+      "opcoes": [
+        "recuperação imediata dos recifes",
+        "eliminação de captura incidental",
+        "redução de estoques e desequilíbrios nas relações tróficas",
+        "aumento indefinido de todas as populações de peixes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 88,
+      "tema": "Meio Ambiente",
+      "pergunta": "Por que o monitoramento ambiental precisa de séries históricas?",
+      "opcoes": [
+        "Para garantir que todo dado seja constante",
+        "Para dispensar comparação entre períodos",
+        "Para medir apenas eventos isolados",
+        "Para identificar tendências, variações naturais e efeitos de ações ao longo do tempo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Meio Ambiente",
+      "pergunta": "A poluição luminosa pode afetar organismos porque",
+      "opcoes": [
+        "reduz a emissão de luz artificial",
+        "altera ciclos de atividade, orientação e reprodução de algumas espécies",
+        "aumenta a disponibilidade de alimento em todos os ecossistemas",
+        "impede a fotossíntese durante o dia"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Meio Ambiente",
+      "pergunta": "A permeabilidade do solo urbano é importante para",
+      "opcoes": [
+        "favorecer infiltração e reduzir parte do escoamento superficial",
+        "impedir a recarga subterrânea",
+        "eliminar a vegetação urbana",
+        "acelerar toda inundação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 91,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é o principal objetivo de um plano de manejo de unidade de conservação?",
+      "opcoes": [
+        "Substituir todos os estudos ecológicos",
+        "Definir apenas o preço dos ingressos",
+        "Orientar usos, proteção, zoneamento e ações de gestão",
+        "Permitir ocupação sem critérios"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 92,
+      "tema": "Meio Ambiente",
+      "pergunta": "A biodiversidade inclui",
+      "opcoes": [
+        "apenas o número de árvores",
+        "diversidade genética, de espécies e de ecossistemas",
+        "somente organismos visíveis",
+        "exclusivamente espécies ameaçadas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 93,
+      "tema": "Meio Ambiente",
+      "pergunta": "A agricultura regenerativa busca, entre outros objetivos",
+      "opcoes": [
+        "aumentar dependência de insumos sem diagnóstico",
+        "maximizar solo exposto",
+        "melhorar saúde do solo, biodiversidade e processos ecológicos",
+        "eliminar rotação de culturas"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 94,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma análise de risco ambiental combina",
+      "opcoes": [
+        "somente o número de funcionários",
+        "a cor e a textura do solo",
+        "apenas a distância da cidade",
+        "probabilidade de ocorrência e magnitude das consequências"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 95,
+      "tema": "Meio Ambiente",
+      "pergunta": "O que caracteriza um resíduo perigoso?",
+      "opcoes": [
+        "Ser produzido apenas por hospitais",
+        "Apresentar propriedades que podem causar riscos à saúde ou ao ambiente",
+        "Ser sempre reciclável em qualquer instalação",
+        "Ter obrigatoriamente grande volume"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 96,
+      "tema": "Meio Ambiente",
+      "pergunta": "A recuperação de nascentes pode exigir",
+      "opcoes": [
+        "proteção do entorno, controle de erosão e manejo da vegetação",
+        "retirada permanente da cobertura vegetal",
+        "canalização imediata sem diagnóstico",
+        "impermeabilização completa da área"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 97,
+      "tema": "Meio Ambiente",
+      "pergunta": "Uma política de economia circular procura",
+      "opcoes": [
+        "depender exclusivamente de matéria-prima virgem",
+        "acelerar a obsolescência dos produtos",
+        "manter materiais e produtos em uso e reduzir extração e descarte",
+        "eliminar manutenção e reparo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 98,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual é a finalidade de um estudo de capacidade de carga turística?",
+      "opcoes": [
+        "Substituir o zoneamento de uma unidade",
+        "Maximizar visitantes sem considerar impactos",
+        "Estimar níveis de visitação compatíveis com conservação e qualidade da experiência",
+        "Definir quantos turistas cabem em um ônibus"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 99,
+      "tema": "Meio Ambiente",
+      "pergunta": "A conectividade hidrológica de uma bacia envolve",
+      "opcoes": [
+        "a distribuição de postes de energia",
+        "apenas a profundidade dos oceanos",
+        "o tráfego de veículos sobre pontes",
+        "as relações de fluxo de água entre áreas terrestres, cursos d’água e zonas úmidas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 100,
+      "tema": "Meio Ambiente",
+      "pergunta": "Qual consequência é associada à perda de polinizadores?",
+      "opcoes": [
+        "Aumento universal da produção agrícola",
+        "Transformação de todas as plantas em espécies autógamas",
+        "Eliminação da necessidade de sementes",
+        "Redução da reprodução de plantas dependentes de polinização animal"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

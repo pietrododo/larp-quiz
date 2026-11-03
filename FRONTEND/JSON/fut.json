@@ -1,7 +1,7 @@
 {
   "tema": "Futebol",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "1924"
       ],
       "resposta_correta": 1
+    },
+    {
+      "id": 51,
+      "tema": "Futebol",
+      "pergunta": "Um atacante está em posição de impedimento no momento do passe, mas não interfere no lance e não disputa a bola. Pela regra, o que ocorre?",
+      "opcoes": [
+        "O árbitro deve marcar impedimento pela posição isolada",
+        "O jogo termina por infração técnica",
+        "A equipe recebe automaticamente um pênalti",
+        "O impedimento não é punido se ele não participa ativamente da jogada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 52,
+      "tema": "Futebol",
+      "pergunta": "Em uma cobrança de tiro livre indireto, como o árbitro sinaliza que o gol só pode ser válido após toque de outro jogador?",
+      "opcoes": [
+        "Mantém um braço levantado até a bola tocar outro jogador ou sair de jogo",
+        "Levanta as duas bandeiras",
+        "Coloca a bola dentro da área",
+        "Apita duas vezes e aponta para o centro"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 53,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe pressiona alto, mas deixa espaço nas costas da defesa. Qual ajuste reduz esse risco sem abandonar necessariamente a pressão?",
+      "opcoes": [
+        "Impedir que o goleiro participe da construção",
+        "Coordenar a linha defensiva e a pressão para reduzir o espaço entre setores",
+        "Manter os zagueiros sempre dentro da própria pequena área",
+        "Retirar todos os meio-campistas"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 54,
+      "tema": "Futebol",
+      "pergunta": "Qual é a diferença tática mais comum entre marcação individual e marcação por zona?",
+      "opcoes": [
+        "A individual ocorre apenas no ataque; a zonal apenas em escanteios",
+        "A zonal proíbe a troca de posições",
+        "A individual dispensa comunicação",
+        "Na individual acompanha-se um adversário; na zonal protege-se uma área e seus espaços"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 55,
+      "tema": "Futebol",
+      "pergunta": "Durante uma disputa de pênaltis, um goleiro defende a cobrança e a bola volta ao campo sem tocar outro jogador. O cobrador pode completar o lance?",
+      "opcoes": [
+        "Sim, sempre que a defesa for parcial",
+        "Não, pois não pode tocar novamente na bola antes de outro jogador",
+        "Sim, apenas se usar o pé esquerdo",
+        "Não, porque toda defesa gera tiro de meta"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 56,
+      "tema": "Futebol",
+      "pergunta": "Em uma saída de bola apoiada, qual função um volante pode exercer para facilitar a progressão?",
+      "opcoes": [
+        "Atuar como árbitro auxiliar",
+        "Permanecer obrigatoriamente atrás da linha de fundo",
+        "Impedir os zagueiros de trocar passes",
+        "Oferecer linha de passe entre defesa e meio-campo e ajudar a superar a primeira pressão"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 57,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe sofre muitos contra-ataques após perder a posse. Qual conceito tático ajuda a reduzir essa vulnerabilidade?",
+      "opcoes": [
+        "Equilíbrio defensivo e estrutura de proteção atrás da bola",
+        "Concentrar todos os atletas na área adversária",
+        "Eliminar passes laterais",
+        "Aumentar a distância entre todos os jogadores"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 58,
+      "tema": "Futebol",
+      "pergunta": "Por que a amplitude ofensiva pode ser útil contra uma defesa compacta?",
+      "opcoes": [
+        "Porque obriga todos os atacantes a ocupar o mesmo corredor",
+        "Porque reduz a largura do campo",
+        "Porque alarga o bloco adversário e pode abrir espaços interiores",
+        "Porque impede cruzamentos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 59,
+      "tema": "Futebol",
+      "pergunta": "Em uma cobrança de escanteio curta, qual objetivo tático pode justificar a escolha?",
+      "opcoes": [
+        "Garantir que o gol valha dois pontos",
+        "Fazer o cronômetro voltar",
+        "Impedir que o goleiro use as mãos",
+        "Alterar o ângulo de ataque e provocar deslocamentos na marcação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 60,
+      "tema": "Futebol",
+      "pergunta": "Qual é a principal função do terceiro homem em uma combinação ofensiva?",
+      "opcoes": [
+        "Ser sempre o jogador mais próximo do goleiro",
+        "Executar obrigatoriamente o tiro de meta",
+        "Receber a bola após uma tabela ou passe de apoio para superar uma linha de pressão",
+        "Substituir o árbitro central"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 61,
+      "tema": "Futebol",
+      "pergunta": "O árbitro aplica vantagem após uma falta e a equipe beneficiada mantém a posse em situação promissora. O que ele faz?",
+      "opcoes": [
+        "Permite a continuidade e pode advertir o infrator na próxima interrupção, quando cabível",
+        "Concede automaticamente um gol",
+        "Retorna sempre ao local da falta",
+        "Encerra a partida"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 62,
+      "tema": "Futebol",
+      "pergunta": "Em uma equipe que utiliza linha defensiva alta, qual risco precisa ser administrado?",
+      "opcoes": [
+        "Impossibilidade de recuperar a bola no campo adversário",
+        "Excesso de proteção da própria área",
+        "Bolas longas nas costas da defesa e corridas em profundidade",
+        "Ausência de espaço para o adversário atacar"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 63,
+      "tema": "Futebol",
+      "pergunta": "Qual indicador mede a proporção de finalizações que resultam em gol?",
+      "opcoes": [
+        "Taxa de conversão de finalizações",
+        "Distância média de corrida",
+        "Número de laterais cobrados",
+        "Posse territorial absoluta"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 64,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe tem muita posse, mas cria poucas chances claras. Qual interpretação é mais adequada?",
+      "opcoes": [
+        "A equipe deve abandonar qualquer organização ofensiva",
+        "Toda troca de passes equivale a uma finalização",
+        "A posse de bola sempre determina o vencedor",
+        "Posse isolada não garante progressão, penetração nem qualidade das chances"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 65,
+      "tema": "Futebol",
+      "pergunta": "Qual é a finalidade de um passe vertical entre linhas?",
+      "opcoes": [
+        "Encontrar um companheiro atrás de uma linha de pressão adversária",
+        "Retirar todos os adversários da partida",
+        "Enviar a bola obrigatoriamente para a lateral",
+        "Atrasar o jogo sem alterar a estrutura"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 66,
+      "tema": "Futebol",
+      "pergunta": "Na regra do impedimento, a posição do jogador é avaliada em relação a qual momento?",
+      "opcoes": [
+        "Ao momento em que o atacante recebe a bola",
+        "Ao instante em que um companheiro toca ou joga a bola",
+        "Ao apito inicial da partida",
+        "Ao momento em que a bola cruza a linha de meio-campo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 67,
+      "tema": "Futebol",
+      "pergunta": "Um jogador recebe cartão amarelo por conduta antidesportiva e depois comete outra infração passível de advertência. Qual é a consequência usual?",
+      "opcoes": [
+        "Pênalti automático",
+        "Segundo cartão amarelo e, em seguida, cartão vermelho",
+        "Apenas uma advertência verbal",
+        "Substituição obrigatória sem expulsão"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 68,
+      "tema": "Futebol",
+      "pergunta": "Qual característica define um falso nove?",
+      "opcoes": [
+        "Atacante central que recua para criar superioridade e arrastar marcadores",
+        "Ponta que nunca participa da construção",
+        "Goleiro que atua fora da área durante toda a partida",
+        "Zagueiro que cobra todos os escanteios"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 69,
+      "tema": "Futebol",
+      "pergunta": "Por que a cobertura defensiva é importante quando um lateral avança?",
+      "opcoes": [
+        "Ela transforma o lateral em goleiro",
+        "Outro defensor protege o espaço deixado e mantém equilíbrio da linha",
+        "Ela obriga o time a abandonar o meio-campo",
+        "Ela impede qualquer passe para trás"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 70,
+      "tema": "Futebol",
+      "pergunta": "Qual situação caracteriza uma transição defensiva?",
+      "opcoes": [
+        "A cobrança de uma falta antes do jogo",
+        "O intervalo entre temporadas",
+        "A entrada dos times em campo",
+        "O instante em que a equipe perde a posse e precisa reorganizar-se para defender"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 71,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe utiliza bloco médio em vez de pressão constante. Qual objetivo pode estar por trás dessa escolha?",
+      "opcoes": [
+        "Deixar o campo inteiro sem cobertura",
+        "Manter todos os jogadores sobre a linha de gol",
+        "Controlar espaços e induzir o adversário a zonas de pressão",
+        "Impedir qualquer recuperação da bola"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 72,
+      "tema": "Futebol",
+      "pergunta": "Na cobrança de um tiro de meta, quando a bola entra em jogo?",
+      "opcoes": [
+        "Quando é chutada e se move claramente",
+        "Somente quando sai da área penal",
+        "Quando toca no árbitro",
+        "Quando um atacante a recebe fora do campo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 73,
+      "tema": "Futebol",
+      "pergunta": "Qual é a principal característica de uma defesa em losango no meio-campo?",
+      "opcoes": [
+        "Quatro jogadores alinhados exclusivamente na linha de fundo",
+        "Um volante mais recuado e jogadores posicionados em diferentes alturas centrais",
+        "Todos os atletas na mesma faixa horizontal",
+        "Ausência de cobertura pelos lados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 74,
+      "tema": "Futebol",
+      "pergunta": "Ao analisar desempenho, por que se deve combinar dados físicos, técnicos e contextuais?",
+      "opcoes": [
+        "Porque o contexto não altera decisões táticas",
+        "Porque nenhum indicador isolado explica integralmente a atuação",
+        "Porque estatísticas eliminam a observação do jogo",
+        "Porque dados técnicos não variam com o adversário"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 75,
+      "tema": "Futebol",
+      "pergunta": "Qual é o propósito de uma tabela de classificação por pontos corridos?",
+      "opcoes": [
+        "Substituir todos os critérios de desempate por sorteio",
+        "Ordenar equipes conforme a pontuação obtida ao longo de várias rodadas",
+        "Contar apenas gols de cabeça",
+        "Definir o campeão por uma única cobrança"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 76,
+      "tema": "Futebol",
+      "pergunta": "Em uma falta direta, a bola entra diretamente no gol adversário sem tocar em ninguém. Qual decisão é correta?",
+      "opcoes": [
+        "Conceder o gol",
+        "Repetir a cobrança sempre",
+        "Marcar tiro de meta em qualquer situação",
+        "Conceder escanteio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 77,
+      "tema": "Futebol",
+      "pergunta": "Qual é o papel do goleiro-linha no futsal?",
+      "opcoes": [
+        "Substituir o árbitro em lances de mão",
+        "Atuar como jogador de linha adicional para criar superioridade ofensiva, respeitando as regras",
+        "Garantir que o time jogue sem goleiro",
+        "Impedir que o adversário faça substituições"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 78,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe baixa o ritmo quando está em vantagem e conserva a posse com segurança. Qual princípio está sendo priorizado?",
+      "opcoes": [
+        "Gestão do jogo e redução de riscos",
+        "Finalização de qualquer distância",
+        "Marcação individual em toda a quadra",
+        "Aumento deliberado de transições"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 79,
+      "tema": "Futebol",
+      "pergunta": "O que caracteriza uma assistência no registro estatístico mais comum?",
+      "opcoes": [
+        "Qualquer passe feito durante a partida",
+        "Passe ou ação que antecede diretamente um gol, conforme o critério adotado",
+        "Somente um cruzamento de escanteio",
+        "Toda recuperação de bola no campo defensivo"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 80,
+      "tema": "Futebol",
+      "pergunta": "Por que o campo de jogo é dividido em corredores e setores na análise tática?",
+      "opcoes": [
+        "Para descrever ocupação espacial, circulação e relações entre jogadores",
+        "Para alterar as dimensões oficiais",
+        "Para substituir as regras de impedimento",
+        "Para definir quantos gols cada setor vale"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 81,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe atrai a pressão para um lado e rapidamente muda o jogo para o lado oposto. Qual princípio utiliza?",
+      "opcoes": [
+        "Marcação individual do próprio goleiro",
+        "Retenção sem progressão",
+        "Compactação exclusiva junto à bola",
+        "Circulação e inversão de corredor para explorar espaço livre"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 82,
+      "tema": "Futebol",
+      "pergunta": "No futebol, a função principal do árbitro assistente é",
+      "opcoes": [
+        "cronometrar o tempo de posse individual",
+        "substituir o quarto árbitro em todas as partidas",
+        "decidir sozinho todos os cartões",
+        "auxiliar na aplicação das regras, inclusive em impedimentos e saídas de bola"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 83,
+      "tema": "Futebol",
+      "pergunta": "Qual consequência pode ocorrer quando a equipe defende com linhas muito distantes?",
+      "opcoes": [
+        "O campo fica menor para o adversário",
+        "O adversário encontra espaço entre os setores e progride com mais facilidade",
+        "O impedimento deixa de existir",
+        "A equipe ganha automaticamente superioridade numérica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 84,
+      "tema": "Futebol",
+      "pergunta": "Qual é a principal função de uma pressão pós-perda bem coordenada?",
+      "opcoes": [
+        "Recuar todos os jogadores para a própria área",
+        "Evitar que a equipe volte a atacar",
+        "Interromper a partida sem falta",
+        "Tentar recuperar a bola rapidamente ou impedir a saída limpa do adversário"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe usa um pivô para receber de costas e proteger a bola. Qual benefício tático isso pode gerar?",
+      "opcoes": [
+        "Permitir aproximações e apoios enquanto a equipe avança",
+        "Impedir qualquer passe de primeira",
+        "Eliminar a necessidade de movimentação",
+        "Obrigar o goleiro a sair do campo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Futebol",
+      "pergunta": "Por que a leitura de jogo é importante para um meio-campista?",
+      "opcoes": [
+        "Dispensa domínio técnico",
+        "Garante que todas as jogadas terminem em gol",
+        "Ajuda a antecipar espaços, orientar o corpo e escolher ações sob pressão",
+        "Permite ignorar os companheiros"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 87,
+      "tema": "Futebol",
+      "pergunta": "Quando uma equipe realiza uma linha de impedimento, o que precisa acontecer coletivamente?",
+      "opcoes": [
+        "O goleiro abandona obrigatoriamente a área",
+        "Os defensores avançam de forma coordenada para reduzir o espaço válido aos atacantes",
+        "Cada defensor recua em direção diferente",
+        "Os atacantes ficam impedidos em qualquer posição"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 88,
+      "tema": "Futebol",
+      "pergunta": "Qual é a função de um volante na proteção da entrada da área?",
+      "opcoes": [
+        "Fechar linhas de passe e disputar segundas bolas à frente da defesa",
+        "Cobrar todos os arremessos laterais",
+        "Impedir os zagueiros de orientar a linha",
+        "Atuar exclusivamente como ponta"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 89,
+      "tema": "Futebol",
+      "pergunta": "Em análise de xG (gols esperados), o valor estimado de uma finalização representa",
+      "opcoes": [
+        "o número obrigatório de gols da equipe",
+        "a quantidade de gols já marcados pelo jogador",
+        "a probabilidade estimada de aquela chance resultar em gol, conforme características do lance",
+        "a distância exata que a bola percorreu"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 90,
+      "tema": "Futebol",
+      "pergunta": "Qual é um possível efeito de uma expulsão em uma equipe?",
+      "opcoes": [
+        "Permitir a entrada ilimitada de substitutos",
+        "Anular automaticamente o placar",
+        "Exigir reorganização tática para compensar a inferioridade numérica",
+        "Encerrar o jogo sem avaliação do árbitro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 91,
+      "tema": "Futebol",
+      "pergunta": "Por que uma equipe pode variar entre saída curta e jogo direto?",
+      "opcoes": [
+        "Porque as regras exigem alternância a cada posse",
+        "Para adaptar a progressão às pressões, aos espaços e às características dos jogadores",
+        "Porque passes curtos são sempre proibidos",
+        "Para impedir que o goleiro toque na bola"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 92,
+      "tema": "Futebol",
+      "pergunta": "O que significa atacar o espaço nas costas da defesa?",
+      "opcoes": [
+        "Ficar parado ao lado do árbitro",
+        "Manter a bola apenas na lateral",
+        "Recuar até a própria área penal",
+        "Realizar movimentação em profundidade para receber atrás da última linha adversária"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 93,
+      "tema": "Futebol",
+      "pergunta": "Em um sistema com três zagueiros, qual vantagem potencial pode surgir na construção?",
+      "opcoes": [
+        "Um defensor pode conduzir ou avançar enquanto os outros oferecem cobertura",
+        "A equipe fica dispensada de marcar os lados",
+        "Todos os atacantes precisam jogar como zagueiros",
+        "A largura ofensiva deixa de ser necessária"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 94,
+      "tema": "Futebol",
+      "pergunta": "Qual é a função do quarto árbitro em uma partida oficial?",
+      "opcoes": [
+        "Validar gols sem consultar o árbitro principal",
+        "Auxiliar na administração da partida, substituições e comunicação com a equipe de arbitragem",
+        "Substituir o VAR em todas as decisões",
+        "Escolher a formação tática dos times"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 95,
+      "tema": "Futebol",
+      "pergunta": "Por que uma equipe pode fazer falta tática no meio-campo?",
+      "opcoes": [
+        "Para receber um gol de vantagem",
+        "Para reiniciar a partida com escanteio",
+        "Para interromper uma transição perigosa, assumindo o risco disciplinar da infração",
+        "Para alterar o tamanho do campo"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 96,
+      "tema": "Futebol",
+      "pergunta": "Qual princípio está relacionado à ocupação de diferentes alturas e larguras no ataque?",
+      "opcoes": [
+        "Estrutura de apoio e criação de linhas de passe",
+        "Bloqueio obrigatório do goleiro",
+        "Ausência de jogadores entre linhas",
+        "Compactação defensiva extrema"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 97,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe sofre gols em bolas paradas apesar de ter jogadores altos. O que isso sugere?",
+      "opcoes": [
+        "A altura garante defesa perfeita",
+        "Altura não substitui organização, marcação, leitura e coordenação",
+        "Somente o goleiro pode defender escanteios",
+        "Bolas paradas não dependem de posicionamento"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 98,
+      "tema": "Futebol",
+      "pergunta": "Por que o treinador analisa o comportamento do adversário antes de escolher a pressão?",
+      "opcoes": [
+        "Para alterar as dimensões do campo",
+        "Para definir o resultado antecipadamente",
+        "Para identificar padrões de saída, jogadores-chave e espaços vulneráveis",
+        "Para escolher a cor das chuteiras"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 99,
+      "tema": "Futebol",
+      "pergunta": "Uma equipe atrai o adversário para pressionar no centro e então utiliza um passe diagonal para o lateral livre. Qual princípio está sendo explorado?",
+      "opcoes": [
+        "Criar e encontrar o homem livre por atração e mudança de corredor",
+        "Reduzir deliberadamente as opções de passe",
+        "Evitar qualquer progressão pelo lado",
+        "Manter todos os jogadores no mesmo setor"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 100,
+      "tema": "Futebol",
+      "pergunta": "Em uma cobrança de falta defensiva próxima à própria área, por que a equipe costuma organizar uma barreira?",
+      "opcoes": [
+        "Para impedir que o goleiro se movimente",
+        "Para alterar a distância regulamentar do campo",
+        "Para deixar todos os atacantes em posição de impedimento",
+        "Para reduzir a área de passagem direta da bola em direção ao gol"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

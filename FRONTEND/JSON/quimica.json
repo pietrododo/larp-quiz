@@ -1,11 +1,11 @@
 {
-  "tema": "Curso Técnico em Química",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "tema": "Química",
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a menor unidade de um elemento químico que mantém suas propriedades químicas?",
       "opcoes": [
         "Molécula",
@@ -17,7 +17,7 @@
     },
     {
       "id": 2,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Quais são as partículas que formam o núcleo de um átomo?",
       "opcoes": [
         "Elétrons e prótons",
@@ -29,7 +29,7 @@
     },
     {
       "id": 3,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a carga elétrica de um elétron?",
       "opcoes": [
         "Negativa",
@@ -41,7 +41,7 @@
     },
     {
       "id": 4,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O número atômico de um elemento corresponde à quantidade de:",
       "opcoes": [
         "Nêutrons no núcleo",
@@ -53,7 +53,7 @@
     },
     {
       "id": 5,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que representa o número de massa de um átomo?",
       "opcoes": [
         "A quantidade de elétrons da camada de valência",
@@ -65,7 +65,7 @@
     },
     {
       "id": 6,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Na tabela periódica, os elementos de uma mesma família (grupo) geralmente apresentam:",
       "opcoes": [
         "O mesmo número de nêutrons",
@@ -77,7 +77,7 @@
     },
     {
       "id": 7,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é o símbolo químico do sódio?",
       "opcoes": [
         "Na",
@@ -89,7 +89,7 @@
     },
     {
       "id": 8,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual elemento químico tem o símbolo Fe?",
       "opcoes": [
         "Flúor",
@@ -101,7 +101,7 @@
     },
     {
       "id": 9,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual família da tabela periódica reúne os gases nobres?",
       "opcoes": [
         "Grupo 1",
@@ -113,7 +113,7 @@
     },
     {
       "id": 10,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é uma característica comum dos metais?",
       "opcoes": [
         "São sempre gases à temperatura ambiente",
@@ -125,7 +125,7 @@
     },
     {
       "id": 11,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é uma ligação iônica?",
       "opcoes": [
         "A atração eletrostática entre íons de cargas opostas",
@@ -137,7 +137,7 @@
     },
     {
       "id": 12,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Em uma ligação covalente, os átomos geralmente:",
       "opcoes": [
         "Transferem todos os seus prótons",
@@ -149,7 +149,7 @@
     },
     {
       "id": 13,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a fórmula química da água?",
       "opcoes": [
         "CO₂",
@@ -161,7 +161,7 @@
     },
     {
       "id": 14,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a fórmula do gás carbônico?",
       "opcoes": [
         "CO",
@@ -173,7 +173,7 @@
     },
     {
       "id": 15,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual substância é conhecida popularmente como sal de cozinha?",
       "opcoes": [
         "Cloreto de sódio (NaCl)",
@@ -185,7 +185,7 @@
     },
     {
       "id": 16,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é uma substância pura?",
       "opcoes": [
         "Um material que sempre é líquido",
@@ -197,7 +197,7 @@
     },
     {
       "id": 17,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual alternativa apresenta uma mistura homogênea?",
       "opcoes": [
         "Água e óleo",
@@ -209,7 +209,7 @@
     },
     {
       "id": 18,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual método pode ser usado para separar areia da água?",
       "opcoes": [
         "Destilação fracionada",
@@ -221,7 +221,7 @@
     },
     {
       "id": 19,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual método é adequado para separar líquidos miscíveis com diferentes temperaturas de ebulição?",
       "opcoes": [
         "Destilação fracionada",
@@ -233,7 +233,7 @@
     },
     {
       "id": 20,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é uma solução química?",
       "opcoes": [
         "Uma substância sempre formada por dois gases",
@@ -245,7 +245,7 @@
     },
     {
       "id": 21,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Em uma solução de água com açúcar, qual componente atua como solvente?",
       "opcoes": [
         "Açúcar",
@@ -257,7 +257,7 @@
     },
     {
       "id": 22,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que indica a concentração comum de uma solução, expressa em g/L?",
       "opcoes": [
         "A temperatura de congelamento",
@@ -269,7 +269,7 @@
     },
     {
       "id": 23,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que significa dizer que uma solução está saturada, em determinada temperatura?",
       "opcoes": [
         "Ela contém a quantidade máxima de soluto que consegue dissolver nessas condições",
@@ -281,7 +281,7 @@
     },
     {
       "id": 24,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é pH?",
       "opcoes": [
         "Uma medida direta da massa de uma solução",
@@ -293,7 +293,7 @@
     },
     {
       "id": 25,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Em uma escala de pH usual a 25 °C, uma solução com pH 3 é considerada:",
       "opcoes": [
         "Neutra",
@@ -305,7 +305,7 @@
     },
     {
       "id": 26,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual substância é classificada como uma base de Arrhenius?",
       "opcoes": [
         "HCl",
@@ -317,7 +317,7 @@
     },
     {
       "id": 27,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Em uma reação de neutralização entre um ácido e uma base, os produtos geralmente incluem:",
       "opcoes": [
         "Sal e água",
@@ -329,7 +329,7 @@
     },
     {
       "id": 28,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é uma reação química?",
       "opcoes": [
         "Uma mudança que altera apenas o formato de um material",
@@ -341,7 +341,7 @@
     },
     {
       "id": 29,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Na equação química, o que os coeficientes estequiométricos indicam?",
       "opcoes": [
         "A cor dos produtos",
@@ -353,7 +353,7 @@
     },
     {
       "id": 30,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Por que uma equação química deve ser balanceada?",
       "opcoes": [
         "Para que todos os coeficientes sejam iguais a um",
@@ -365,7 +365,7 @@
     },
     {
       "id": 31,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a unidade do Sistema Internacional para quantidade de matéria?",
       "opcoes": [
         "Mol",
@@ -377,7 +377,7 @@
     },
     {
       "id": 32,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é aproximadamente a quantidade de partículas correspondente a 1 mol?",
       "opcoes": [
         "3,00 × 10⁸",
@@ -389,7 +389,7 @@
     },
     {
       "id": 33,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é massa molar?",
       "opcoes": [
         "O volume ocupado por um gás",
@@ -401,7 +401,7 @@
     },
     {
       "id": 34,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual grandeza é calculada pela relação massa dividida pelo volume?",
       "opcoes": [
         "Pressão",
@@ -413,7 +413,7 @@
     },
     {
       "id": 35,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a unidade de temperatura do Sistema Internacional?",
       "opcoes": [
         "Kelvin",
@@ -425,7 +425,7 @@
     },
     {
       "id": 36,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que acontece com a maioria dos materiais quando é aquecida, mantendo-se as demais condições?",
       "opcoes": [
         "Sua massa sempre dobra",
@@ -437,7 +437,7 @@
     },
     {
       "id": 37,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual equipamento é usado para medir a massa de uma amostra em laboratório?",
       "opcoes": [
         "Proveta",
@@ -449,7 +449,7 @@
     },
     {
       "id": 38,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual vidraria é especialmente indicada para medir um volume fixo com alta precisão na preparação de soluções?",
       "opcoes": [
         "Béquer",
@@ -461,7 +461,7 @@
     },
     {
       "id": 39,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual equipamento permite adicionar um volume controlado de solução durante uma titulação?",
       "opcoes": [
         "Bureta",
@@ -473,7 +473,7 @@
     },
     {
       "id": 40,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a finalidade de uma capela de exaustão em um laboratório químico?",
       "opcoes": [
         "Aquecer todas as amostras uniformemente",
@@ -485,7 +485,7 @@
     },
     {
       "id": 41,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual atitude é adequada ao trabalhar em um laboratório de química?",
       "opcoes": [
         "Provar pequenas quantidades para identificar substâncias",
@@ -497,7 +497,7 @@
     },
     {
       "id": 42,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que deve ser feito ao ocorrer um derramamento de produto químico no laboratório?",
       "opcoes": [
         "Limpar imediatamente com as mãos desprotegidas",
@@ -509,7 +509,7 @@
     },
     {
       "id": 43,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Por que os reagentes químicos devem estar identificados?",
       "opcoes": [
         "Para reconhecer seu conteúdo, perigos e cuidados de manuseio",
@@ -521,7 +521,7 @@
     },
     {
       "id": 44,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual grupo funcional caracteriza os álcoois na química orgânica?",
       "opcoes": [
         "Carbonila",
@@ -533,7 +533,7 @@
     },
     {
       "id": 45,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é a fórmula geral dos alcanos de cadeia aberta e não cíclica?",
       "opcoes": [
         "CₙH₂ₙ",
@@ -545,7 +545,7 @@
     },
     {
       "id": 46,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual elemento está presente em todas as moléculas orgânicas?",
       "opcoes": [
         "Sódio",
@@ -557,7 +557,7 @@
     },
     {
       "id": 47,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é um polímero?",
       "opcoes": [
         "Uma molécula ou material formado pela repetição de unidades menores chamadas monômeros",
@@ -569,7 +569,7 @@
     },
     {
       "id": 48,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual é um exemplo de aplicação industrial da química?",
       "opcoes": [
         "Apenas a fabricação de objetos de madeira",
@@ -581,7 +581,7 @@
     },
     {
       "id": 49,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "O que é tratamento de efluentes?",
       "opcoes": [
         "A mistura de resíduos industriais com água potável",
@@ -593,7 +593,7 @@
     },
     {
       "id": 50,
-      "tema": "Curso Técnico em Química",
+      "tema": "Química",
       "pergunta": "Qual prática contribui para a gestão responsável de resíduos químicos?",
       "opcoes": [
         "Descartar todos os resíduos na pia",
@@ -602,6 +602,606 @@
         "Deixar recipientes sem rótulo para facilitar o acesso"
       ],
       "resposta_correta": 2
+    },
+    {
+      "id": 51,
+      "tema": "Química",
+      "pergunta": "Uma solução apresenta concentração de 0,5 mol/L e volume de 2 L. Quantos mols de soluto ela contém?",
+      "opcoes": [
+        "4,0 mol",
+        "2,5 mol",
+        "1,0 mol",
+        "0,25 mol"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 52,
+      "tema": "Química",
+      "pergunta": "Ao diluir uma solução sem perda de soluto, qual relação permanece válida?",
+      "opcoes": [
+        "O número de mols de soluto antes e depois da diluição é o mesmo",
+        "A massa do solvente permanece sempre igual",
+        "O volume final é menor que o inicial",
+        "A concentração aumenta obrigatoriamente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 53,
+      "tema": "Química",
+      "pergunta": "Em uma reação balanceada, os coeficientes estequiométricos representam",
+      "opcoes": [
+        "massas iguais de todas as substâncias",
+        "proporções molares entre reagentes e produtos",
+        "volumes idênticos em qualquer estado físico",
+        "números de átomos que podem ser alterados"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 54,
+      "tema": "Química",
+      "pergunta": "Qual é o número de oxidação do enxofre no íon sulfato SO₄²⁻?",
+      "opcoes": [
+        "+2",
+        "+6",
+        "-2",
+        "+4"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 55,
+      "tema": "Química",
+      "pergunta": "Uma reação redox ocorre quando há",
+      "opcoes": [
+        "apenas mudança de estado físico",
+        "formação exclusiva de precipitado sem troca eletrônica",
+        "transferência de elétrons e alteração de números de oxidação",
+        "conservação obrigatória dos estados de oxidação"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 56,
+      "tema": "Química",
+      "pergunta": "Por que um catalisador acelera uma reação?",
+      "opcoes": [
+        "Altera a constante de equilíbrio de qualquer reação",
+        "É consumido integralmente como reagente",
+        "Aumenta a energia dos produtos permanentemente",
+        "Oferece um caminho reacional com menor energia de ativação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 57,
+      "tema": "Química",
+      "pergunta": "Em equilíbrio químico dinâmico, é correto afirmar que",
+      "opcoes": [
+        "todos os reagentes são consumidos",
+        "as concentrações de reagentes e produtos precisam ser iguais",
+        "as velocidades das reações direta e inversa são iguais",
+        "a reação para completamente"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 58,
+      "tema": "Química",
+      "pergunta": "Pelo princípio de Le Chatelier, aumentar a concentração de um reagente tende a",
+      "opcoes": [
+        "deslocar o equilíbrio no sentido de consumi-lo",
+        "eliminar obrigatoriamente o produto",
+        "alterar o valor da constante de equilíbrio pela concentração",
+        "interromper as reações direta e inversa"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 59,
+      "tema": "Química",
+      "pergunta": "Uma solução tampão resiste a mudanças de pH porque contém",
+      "opcoes": [
+        "sal insolúvel sem equilíbrio",
+        "um par ácido fraco/base conjugada ou base fraca/ácido conjugado",
+        "um ácido forte isolado",
+        "somente água destilada"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 60,
+      "tema": "Química",
+      "pergunta": "Em uma titulação ácido-base, o ponto de equivalência ocorre quando",
+      "opcoes": [
+        "todo o solvente evapora",
+        "as quantidades estequiométricas de ácido e base reagiram",
+        "o indicador muda de cor em qualquer condição",
+        "o pH é sempre exatamente 7"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 61,
+      "tema": "Química",
+      "pergunta": "Qual técnica é mais apropriada para separar líquidos miscíveis com pontos de ebulição diferentes?",
+      "opcoes": [
+        "Decantação de sólidos",
+        "Destilação fracionada",
+        "Imantação",
+        "Filtração simples"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 62,
+      "tema": "Química",
+      "pergunta": "A cromatografia separa componentes principalmente por diferenças de",
+      "opcoes": [
+        "interação com fases móvel e estacionária",
+        "massa nuclear",
+        "número de prótons",
+        "temperatura de fusão do recipiente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 63,
+      "tema": "Química",
+      "pergunta": "Em laboratório, por que se deve adicionar ácido concentrado à água lentamente, e não o contrário?",
+      "opcoes": [
+        "Porque o ácido deixa de reagir quando entra em contato com água",
+        "Porque a mistura precisa permanecer congelada",
+        "A diluição é exotérmica e a adição gradual reduz risco de aquecimento e respingos",
+        "Porque a água é sempre mais densa que qualquer ácido"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 64,
+      "tema": "Química",
+      "pergunta": "Uma amostra apresenta pH 3 e outra pH 5. A primeira tem concentração de H⁺",
+      "opcoes": [
+        "10 vezes menor",
+        "100 vezes menor",
+        "100 vezes maior",
+        "2 vezes maior"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 65,
+      "tema": "Química",
+      "pergunta": "Qual tendência periódica geralmente ocorre ao avançar da esquerda para a direita em um período?",
+      "opcoes": [
+        "Aumento da eletronegatividade, em termos gerais",
+        "Aumento do raio atômico em todos os elementos",
+        "Redução do número atômico",
+        "Eliminação dos elétrons de valência"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 66,
+      "tema": "Química",
+      "pergunta": "Elementos do mesmo grupo da tabela periódica tendem a apresentar propriedades químicas semelhantes porque",
+      "opcoes": [
+        "têm sempre a mesma massa atômica",
+        "possuem configurações eletrônicas de valência semelhantes",
+        "apresentam idêntico número de camadas eletrônicas",
+        "possuem igual número de nêutrons"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 67,
+      "tema": "Química",
+      "pergunta": "Qual ligação predomina em um composto formado por metal e ametal com grande diferença de eletronegatividade?",
+      "opcoes": [
+        "Ligação iônica",
+        "Ligação de hidrogênio como ligação intramolecular principal",
+        "Ligação metálica pura",
+        "Ligação covalente apolar"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 68,
+      "tema": "Química",
+      "pergunta": "A geometria molecular da água é angular porque",
+      "opcoes": [
+        "o oxigênio possui dois pares de elétrons não ligantes que influenciam a forma",
+        "a molécula é linear por simetria",
+        "o hidrogênio possui quatro ligações",
+        "não existem pares de elétrons no oxigênio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 69,
+      "tema": "Química",
+      "pergunta": "Por que o dióxido de carbono é uma molécula apolar apesar das ligações C=O serem polares?",
+      "opcoes": [
+        "Porque a molécula possui carga total positiva",
+        "Porque as ligações são iônicas",
+        "Porque o carbono não atrai elétrons",
+        "Porque a geometria linear simétrica cancela os dipolos das ligações"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 70,
+      "tema": "Química",
+      "pergunta": "Em uma reação exotérmica, o sistema",
+      "opcoes": [
+        "aumenta a energia química dos produtos em relação aos reagentes em toda condição",
+        "absorve sempre calor do ambiente",
+        "libera energia para o ambiente",
+        "não apresenta variação de entalpia"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 71,
+      "tema": "Química",
+      "pergunta": "A lei de conservação da massa em uma reação química exige que",
+      "opcoes": [
+        "a quantidade total de cada tipo de átomo seja conservada",
+        "a massa de cada reagente seja igual à de cada produto individual",
+        "o número de moléculas permaneça igual",
+        "os coeficientes não possam ser fracionários"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 72,
+      "tema": "Química",
+      "pergunta": "Ao calcular o reagente limitante, deve-se comparar",
+      "opcoes": [
+        "somente as massas molares dos produtos",
+        "o volume do recipiente sem considerar concentração",
+        "a cor dos reagentes",
+        "as quantidades disponíveis com as proporções da equação balanceada"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 73,
+      "tema": "Química",
+      "pergunta": "Uma mistura homogênea apresenta",
+      "opcoes": [
+        "apenas substâncias puras",
+        "duas ou mais fases necessariamente",
+        "componentes sempre sólidos",
+        "uma única fase visível e composição uniforme em escala macroscópica"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 74,
+      "tema": "Química",
+      "pergunta": "A pressão de vapor de um líquido aumenta quando",
+      "opcoes": [
+        "o líquido é agitado sem variar a temperatura",
+        "a temperatura aumenta",
+        "o recipiente é mais pesado",
+        "a temperatura diminui até congelar"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 75,
+      "tema": "Química",
+      "pergunta": "Por que a água apresenta ponto de ebulição relativamente elevado para sua massa molar?",
+      "opcoes": [
+        "Porque cada molécula contém metais",
+        "Porque não forma interações intermoleculares",
+        "Porque suas ligações covalentes são iônicas",
+        "Devido às ligações de hidrogênio entre as moléculas"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 76,
+      "tema": "Química",
+      "pergunta": "Em uma pilha eletroquímica espontânea, a oxidação ocorre",
+      "opcoes": [
+        "no cátodo",
+        "no eletrólito apenas",
+        "na ponte salina exclusivamente",
+        "no ânodo"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 77,
+      "tema": "Química",
+      "pergunta": "Em uma célula eletrolítica, uma fonte externa de energia é utilizada para",
+      "opcoes": [
+        "converter elétrons em nêutrons",
+        "diminuir o número de prótons dos átomos",
+        "impedir qualquer transferência eletrônica",
+        "forçar uma reação não espontânea"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 78,
+      "tema": "Química",
+      "pergunta": "A ponte salina em uma pilha tem a função de",
+      "opcoes": [
+        "aumentar a temperatura dos eletrodos",
+        "transportar elétrons diretamente entre os eletrodos",
+        "permitir migração de íons e manter a neutralidade elétrica dos compartimentos",
+        "impedir a reação redox"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 79,
+      "tema": "Química",
+      "pergunta": "Qual é a relação entre mol e constante de Avogadro?",
+      "opcoes": [
+        "O mol é uma unidade exclusiva de volume",
+        "A constante mede a massa em gramas",
+        "Um mol contém sempre 100 entidades",
+        "Um mol contém aproximadamente 6,02 × 10²³ entidades"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 80,
+      "tema": "Química",
+      "pergunta": "Uma substância pura apresenta ponto de fusão constante sob pressão fixa. Essa propriedade pode ajudar a",
+      "opcoes": [
+        "identificar qualquer mistura sem análise",
+        "medir o pH sem solução",
+        "avaliar identidade e pureza da amostra",
+        "determinar diretamente o número de prótons"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 81,
+      "tema": "Química",
+      "pergunta": "Em espectroscopia, a absorção de radiação por uma substância depende",
+      "opcoes": [
+        "da massa do laboratório",
+        "dos níveis de energia disponíveis e das transições permitidas",
+        "apenas da cor do recipiente",
+        "exclusivamente da pressão atmosférica"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 82,
+      "tema": "Química",
+      "pergunta": "A lei dos gases ideais é expressa por",
+      "opcoes": [
+        "E = h / T",
+        "P = m × c²",
+        "V = I × R",
+        "PV = nRT"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 83,
+      "tema": "Química",
+      "pergunta": "Se a temperatura absoluta de um gás ideal dobra sob volume constante e quantidade fixa, a pressão",
+      "opcoes": [
+        "permanece sempre zero",
+        "cai pela metade",
+        "quadruplica necessariamente",
+        "dobra"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 84,
+      "tema": "Química",
+      "pergunta": "A solubilidade de um gás em um líquido geralmente aumenta quando",
+      "opcoes": [
+        "o líquido deixa de interagir com o soluto",
+        "a temperatura aumenta em qualquer gás",
+        "a pressão parcial do gás aumenta, a temperatura mantida",
+        "a pressão diminui"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 85,
+      "tema": "Química",
+      "pergunta": "O princípio ativo de um antiácido atua principalmente por",
+      "opcoes": [
+        "neutralização de parte do ácido gástrico",
+        "precipitação de todo o conteúdo estomacal",
+        "redução do número de átomos de hidrogênio no corpo",
+        "oxidação completa de proteínas"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Química",
+      "pergunta": "Em química orgânica, um carbono saturado apresenta",
+      "opcoes": [
+        "quatro ligações duplas",
+        "obrigatoriamente uma ligação tripla",
+        "apenas ligações simples com outros átomos",
+        "ausência de ligações covalentes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 87,
+      "tema": "Química",
+      "pergunta": "Isômeros constitucionais possuem",
+      "opcoes": [
+        "diferentes fórmulas moleculares e conectividade idêntica",
+        "o mesmo nome IUPAC",
+        "sempre propriedades físicas idênticas",
+        "a mesma fórmula molecular, mas conectividade diferente entre átomos"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 88,
+      "tema": "Química",
+      "pergunta": "A função orgânica álcool é identificada pela presença de",
+      "opcoes": [
+        "grupo carbonila entre dois carbonos obrigatoriamente",
+        "grupo carboxila",
+        "halogênio ligado a anel aromático",
+        "grupo hidroxila ligado a carbono saturado"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Química",
+      "pergunta": "Um éster pode ser formado, em reação comum, por",
+      "opcoes": [
+        "água e oxigênio sem outros reagentes",
+        "sal inorgânico e metal puro",
+        "alcano e gás nobre",
+        "ácido carboxílico e álcool"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 90,
+      "tema": "Química",
+      "pergunta": "Por que a ventilação de capela é importante em procedimentos com vapores perigosos?",
+      "opcoes": [
+        "Porque reduz a exposição ao remover contaminantes do ar da zona de trabalho",
+        "Porque esteriliza todos os materiais",
+        "Porque neutraliza substâncias químicas no recipiente",
+        "Porque substitui o uso de EPI em qualquer situação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 91,
+      "tema": "Química",
+      "pergunta": "A ficha de dados de segurança informa",
+      "opcoes": [
+        "a nota obtida em uma análise",
+        "perigos, manuseio, armazenamento, primeiros socorros e medidas de controle",
+        "somente o fabricante do equipamento",
+        "apenas o preço comercial do produto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 92,
+      "tema": "Química",
+      "pergunta": "O que significa uma solução 1 mol/L?",
+      "opcoes": [
+        "Possui pH igual a 1",
+        "Contém 1 mol de solvente por litro",
+        "Contém 1 mol de soluto por litro de solução",
+        "Contém 1 g de soluto por litro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 93,
+      "tema": "Química",
+      "pergunta": "Em análise gravimétrica, a quantificação ocorre principalmente por",
+      "opcoes": [
+        "contagem visual de gotas",
+        "determinação do ponto de ebulição do solvente",
+        "medida exclusiva da cor da solução",
+        "medida de massa de um composto relacionado ao analito"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 94,
+      "tema": "Química",
+      "pergunta": "Uma reação de precipitação ocorre quando",
+      "opcoes": [
+        "a solução se torna sempre gasosa",
+        "a temperatura permanece constante",
+        "todos os reagentes evaporam",
+        "íons em solução formam um produto pouco solúvel que se separa como sólido"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 95,
+      "tema": "Química",
+      "pergunta": "Por que o balanceamento de equações químicas não pode alterar os índices das fórmulas?",
+      "opcoes": [
+        "Porque os índices definem a identidade das substâncias; ajustam-se apenas os coeficientes",
+        "Porque os coeficientes indicam o número atômico",
+        "Porque os elementos podem ser transformados em outros por balanceamento",
+        "Porque os índices representam o volume do recipiente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 96,
+      "tema": "Química",
+      "pergunta": "A entalpia de reação pode ser estimada por energias de ligação considerando",
+      "opcoes": [
+        "a cor dos reagentes",
+        "energia necessária para romper ligações menos energia liberada ao formar novas ligações",
+        "a pressão de vapor do recipiente",
+        "apenas o número de moléculas no produto"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 97,
+      "tema": "Química",
+      "pergunta": "Um indicador ácido-base muda de cor em determinada faixa de pH porque",
+      "opcoes": [
+        "suas formas protonada e desprotonada possuem estruturas e absorções diferentes",
+        "o indicador não interage com H⁺",
+        "a cor depende apenas da iluminação externa",
+        "ele se transforma em metal"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 98,
+      "tema": "Química",
+      "pergunta": "A água dura contém principalmente íons",
+      "opcoes": [
+        "cálcio e magnésio",
+        "hélio e neônio",
+        "sódio e ouro",
+        "prata e mercúrio"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 99,
+      "tema": "Química",
+      "pergunta": "A polaridade de uma molécula depende",
+      "opcoes": [
+        "da polaridade das ligações e da geometria molecular",
+        "da temperatura de ebulição isoladamente",
+        "apenas da massa molecular",
+        "somente do número total de átomos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 100,
+      "tema": "Química",
+      "pergunta": "Na teoria ácido-base de Brønsted-Lowry, uma base é a espécie que",
+      "opcoes": [
+        "aceita prótons (H⁺)",
+        "doa obrigatoriamente elétrons",
+        "não participa de equilíbrio químico",
+        "libera nêutrons"
+      ],
+      "resposta_correta": 0
     }
   ]
 }

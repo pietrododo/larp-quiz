@@ -1,7 +1,7 @@
 {
   "tema": "Filmes",
-  "meta_questoes": 50,
-  "total_questoes": 50,
+  "meta_questoes": 100,
+  "total_questoes": 100,
   "perguntas": [
     {
       "id": 1,
@@ -602,6 +602,606 @@
         "Mera"
       ],
       "resposta_correta": 1
+    },
+    {
+      "id": 51,
+      "tema": "Filmes",
+      "pergunta": "Em linguagem cinematográfica, um plano-sequência é caracterizado por",
+      "opcoes": [
+        "uso obrigatório de animação quadro a quadro",
+        "narração feita exclusivamente fora de campo",
+        "uma tomada contínua sem cortes aparentes durante a ação",
+        "montagem de cenas filmadas em anos diferentes"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 52,
+      "tema": "Filmes",
+      "pergunta": "Quando a montagem paralela alterna ações que ocorrem em lugares diferentes, seu efeito frequente é",
+      "opcoes": [
+        "substituir o enquadramento",
+        "eliminar a percepção de tempo",
+        "criar relações de simultaneidade, contraste ou expectativa entre as ações",
+        "garantir que todos os eventos sejam sonhos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 53,
+      "tema": "Filmes",
+      "pergunta": "A profundidade de campo reduzida é usada para",
+      "opcoes": [
+        "transformar som estéreo em mono",
+        "destacar um plano ou personagem desfocando parte do restante da imagem",
+        "manter todos os elementos igualmente nítidos",
+        "remover a iluminação da cena"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 54,
+      "tema": "Filmes",
+      "pergunta": "Em um filme, a trilha não diegética é aquela que",
+      "opcoes": [
+        "precisa ser gravada ao vivo no set",
+        "é ouvida pelo público, mas não pertence ao ambiente sonoro dos personagens",
+        "é produzida por um instrumento visível na cena",
+        "só aparece em filmes mudos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 55,
+      "tema": "Filmes",
+      "pergunta": "O uso de luz lateral intensa pode contribuir para",
+      "opcoes": [
+        "tornar a imagem obrigatoriamente colorida",
+        "reduzir a profundidade visual a zero",
+        "criar contraste e evidenciar volumes e texturas do rosto",
+        "eliminar todas as sombras"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 56,
+      "tema": "Filmes",
+      "pergunta": "Qual é a função de um storyboard na pré-produção?",
+      "opcoes": [
+        "Planejar visualmente enquadramentos e sequência das cenas",
+        "Registrar apenas o orçamento final",
+        "Distribuir ingressos ao público",
+        "Substituir todos os ensaios e a edição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 57,
+      "tema": "Filmes",
+      "pergunta": "Uma narrativa não linear apresenta eventos fora da ordem cronológica. Um recurso comum nesse tipo de estrutura é",
+      "opcoes": [
+        "o flashback, que mostra acontecimentos anteriores ao presente narrativo",
+        "o plano geral, que define o cenário",
+        "o crédito final, que lista a equipe",
+        "o fade-in, que altera a exposição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 58,
+      "tema": "Filmes",
+      "pergunta": "Quando um filme utiliza um narrador não confiável, o espectador deve",
+      "opcoes": [
+        "ignorar a construção do personagem",
+        "aceitar todas as informações como objetivas",
+        "avaliar se o relato pode estar distorcido ou incompleto",
+        "presumir que a narrativa não possui conflitos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 59,
+      "tema": "Filmes",
+      "pergunta": "A continuidade de eixo em uma conversa busca principalmente",
+      "opcoes": [
+        "garantir que a cena seja filmada em uma só tomada",
+        "preservar a orientação espacial para que os olhares e posições sejam compreendidos",
+        "eliminar a necessidade de som",
+        "impedir cortes entre planos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 60,
+      "tema": "Filmes",
+      "pergunta": "Qual é uma diferença entre remake e sequência?",
+      "opcoes": [
+        "Remake sempre vem depois da sequência",
+        "Os dois termos indicam apenas versões dubladas",
+        "Remake reconta uma obra anterior; sequência continua sua história",
+        "Sequência precisa mudar todos os personagens"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 61,
+      "tema": "Filmes",
+      "pergunta": "O gênero documentário se distingue tradicionalmente por",
+      "opcoes": [
+        "ser obrigado a evitar qualquer escolha de montagem",
+        "construir uma abordagem de aspectos do mundo histórico e real",
+        "não poder utilizar entrevistas",
+        "apresentar apenas acontecimentos fictícios"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 62,
+      "tema": "Filmes",
+      "pergunta": "Em um roteiro, o arco de personagem descreve",
+      "opcoes": [
+        "o deslocamento físico da câmera",
+        "a transformação ou evolução do personagem ao longo da narrativa",
+        "a ordem de gravação das cenas",
+        "o formato de distribuição do filme"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 63,
+      "tema": "Filmes",
+      "pergunta": "O que caracteriza a ironia dramática?",
+      "opcoes": [
+        "Todos os personagens possuem exatamente a mesma informação",
+        "O final é necessariamente cômico",
+        "A história não apresenta conflito",
+        "O público sabe de algo relevante que um personagem desconhece"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 64,
+      "tema": "Filmes",
+      "pergunta": "A função de um corte de reação é",
+      "opcoes": [
+        "corrigir a cor de toda a sequência",
+        "mostrar a resposta de alguém a uma fala ou acontecimento",
+        "substituir a mixagem de áudio",
+        "indicar sempre uma passagem de anos"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 65,
+      "tema": "Filmes",
+      "pergunta": "Uma paleta de cores fria pode ser usada para sugerir, dependendo do contexto",
+      "opcoes": [
+        "uma regra universal de que a cena é feliz",
+        "um gênero cinematográfico obrigatório",
+        "ausência de direção de arte",
+        "distanciamento, tensão ou atmosfera melancólica"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 66,
+      "tema": "Filmes",
+      "pergunta": "No cinema, a diegese corresponde",
+      "opcoes": [
+        "ao formato de arquivo de exportação",
+        "ao conjunto de câmeras utilizadas",
+        "ao universo ficcional e aos elementos pertencentes ao mundo narrativo",
+        "à lista de profissionais nos créditos"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 67,
+      "tema": "Filmes",
+      "pergunta": "A montagem de atração busca",
+      "opcoes": [
+        "evitar qualquer relação entre planos",
+        "impedir que o espectador interprete a cena",
+        "provocar impacto ou associação de ideias por meio do choque entre imagens",
+        "preservar sempre a continuidade invisível"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 68,
+      "tema": "Filmes",
+      "pergunta": "Qual é a principal finalidade do departamento de continuidade?",
+      "opcoes": [
+        "Controlar coerência de objetos, figurinos, ações e posições entre tomadas",
+        "Escolher a trilha sonora após a estreia",
+        "Negociar a venda de ingressos",
+        "Operar exclusivamente a iluminação do cinema"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 69,
+      "tema": "Filmes",
+      "pergunta": "Em um plano plongée, a câmera está posicionada",
+      "opcoes": [
+        "acima do objeto ou personagem, apontando para baixo",
+        "abaixo do objeto, apontando para cima",
+        "atrás da tela de projeção",
+        "exatamente no nível do chão, sem inclinação"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 70,
+      "tema": "Filmes",
+      "pergunta": "Um plano contra-plongée tende a",
+      "opcoes": [
+        "eliminar a perspectiva",
+        "indicar obrigatoriamente uma lembrança",
+        "olhar de baixo para cima e pode conferir imponência ao personagem",
+        "mostrar sempre a visão subjetiva de um pássaro"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 71,
+      "tema": "Filmes",
+      "pergunta": "A edição de som pode alterar a interpretação de uma cena porque",
+      "opcoes": [
+        "o som não influencia a narrativa audiovisual",
+        "a trilha precisa repetir o diálogo",
+        "todos os ruídos são gravados no mesmo volume",
+        "música, silêncio e efeitos orientam emoção, atenção e percepção do espaço"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 72,
+      "tema": "Filmes",
+      "pergunta": "O conceito de mise-en-scène envolve principalmente",
+      "opcoes": [
+        "apenas a bilheteria de estreia",
+        "organização dos elementos visuais diante da câmera, como cenário, luz, figurino e atuação",
+        "somente a edição de diálogos",
+        "o processo de distribuição digital"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 73,
+      "tema": "Filmes",
+      "pergunta": "Por que a escolha de locações influencia a narrativa?",
+      "opcoes": [
+        "A locação determina sozinha o gênero do filme",
+        "Locações servem apenas para reduzir custos",
+        "O cenário não comunica informações",
+        "O espaço pode caracterizar personagens, criar atmosfera e afetar a ação"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 74,
+      "tema": "Filmes",
+      "pergunta": "Uma adaptação cinematográfica pode alterar a obra de origem porque",
+      "opcoes": [
+        "as linguagens e os limites narrativos dos meios são diferentes",
+        "o cinema não pode representar pensamentos",
+        "uma obra adaptada não possui autoria",
+        "a adaptação deve reproduzir cada página literalmente"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 75,
+      "tema": "Filmes",
+      "pergunta": "Qual é a contribuição da direção de fotografia?",
+      "opcoes": [
+        "Escolher os horários das sessões comerciais",
+        "Escrever exclusivamente os diálogos",
+        "Definir e executar escolhas de imagem, luz, lente e movimento de câmera",
+        "Controlar a venda de direitos de exibição"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 76,
+      "tema": "Filmes",
+      "pergunta": "Uma elipse narrativa ocorre quando",
+      "opcoes": [
+        "a câmera gira em torno do personagem",
+        "a imagem perde foco por acidente",
+        "um intervalo de tempo da história é omitido e o público infere a passagem",
+        "uma fala é repetida sem alteração"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 77,
+      "tema": "Filmes",
+      "pergunta": "Em um filme, o conflito central é importante porque",
+      "opcoes": [
+        "substitui a necessidade de personagens",
+        "determina automaticamente a duração exata",
+        "organiza obstáculos e decisões que impulsionam a narrativa",
+        "impede qualquer mudança de tom"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 78,
+      "tema": "Filmes",
+      "pergunta": "Qual é o efeito possível de um plano geral no início de uma sequência?",
+      "opcoes": [
+        "Situar espaço, escala e relações entre personagens e ambiente",
+        "Revelar necessariamente o pensamento do protagonista",
+        "Substituir o roteiro completo",
+        "Eliminar o cenário da composição"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 79,
+      "tema": "Filmes",
+      "pergunta": "Uma cena filmada com câmera na mão pode transmitir",
+      "opcoes": [
+        "uma técnica exclusiva de cinema de animação",
+        "instabilidade, proximidade ou urgência, conforme a composição",
+        "ausência completa de movimento",
+        "uma perspectiva sempre neutra e imóvel"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 80,
+      "tema": "Filmes",
+      "pergunta": "O termo cliffhanger descreve um recurso narrativo em que",
+      "opcoes": [
+        "a história interrompe um momento de tensão, deixando uma questão em aberto",
+        "a música termina antes da imagem",
+        "todos os conflitos são resolvidos no primeiro ato",
+        "a narrativa apresenta apenas cenas sem diálogo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 81,
+      "tema": "Filmes",
+      "pergunta": "Por que o silêncio pode ser expressivo em uma cena?",
+      "opcoes": [
+        "Porque pode intensificar expectativa, desconforto ou atenção a pequenos sons",
+        "Porque elimina qualquer interpretação",
+        "Porque indica sempre erro técnico",
+        "Porque substitui obrigatoriamente os diálogos em todo o filme"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 82,
+      "tema": "Filmes",
+      "pergunta": "A atuação por subtexto ocorre quando",
+      "opcoes": [
+        "o ator lê instruções diretamente para a câmera",
+        "o personagem explica todas as intenções em voz alta",
+        "a cena não possui objetivos dramáticos",
+        "o sentido emocional de uma fala ou ação vai além do significado literal"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 83,
+      "tema": "Filmes",
+      "pergunta": "O que diferencia uma sequência de montagem de uma cena contínua tradicional?",
+      "opcoes": [
+        "A sequência pode condensar tempo e ações por meio de vários planos e elipses",
+        "A montagem impede qualquer passagem temporal",
+        "A cena contínua sempre utiliza animação",
+        "A sequência não possui relação com o enredo"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 84,
+      "tema": "Filmes",
+      "pergunta": "A classificação indicativa busca principalmente",
+      "opcoes": [
+        "definir o preço do ingresso",
+        "substituir a responsabilidade de responsáveis e exibidores",
+        "avaliar a qualidade artística de cada filme",
+        "informar sobre a adequação de conteúdos a faixas etárias"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 85,
+      "tema": "Filmes",
+      "pergunta": "Um plano subjetivo apresenta",
+      "opcoes": [
+        "a imagem de acordo com o ponto de vista de um personagem",
+        "uma visão externa sem relação com os personagens",
+        "apenas a câmera de segurança do estúdio",
+        "o ponto de vista do diretor durante a montagem"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 86,
+      "tema": "Filmes",
+      "pergunta": "A cor e a textura do figurino podem contribuir para",
+      "opcoes": [
+        "construir identidade, época, condição social e transformação do personagem",
+        "definir o formato da tela",
+        "substituir a atuação",
+        "determinar sozinhas o movimento de câmera"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 87,
+      "tema": "Filmes",
+      "pergunta": "A função de um produtor de cinema envolve principalmente",
+      "opcoes": [
+        "atuar sempre como protagonista",
+        "escrever todas as críticas após a estreia",
+        "operar exclusivamente o projetor",
+        "viabilizar e coordenar recursos financeiros, humanos e logísticos do projeto"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 88,
+      "tema": "Filmes",
+      "pergunta": "A diferença entre som direto e som de pós-produção é que",
+      "opcoes": [
+        "som direto só existe em animações",
+        "som direto é sempre música; pós-produção é sempre diálogo",
+        "pós-produção ocorre antes do roteiro",
+        "o som direto é captado durante a filmagem; o de pós pode ser criado ou ajustado depois"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 89,
+      "tema": "Filmes",
+      "pergunta": "Uma narrativa em moldura é aquela em que",
+      "opcoes": [
+        "todos os acontecimentos são apresentados em ordem aleatória sem conexão",
+        "uma história principal contém outra história narrada em seu interior",
+        "o filme não possui começo nem fim",
+        "a câmera permanece enquadrada por uma moldura física"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 90,
+      "tema": "Filmes",
+      "pergunta": "Em termos de produção, a pré-visualização serve para",
+      "opcoes": [
+        "registrar apenas as despesas de alimentação",
+        "substituir a exibição pública",
+        "antecipar visualmente cenas complexas antes da filmagem definitiva",
+        "definir a crítica dos espectadores"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 91,
+      "tema": "Filmes",
+      "pergunta": "Um efeito de raccord busca",
+      "opcoes": [
+        "interromper toda relação entre cenas",
+        "ocultar o título do filme",
+        "criar ligação visual ou sonora entre planos para dar continuidade",
+        "substituir os créditos por imagens"
+      ],
+      "resposta_correta": 2
+    },
+    {
+      "id": 92,
+      "tema": "Filmes",
+      "pergunta": "A montagem intelectual associa imagens para",
+      "opcoes": [
+        "garantir que todos os planos sejam idênticos",
+        "produzir uma ideia que emerge da relação entre planos",
+        "impedir interpretações simbólicas",
+        "eliminar o papel do espectador"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 93,
+      "tema": "Filmes",
+      "pergunta": "Qual é uma característica frequente do cinema expressionista?",
+      "opcoes": [
+        "Ausência de composição visual",
+        "Uso estilizado de cenários, sombras e formas para exteriorizar estados psicológicos",
+        "Registro documental sem intervenção estética",
+        "Iluminação sempre uniforme e naturalista"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 94,
+      "tema": "Filmes",
+      "pergunta": "O conceito de gênero cinematográfico funciona como",
+      "opcoes": [
+        "uma convenção que agrupa obras por características e expectativas narrativas",
+        "um método de gravação de áudio",
+        "uma classificação determinada exclusivamente pelo orçamento",
+        "uma regra que impede misturas de estilos"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 95,
+      "tema": "Filmes",
+      "pergunta": "Por que testes de audiência não determinam sozinhos a qualidade artística de um filme?",
+      "opcoes": [
+        "Porque todo público interpreta igualmente qualquer obra",
+        "Porque crítica e público são sempre incompatíveis",
+        "Porque bilheteria mede precisão técnica",
+        "Porque a recepção é variável e não substitui análise crítica, histórica e estética"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 96,
+      "tema": "Filmes",
+      "pergunta": "Em uma franquia, a continuidade de universo exige atenção a",
+      "opcoes": [
+        "regras internas, cronologia, personagens e relações entre obras",
+        "apenas à duração dos créditos",
+        "ao número de salas de cinema",
+        "somente às cores dos cartazes"
+      ],
+      "resposta_correta": 0
+    },
+    {
+      "id": 97,
+      "tema": "Filmes",
+      "pergunta": "Uma voz over pode ter função narrativa quando",
+      "opcoes": [
+        "substitui a trilha e os efeitos sonoros",
+        "impede o uso de diálogos",
+        "é sempre um personagem visível no enquadramento",
+        "comenta, contextualiza ou contrapõe o que aparece na imagem"
+      ],
+      "resposta_correta": 3
+    },
+    {
+      "id": 98,
+      "tema": "Filmes",
+      "pergunta": "A proporção de tela (aspect ratio) define",
+      "opcoes": [
+        "a quantidade de cores de uma película",
+        "a relação entre largura e altura da imagem",
+        "a duração de cada plano",
+        "o volume máximo do som"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 99,
+      "tema": "Filmes",
+      "pergunta": "Qual é a principal função da sinopse em materiais de divulgação?",
+      "opcoes": [
+        "Listar todas as falas do roteiro",
+        "Apresentar de forma breve a premissa e o conflito central sem exigir a narrativa completa",
+        "Revelar obrigatoriamente o final",
+        "Substituir os créditos de produção"
+      ],
+      "resposta_correta": 1
+    },
+    {
+      "id": 100,
+      "tema": "Filmes",
+      "pergunta": "Em uma narrativa audiovisual, o MacGuffin é",
+      "opcoes": [
+        "um tipo de lente anamórfica",
+        "a técnica usada para gravar diálogos em estúdio",
+        "o plano final obrigatório de qualquer filme",
+        "um elemento que impulsiona a ação, embora sua natureza possa ser menos importante que a busca por ele"
+      ],
+      "resposta_correta": 3
     }
   ]
 }

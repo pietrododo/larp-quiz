@@ -66,6 +66,7 @@ function mostrarRanking() {
             document.createElement("td"),
             document.createElement("td"),
             document.createElement("td"),
+            document.createElement("td"),
             document.createElement("td")
         ];
 
@@ -80,6 +81,7 @@ function mostrarRanking() {
         celulas[1].textContent = jogador.Jogador;
         celulas[2].textContent = jogador.Tema;
         celulas[3].textContent = nota;
+        celulas[4].textContent = jogador.Tempo;
 
         if (indice < 3) {
             linha.classList.add(`pos-${indice + 1}`);

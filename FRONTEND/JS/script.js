@@ -89,9 +89,11 @@ async function inicializarQuiz() {
     }
 }
 
-function formatarTempo(ms) {
-    const total = Math.floor(ms / 1000);
-    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+function formatarTempo(segundos) {
+    const minutos = Math.floor(segundos / 60);
+    const segundosRestantes = segundos % 60;
+
+    return `${minutos}:${String(segundosRestantes).padStart(2, "0")}`;
 }
 
 function iniciarCronometro() {
@@ -100,7 +102,9 @@ function iniciarCronometro() {
     inicioQuiz = Date.now();
 
     relogio = setInterval(() => {
-        if (el) el.textContent = formatarTempo(Date.now() - inicioQuiz);
+        const segundos = Math.floor((Date.now() - inicioQuiz) / 1000);
+
+        if (el) el.textContent = formatarTempo(segundos);
     }, 1000);
 }
 
@@ -193,10 +197,9 @@ function atualizarProgresso(total) {
 
 // FINALIZAÇÃO DO QUIZ E ENVIO DA PONTUAÇÃO
 
-async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema, tempo) {
+async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema) {
     let acertos = 0;
     let respondidas = 0;
-    const tempo1 = formatarTempo(Date.now() - inicioQuiz);
 
     const erradas = [];
 
@@ -230,12 +233,17 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
     // Impede o envio duplicado da pontuação.
     botaoFinalizar.disabled = true;
 
-    // Envia a pontuação para a API Python.
+    // Calcula o tempo uma única vez e para o cronômetro.
+    const tempoSegundos = Math.floor((Date.now() - inicioQuiz) / 1000);
+    const tempoFormatado = formatarTempo(tempoSegundos);
+    clearInterval(relogio);
+
+    // Envia a pontuação e o tempo em segundos para a API Python.
     const pontuacaoSalva = await enviarPontuacao(
         nomeJogador,
         tema.nome,
         acertos,
-        tempo1
+        tempoSegundos
     );
 
     perguntas.forEach((questao, indice) => {
@@ -250,8 +258,6 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
 
     const porcentagem = Math.round((acertos / perguntas.length) * 100);
     
-
-    clearInterval(relogio);
 
     const titulo = document.createElement("h2");
     titulo.textContent = "Desafio concluído!";
@@ -303,7 +309,7 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
     meta.className = "resultado-meta";
 
     meta.textContent =
-        `Tema: ${tema.nome}. Tempo: ${tempo}. O gabarito está marcado nas questões acima.`;
+        `Tema: ${tema.nome}. Tempo: ${tempoFormatado}. O gabarito está marcado nas questões acima.`;
 
     const pontuacao = document.createElement("p");
 
@@ -337,7 +343,8 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
         acertos,
         total: perguntas.length,
         porcentagem,
-        tempo,
+        tempo: tempoFormatado,
+        tempoSegundos,
         data: new Date().toISOString(),
     }));
 
@@ -381,12 +388,17 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
 
 // ENVIO DA PONTUAÇÃO PARA A API PYTHON
 
-async function enviarPontuacao(nome, tema, nota, tempo) {
+async function enviarPontuacao(nome, tema, nota, tempoSegundos) {
     try {
         const resposta = await fetch(`${API_URL}/api/ranking`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ nome, tema, nota, tempo })
+            body: JSON.stringify({
+                nome,
+                tema,
+                nota,
+                tempo_segundos: tempoSegundos
+            })
         });
 
         return resposta.ok;

@@ -73,7 +73,8 @@ async function inicializarQuiz() {
                 resultado,
                 botaoFinalizar,
                 nomeJogador,
-                tema
+                tema,
+                tempo
             );
         });
 
@@ -192,7 +193,7 @@ function atualizarProgresso(total) {
 
 // FINALIZAÇÃO DO QUIZ E ENVIO DA PONTUAÇÃO
 
-async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema) {
+async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema, tempo) {
     let acertos = 0;
     let respondidas = 0;
 

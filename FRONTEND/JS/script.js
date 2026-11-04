@@ -232,7 +232,8 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
     const pontuacaoSalva = await enviarPontuacao(
         nomeJogador,
         tema.nome,
-        acertos
+        acertos,
+        tempo
     );
 
     perguntas.forEach((questao, indice) => {
@@ -378,12 +379,12 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
 
 // ENVIO DA PONTUAÇÃO PARA A API PYTHON
 
-async function enviarPontuacao(nome, tema, nota) {
+async function enviarPontuacao(nome, tema, nota, tempo) {
     try {
         const resposta = await fetch(`${API_URL}/api/ranking`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ nome, tema, nota })
+            body: JSON.stringify({ nome, tema, nota, tempo })
         });
 
         return resposta.ok;

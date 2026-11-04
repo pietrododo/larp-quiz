@@ -60,20 +60,22 @@ def salvar_pontuacao(nome, tema, nota, tempo_segundos):
 
     try:
         cursor = conexao.cursor()
-        try:
-            cursor.execute(
-                """
-                INSERT INTO `tbl_ranking`
-                    (`Jogador`, `Tema`, `Nota`, `Tempo`)
-                VALUES (%s, %s, %s, %s)
-                """,
-                (nome, tema, nota, tempo_segundos),
-            )
-            conexao.commit()
-        except Exception:
-            conexao.rollback()
-            raise
-        finally:
-            cursor.close()
+
+        cursor.execute(
+            """
+            INSERT INTO tbl_ranking
+                (Jogador, Tema, Nota, Tempo)
+            VALUES (%s, %s, %s, %s)
+            """,
+            (nome, tema, nota, tempo_segundos)
+        )
+
+        conexao.commit()
+        cursor.close()
+
+    except Exception:
+        conexao.rollback()
+        raise
+
     finally:
         conexao.close()

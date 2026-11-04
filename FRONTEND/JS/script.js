@@ -74,7 +74,7 @@ async function inicializarQuiz() {
                 botaoFinalizar,
                 nomeJogador,
                 tema,
-                tempo
+                
             );
         });
 
@@ -196,6 +196,7 @@ function atualizarProgresso(total) {
 async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema, tempo) {
     let acertos = 0;
     let respondidas = 0;
+    const tempo = formatarTempo(Date.now() - inicioQuiz);
 
     const erradas = [];
 
@@ -248,7 +249,6 @@ async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJ
     });
 
     const porcentagem = Math.round((acertos / perguntas.length) * 100);
-    const tempo = formatarTempo(Date.now() - inicioQuiz);
 
     clearInterval(relogio);
 

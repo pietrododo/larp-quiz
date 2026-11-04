@@ -196,7 +196,6 @@ function atualizarProgresso(total) {
 async function finalizarQuiz(perguntas, elementoResultado, botaoFinalizar, nomeJogador, tema, tempo) {
     let acertos = 0;
     let respondidas = 0;
-    const tempo = formatarTempo(Date.now() - inicioQuiz);
 
     const erradas = [];
 

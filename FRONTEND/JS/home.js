@@ -16,7 +16,7 @@
             const nome = document.createElement("span");
             const total = document.createElement("span");
             nome.textContent = tema.nome;
-            total.textContent = `${tema.questoes}/50 perguntas`;
+            total.textContent = `${tema.questoes}/100 perguntas`;
             total.className = "tema-qtd";
             item.append(nome, total);
             lista.append(item);

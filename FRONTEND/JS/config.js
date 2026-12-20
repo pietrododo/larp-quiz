@@ -1,2 +1,2 @@
 // Endereço da API publicada no Render.
-const API_URL = "https://larp-quiz-api.onrender.com";
+const API_URL = "http://127.0.0.1:5000";

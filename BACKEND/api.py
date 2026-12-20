@@ -9,7 +9,7 @@ else:
 
 app = Flask(__name__)
 
-origens_env = os.getenv("FRONTEND_URLS", "https://larp-quiz.onrender.com")
+origens_env = os.getenv("FRONTEND_URLS", "http://127.0.0.1:5500,http://localhost:5500")
 origens_permitidas = [o.strip() for o in origens_env.split(",") if o.strip()]
 
 CORS(app, resources={
